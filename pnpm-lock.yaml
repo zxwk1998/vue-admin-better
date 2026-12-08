@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       axios:
-        specifier: ^1.21.0
-        version: 1.21.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        specifier: ^1.22.0
+        version: 1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       caniuse-lite:
-        specifier: ^1.0.30001823
-        version: 1.0.30001823
+        specifier: ^1.0.30001832
+        version: 1.0.30001832
       clipboard:
         specifier: ^2.0.11
         version: 2.0.11
@@ -39,8 +39,8 @@ importers:
         specifier: ^4.18.1
         version: 4.18.1
       marked:
-        specifier: ^18.1.3
-        version: 18.1.3
+        specifier: ^18.4.1
+        version: 18.4.1
       mockjs:
         specifier: ^1.1.0
         version: 1.1.0
@@ -76,17 +76,17 @@ importers:
         version: 3.6.2(vue@2.7.16)
     devDependencies:
       '@rspack/cli':
-        specifier: ^2.3.1
-        version: 2.3.1(@rspack/core@2.3.1)(@rspack/dev-server@2.2.2(@rspack/core@2.3.1))
+        specifier: ^2.3.7
+        version: 2.3.7(@rspack/core@2.3.7)(@rspack/dev-server@2.2.3(@rspack/core@2.3.7))
       '@rspack/core':
-        specifier: ^2.3.1
-        version: 2.3.1
+        specifier: ^2.3.7
+        version: 2.3.7
       '@rspack/dev-server':
-        specifier: ^2.2.2
-        version: 2.2.2(@rspack/core@2.3.1)
+        specifier: ^2.2.3
+        version: 2.2.3(@rspack/core@2.3.7)
       '@vue/cli-plugin-babel':
         specifier: ^5.0.8
-        version: 5.0.9(@vue/cli-service@5.0.9(@rspack/core@2.3.1)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0))(clean-css@5.3.3)(core-js@3.51.0)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(supports-color@8.1.1)(svgo@2.8.4)(vue@2.7.16)
+        version: 5.0.9(@vue/cli-service@5.0.9(@rspack/core@2.3.7)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0))(clean-css@5.3.3)(core-js@3.51.0)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(supports-color@8.1.1)(svgo@2.8.4)(vue@2.7.16)
       archiver:
         specifier: ^8.0.0
         version: 8.0.0
@@ -95,7 +95,7 @@ importers:
         version: 10.1.0(eslint@6.8.0(supports-color@8.1.1))(supports-color@8.1.1)
       babel-loader:
         specifier: ^10.1.1
-        version: 10.1.1(@babel/core@7.29.7(supports-color@8.1.1))(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+        version: 10.1.1(@babel/core@7.29.7(supports-color@8.1.1))(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       body-parser:
         specifier: ^2.4.0
         version: 2.4.0(supports-color@8.1.1)
@@ -107,7 +107,7 @@ importers:
         version: 6.0.0
       css-loader:
         specifier: ^7.1.5
-        version: 7.1.5(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+        version: 7.1.5(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       eslint:
         specifier: ^6.8.0
         version: 6.8.0(supports-color@8.1.1)
@@ -121,11 +121,11 @@ importers:
         specifier: ^11.4.1
         version: 11.4.1
       html-rspack-plugin:
-        specifier: ^6.1.11
-        version: 6.1.11(@rspack/core@2.3.1)
+        specifier: ^6.1.12
+        version: 6.1.12(@rspack/core@2.3.7)
       lint-staged:
-        specifier: ^17.6.0
-        version: 17.6.0
+        specifier: ^17.7.0
+        version: 17.7.0
       path-browserify:
         specifier: ^1.0.1
         version: 1.0.1
@@ -137,22 +137,22 @@ importers:
         version: 1.32.13
       sass-loader:
         specifier: ^10.1.1
-        version: 10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+        version: 10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       style-loader:
         specifier: ^4.0.0
-        version: 4.0.0(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+        version: 4.0.0(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       stylelint:
-        specifier: ^18.0.0
-        version: 18.0.0
+        specifier: ^18.2.0
+        version: 18.2.0
       stylelint-config-prettier:
         specifier: ^9.0.5
-        version: 9.0.5(stylelint@18.0.0)
+        version: 9.0.5(stylelint@18.2.0)
       stylelint-config-recess-order:
-        specifier: ^7.10.0
-        version: 7.10.0(stylelint-order@8.1.2(stylelint@18.0.0))(stylelint@18.0.0)
+        specifier: ^7.10.2
+        version: 7.10.2(stylelint-order@8.1.2(stylelint@18.2.0))(stylelint@18.2.0)
       vue-loader:
         specifier: 15.9.8
-        version: 15.9.8(@vue/compiler-sfc@3.5.44)(css-loader@7.1.5(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(lodash@4.18.1)(vue-template-compiler@2.7.16)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+        version: 15.9.8(@vue/compiler-sfc@3.5.44)(css-loader@7.1.5(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(lodash@4.18.1)(vue-template-compiler@2.7.16)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       vue-template-compiler:
         specifier: ~2.7.14
         version: 2.7.16
@@ -700,12 +700,12 @@ packages:
     resolution: {integrity: sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg==}
     engines: {node: '>=6.9.0'}
 
-  '@csstools/css-calc@3.4.3':
-    resolution: {integrity: sha512-iex20d8CHVkyvg6B7UKV7uHnI2Bqo9g+EFfT9E0y+GvTvhZ/DwONJ+9aKb1dlqm0ZiGsL5RXjp0fCoJYnkeDjA==}
+  '@csstools/css-calc@3.4.4':
+    resolution: {integrity: sha512-Jwo1Z8DUsZ8xVOLBdLMfhjJFvWD6pqaUTlBNQZ+qIB2i9g7yG8kd/UBJj2c9J9Twr+u87cjy9BjkmfvMbyOk3Q==}
     engines: {node: '>=20.19.0'}
     peerDependencies:
-      '@csstools/css-parser-algorithms': ^4.0.2
-      '@csstools/css-tokenizer': ^4.0.2
+      '@csstools/css-parser-algorithms': ^4.0.3
+      '@csstools/css-tokenizer': ^4.0.3
 
   '@csstools/css-parser-algorithms@4.0.2':
     resolution: {integrity: sha512-40cSKyMvK+tq4qz6Awrlye2WGuOKt3FwPgtGg6KTfbHOWNw+Rk1rzbAtZnZ6IBhsY491HLRnDXwoyBAijmmILA==}
@@ -713,8 +713,8 @@ packages:
     peerDependencies:
       '@csstools/css-tokenizer': ^4.0.2
 
-  '@csstools/css-syntax-patches-for-csstree@1.1.15':
-    resolution: {integrity: sha512-J0u7HkVl2nzSlhsiTOp4AmwcUQ3D+mGEEKfBy/7To5/y7F2OHwyLrXfrhR0SMgr4p5Lo+eaMVSeai24zUcBIxA==}
+  '@csstools/css-syntax-patches-for-csstree@1.1.17':
+    resolution: {integrity: sha512-IPx9W33+t0Yt5TVb+Y7oICrThOIry0TY6GuXfSHOatxA0uiHqbzi98Gai905lpBAX1m/LH7iI96e9jcI7Dkvxw==}
     peerDependencies:
       css-tree: ^3.2.1
     peerDependenciesMeta:
@@ -725,12 +725,12 @@ packages:
     resolution: {integrity: sha512-OoKoR0f76dCY666JlcbhmVTs2drYj1GUXZTYTcbUgJjh9Nv41aFfZ21bPQTERm5+L5cBDo466NltB2lplS5GBw==}
     engines: {node: '>=20.19.0'}
 
-  '@csstools/media-query-list-parser@5.0.2':
-    resolution: {integrity: sha512-qx19O8AbbLLbDSAcI6YOby/Vq8rV51psgIvlF5OZT/L8fQJDCyQifL6k+kYU4a8ySpzJ4RBzZkIs530bAn8y4Q==}
+  '@csstools/media-query-list-parser@5.0.3':
+    resolution: {integrity: sha512-d4ioZO/Qdqwl2nWSP1qChTIKWFGOdPKifpq5D5MbjG8etr6jG24oxoD8MvuuIXRrhLDp8bFnLYAv3TJLfepu5A==}
     engines: {node: '>=20.19.0'}
     peerDependencies:
-      '@csstools/css-parser-algorithms': ^4.0.2
-      '@csstools/css-tokenizer': ^4.0.2
+      '@csstools/css-parser-algorithms': ^4.0.3
+      '@csstools/css-tokenizer': ^4.0.3
 
   '@csstools/selector-resolve-nested@4.0.2':
     resolution: {integrity: sha512-JpjNBJFA+4OnAHKRK4AMp8xrYyLhI9XapOeBlP2PhRU/IylSw+1ep3BFNTksBJnrTS3KT6kqKNVfpzLLwZUW5Q==}
@@ -748,14 +748,14 @@ packages:
     resolution: {integrity: sha512-dBVuXR082gk3jsFp7Rd/JI4kytwGHecnCoTtXFb7DB6CNHp4rg5k1bhg0nWdLGLnOV71lmDzGQaLMy8iPLY0pw==}
     engines: {node: '>=10.0.0'}
 
-  '@emnapi/core@1.11.3':
-    resolution: {integrity: sha512-zLpS5asjEb7lq8jYLq37N6XKaE41DIexlY1rF/z4/tIl3wo13Sqm28fRyfIsKZD+NZ8mM5RoKkpW/rBcuoSZSg==}
+  '@emnapi/core@2.0.0-beta.3':
+    resolution: {integrity: sha512-KA+gOBtbifRATmUa/Gpf5C2B2EJ0r4brHUT3XSgACeHREcuiObXH56xd+B3fFsEFbUT04VBEe6MuZiCtMp0tQg==}
 
-  '@emnapi/runtime@1.11.3':
-    resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
+  '@emnapi/runtime@2.0.0-beta.3':
+    resolution: {integrity: sha512-ayb/PyyLzpwRyFVxeC0uoEHu59QlB1iWGcGsOpXQcaB/Dc+uGfBmNmpCHp3HmTT0t8lSsMmg3j7+tdJW/TlHjQ==}
 
-  '@emnapi/wasi-threads@1.2.3':
-    resolution: {integrity: sha512-ELEBe8PsLvvJ6QMr0zLt8ffvOHW/dc1m3CEzNMg7aJUv3bMaoDtw2TXyDAwkYBuroxxuHEwhRTLJSe5sya547g==}
+  '@emnapi/wasi-threads@2.2.0':
+    resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
   '@eslint-community/eslint-utils@4.10.1':
     resolution: {integrity: sha512-cuadcxVFE8sDK6iWJbs8Sn0av2Nrh2QSGQhVlBW9AaAHqHwjWsZHT8LJ4hFGPh7ASBV2deFdM7H/DPjulmh8rg==}
@@ -791,11 +791,12 @@ packages:
   '@leichtgewicht/ip-codec@2.0.5':
     resolution: {integrity: sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==}
 
-  '@napi-rs/wasm-runtime@1.1.6':
-    resolution: {integrity: sha512-ZLv/JdUfkvOy9eCnnBaGfiO+XimbjebAeO+MRQqD/B+FR1tnRN0tpKSJHRbE8sFfS6aqsXZ67TQjfwfsxULVbg==}
+  '@napi-rs/wasm-runtime@1.2.7':
+    resolution: {integrity: sha512-zJccwplOAbgfZju95IUHazLnx9RAPtPN2YGJXI6UbrgeaR9QfPjGrQL6ERkSAtnVCA4Q+83ApGyaX5zdpCaKkQ==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     peerDependencies:
-      '@emnapi/core': ^1.7.1
-      '@emnapi/runtime': ^1.7.1
+      '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
+      '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
 
   '@node-ipc/js-queue@2.0.3':
     resolution: {integrity: sha512-fL1wpr8hhD5gT2dA1qifeVaoDFlQR5es8tFuKqjHX+kdOtdNHnxkVZbtIrR2rxnMFvehkjaZRNV2H/gPXlb0hw==}
@@ -816,88 +817,88 @@ packages:
   '@polka/url@1.0.0-next.29':
     resolution: {integrity: sha512-wwQAWhWSuHaag8c4q/KN/vCoeOJYshAIvMQwD4GpSb3OiZklFfvAgmj0VCBBImRpuF/aFgIRzllXlVX93Jevww==}
 
-  '@rspack/binding-darwin-arm64@2.3.1':
-    resolution: {integrity: sha512-koLyL2r8PUcLD0StjuZ/n5XM6GJ0C8dzJN0IuIV9d7nQcibJxwjjSAWEPGVz6bm8WuzypvuVKNoa1+GGAHeMQA==}
+  '@rspack/binding-darwin-arm64@2.3.7':
+    resolution: {integrity: sha512-Xr9mO9ZYPOXXBvpBAxguJbtpCfdG28LOviejGN6ocyB4I8xDcxvaw84m9vY1I3LFqx+tT+CdmF5UQ0HBFDUyJg==}
     cpu: [arm64]
     os: [darwin]
 
-  '@rspack/binding-darwin-x64@2.3.1':
-    resolution: {integrity: sha512-YK39JLiu1YC6+3BMxkP7e848pHD7e2T/0OSNogDi7whfiZNg95wa9Ncd7I5ppAf0nhmV+FNew/sCBIFp5h67Jw==}
+  '@rspack/binding-darwin-x64@2.3.7':
+    resolution: {integrity: sha512-qYvKOfAFBUWCJDGvJXWA58+WZXY0Aw+0vLpU7CIvL4+CGJnrLNNZ1j6llTDJp1OmRvA8Nb8XI+h2iIeM3dLy1Q==}
     cpu: [x64]
     os: [darwin]
 
-  '@rspack/binding-linux-arm64-gnu@2.3.1':
-    resolution: {integrity: sha512-Q+RCA/KM2tn6m6R5U4lktXDs5cCRm3SyleQk86iqqUFX7wKzVRUvr5BTsreg6K9of3gpYmQ6+g1PGT5cwo0rLA==}
+  '@rspack/binding-linux-arm64-gnu@2.3.7':
+    resolution: {integrity: sha512-O77j/y+6OqWb6efrZPNsLkH/xXqH6vhLzj0reQWz2B0rXwrOOTD9/ssnnxpjsMkObRHOVV1+zeFt4bTu8d63jw==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@rspack/binding-linux-arm64-musl@2.3.1':
-    resolution: {integrity: sha512-He+muVDON1fohGtdYamh3zHVwf6/E6fZu/+iEAkxjclE0P94bsCfYVcZW/a4/l1tJ2zvLZtB4jD7Qr6r4vG/WA==}
+  '@rspack/binding-linux-arm64-musl@2.3.7':
+    resolution: {integrity: sha512-eOzdf7gws4HeY728CG/cZ3/1TApGPMJJqDAKVjFnJe9vumT3v1r8viZPSBJzlF9CCIdxJGLJUZzqGvAJkhOuFA==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@rspack/binding-linux-ppc64-gnu@2.3.1':
-    resolution: {integrity: sha512-blIZUgyPt4FcSHkZL6sJ2xbzc7ACgDeU49An4mXLSebwdgnlhTzxeSFnh2VeJDlGza8CUaZYB/zS/6oZ2kCDcw==}
+  '@rspack/binding-linux-ppc64-gnu@2.3.7':
+    resolution: {integrity: sha512-O7rWmhU45AegzRJX6R6y3V3tt2BxUx+465pZk3VAO4Rz+6+u9UfXFXFFuUPggi2lxXU6tmP/vZYr3BMEFkGlGQ==}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@rspack/binding-linux-riscv64-gnu@2.3.1':
-    resolution: {integrity: sha512-3FtW2DUFmXxhBORUA3zSc+ot4d6R/1/U6z/48TDN4jeIYDUG9VqYBF6LUohX4vBY6IP0DCyXb2N9WayD/9QXoA==}
+  '@rspack/binding-linux-riscv64-gnu@2.3.7':
+    resolution: {integrity: sha512-7IO/QPr9i13ZAu7AQe2UYA3KTosi34UB2IU/+wioX70VwM8LwJz1PCNH/mX3BjHSZ1OILSTu2sbMajt7+v92zQ==}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@rspack/binding-linux-riscv64-musl@2.3.1':
-    resolution: {integrity: sha512-+5qNgdNdXzp/K8f8BjgJ3m7tcbBKPENN7WPDfBcSHvWb5GF4+o/pbrX26c0+LEugo0bYUOAoitBNd94AwcNvpA==}
+  '@rspack/binding-linux-riscv64-musl@2.3.7':
+    resolution: {integrity: sha512-imAdb2fymmdo028HPYBZ8Oea3x8uqmPVn7Qsv5DVxz+JaXfBDG6Q7AjVkYVAHnKS3Km4eG4SvJw2i4SVB+6/WQ==}
     cpu: [riscv64]
     os: [linux]
     libc: [musl]
 
-  '@rspack/binding-linux-s390x-gnu@2.3.1':
-    resolution: {integrity: sha512-yNcg/y1+MV0wZ984CVU4d1HAYYwMcDPXoQO0xynU+K5YuBxPWALHOxuRRCKCcykBdL1GIEshAIewEFrsW/cmJg==}
+  '@rspack/binding-linux-s390x-gnu@2.3.7':
+    resolution: {integrity: sha512-nPCRRAfldULgZqMIcCoXUt5ZpEJ5mXSBotz2hUzlnOP8PRbaL/8L7w1uaC1MyeadC8OgKPy6TcKqqCPJFE1aPQ==}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@rspack/binding-linux-x64-gnu@2.3.1':
-    resolution: {integrity: sha512-ffclKBuH8wwimOBd6xGUxrBfVKKY5Ow4E7OFdHZeg4xffm2O8auGszmOgvFu1eoDoOYHaVJn+cEV6UD0KwZk8A==}
+  '@rspack/binding-linux-x64-gnu@2.3.7':
+    resolution: {integrity: sha512-ehPKsAY6AbnYYB/yk9nJKBZG8YfKW+1oURtyuYjNS3/kcZXA41eEzVEZ0sSkYQlfZa5iQm2BRhMAasQX4nHWQA==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@rspack/binding-linux-x64-musl@2.3.1':
-    resolution: {integrity: sha512-qcDwwuyxR7TMtrW+r5Y9RIW25boXd1Ip/9jz04jhdq/OiU/Am7rCP2X90CH8sWdzovIF9UNmsGjY4KklR0F2Mg==}
+  '@rspack/binding-linux-x64-musl@2.3.7':
+    resolution: {integrity: sha512-jya34up8kTufU7zvZEZB8ouf8QcCXYpNJpBJcoKI/maNQ3lYI//hPL9tI1/XqA85CDbhCRF+Oq3namiIhAYKrw==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@rspack/binding-wasm32-wasi@2.3.1':
-    resolution: {integrity: sha512-3dr6zjFaCK3A920ftCriSJkiRhEfhHtat7LtBdj6g0mcV5Rt+iealmli0vjeAvD0UdpE1u8EKWlfw82JLgFLSQ==}
+  '@rspack/binding-wasm32-wasi@2.3.7':
+    resolution: {integrity: sha512-7cnWrQqtl+qcYOJSx5Xkr9V0gKeuujFcTGlBbCxWen+KUD4Y3lAUY3aUxS7x1GT/kfsiptB/3ovF4e+pCFQHDw==}
     cpu: [wasm32]
 
-  '@rspack/binding-win32-arm64-msvc@2.3.1':
-    resolution: {integrity: sha512-AZbuLPylt1xvWssN93AsirbYs3WgfcrA8tMsqHmVJIHahLu9E+JPKZ3Gmsw6IYEZk3EfnV3ujQzeQ1/VfF0Vsw==}
+  '@rspack/binding-win32-arm64-msvc@2.3.7':
+    resolution: {integrity: sha512-kCZtLUQ0SiAAsvrWMWbS6RQk6VED1iMFHGc5XkvVg7nX6o3Ww7NNjiEIJqyg4W7ucgXhtRMcmqDjk2q8xe6ImA==}
     cpu: [arm64]
     os: [win32]
 
-  '@rspack/binding-win32-ia32-msvc@2.3.1':
-    resolution: {integrity: sha512-R5NVU68TePZcgRdYUzrQX9YFNxmcyXZEPwaPv40AAgsqNyacG3iRaYVmV79jt3rWYfa0QJaqvRLUchDe2SZ6zQ==}
+  '@rspack/binding-win32-ia32-msvc@2.3.7':
+    resolution: {integrity: sha512-P8/GVtYX8/JdGhIee8NroDyVdbCrb1bWfG3nPYt64CtDEbzwoqvX4RNJX6o+znMl0cFzF3MHkKkVp6nQhDzUgQ==}
     cpu: [ia32]
     os: [win32]
 
-  '@rspack/binding-win32-x64-msvc@2.3.1':
-    resolution: {integrity: sha512-5T9DYjNPQpLbrNXjCssGd2B6xMQPlc3LxVOKHGUA1O0GV+88vBkTXAcryJ+Fo+yVEMPCzp4VvwBMGAVDpCjcSA==}
+  '@rspack/binding-win32-x64-msvc@2.3.7':
+    resolution: {integrity: sha512-JFKxwuFAB4fwHUEw76tCtsqY5ZZDJaeN3viKQAvrYJSZ5jtVAW0Sq70VtOx1lzHVpkZQkp93vGIAdnn2cNHg8A==}
     cpu: [x64]
     os: [win32]
 
-  '@rspack/binding@2.3.1':
-    resolution: {integrity: sha512-pfCJGBFNK2tnNnoDP6ZoTbOjxbKr1U2eGFDJ8bIuZQai4FBNhWQlKFmNup+X5K935XYRulZBomIBAL6GL6W2YQ==}
+  '@rspack/binding@2.3.7':
+    resolution: {integrity: sha512-lMHhmXZ56jQrnEw+Kp9HAJh10B93e+40faL+k6oVCzA8g1kqL/HpI1IzyAZBm8rXM3xXbVIlaDjafqmS9FB2vQ==}
 
-  '@rspack/cli@2.3.1':
-    resolution: {integrity: sha512-zK+Uj1XyX7a+a+SdlM5/kHEcUIWNwTXRM/4FQXEkH3FlC/c8r6dPI07kPCAa9yogF3xbfMrmXBO/4/4ip1K9VA==}
+  '@rspack/cli@2.3.7':
+    resolution: {integrity: sha512-vYXXwzSuAWEjAhNPTuYqRb/LIXP7tntAcHiBSmoq2I5VNGR22EaWzOqC1xdm4a+xnkNwBVyTBiyHVM2Ot1ASLA==}
     hasBin: true
     peerDependencies:
       '@rspack/core': ^2.3.0-0
@@ -906,8 +907,8 @@ packages:
       '@rspack/dev-server':
         optional: true
 
-  '@rspack/core@2.3.1':
-    resolution: {integrity: sha512-9BWfaiEJLgLK9U53Q4WVruBZ19Mu/XWHXHEu0UFla4lUtH8Z+/ET2m044tiqbtyIgqQyG58fMrxHeVIAiXMXHg==}
+  '@rspack/core@2.3.7':
+    resolution: {integrity: sha512-x6t5d6jq3o3hlzwj9DDhogjxqAB63nygS/gAPtDsUN61JTHZHdkieDZQoCfTbxFwuKnfcLJb/oTqwY9P1bNUQQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@module-federation/runtime-tools': ^0.24.1 || ^2.0.0
@@ -927,8 +928,8 @@ packages:
       '@rspack/core':
         optional: true
 
-  '@rspack/dev-server@2.2.2':
-    resolution: {integrity: sha512-pK4V9YJW8dkfjy6WYJ2T6DrPkcIn2yjA1HiaU146141j8UCxHok5lsplyqudLzerOhvwqMrNFmnsuXLnFbfn4Q==}
+  '@rspack/dev-server@2.2.3':
+    resolution: {integrity: sha512-MGv34e1xJaTLUUNVMFv5t1jKAO91POds8Tr0dg65XEO7a3BT3Vyw4XqfQEV9JmwZSg/6kw0NzfcDZz+ZxtN/9Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@rspack/core': ^2.0.0
@@ -1386,8 +1387,8 @@ packages:
     peerDependencies:
       postcss: ^8.1.0
 
-  axios@1.21.0:
-    resolution: {integrity: sha512-YCzXMB53Q9PZBsh7yN7wtapit4WepwcHS2fP8QhGsBxSz5YtgYobV7GGlWlAJi+RxfU77GQTQi2DSLUma42EYA==}
+  axios@1.22.0:
+    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
 
   b4a@1.9.0:
     resolution: {integrity: sha512-dpfcF9fDNR6++cthXR67iyhgqWy9CBouAvIWhIntzBG6cvK/cnIPiZQjBwi/ZqjjBEDGfoNDtmB0kTjroOJ3pQ==}
@@ -1594,11 +1595,11 @@ packages:
   caniuse-api@3.0.0:
     resolution: {integrity: sha512-bsTwuIg/BZZK/vreVTYYbSWoe2F+71P7K5QGEX+pT250DZbfU1MQ5prOKpPR+LL6uWKK3KMwMCAS74QB3Um1uw==}
 
-  caniuse-lite@1.0.30001817:
-    resolution: {integrity: sha512-uZ1JG80BwhtMalIAGPxPfmNhHyd/B/nTdr3hITWlRamSyAdUStP1Gop01e7SD5q6J90ixJvWDbvmiFVfDgn4bw==}
-
   caniuse-lite@1.0.30001823:
     resolution: {integrity: sha512-TQ5s/djDjNk1axreUW+4rULH+BmdCMLiJkhaXnO5wqivG7tITkSUj4ItIdzqdZHKaXcHAV8dhH3JxOM7/7bwqw==}
+
+  caniuse-lite@1.0.30001832:
+    resolution: {integrity: sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==}
 
   case-sensitive-paths-webpack-plugin@2.4.0:
     resolution: {integrity: sha512-roIFONhcxog0JSSWbvVAh3OocukmSgpqOH6YpMkCvav/ySIV3JKg4Dc8vYtQjYi/UxpNE36r/9v+VqTQqgkYmw==}
@@ -1692,6 +1693,9 @@ packages:
 
   colord@2.10.0:
     resolution: {integrity: sha512-AidJptpBJmjTclAp9BkLwJi0T93fo5epJnbaZslpg6QVzpHjAiveF55mE9AcUJiGMqRHgMDY8soMsQtuNYMHfw==}
+
+  colord@2.14.1:
+    resolution: {integrity: sha512-oAnRdUZtIoONz9y5JZEM/Ogg4m/eYIvpCvzFZIFOPfraLqVYTmevf61yeIhcLq/9EXztGOwF4O36pCu143BqGw==}
 
   colorette@2.0.20:
     resolution: {integrity: sha512-IfEDxwoWIjkeXL1eXcDiow4UbKjhLdq6/EuSVR9GMN7KVH3r9gQ83e73hsz1Nd1T3ijd5xv1wcWRYO+D6kCI2w==}
@@ -2487,6 +2491,15 @@ packages:
       debug:
         optional: true
 
+  follow-redirects@1.16.3:
+    resolution: {integrity: sha512-toOSoqN6d51Wjf1aOFJYcoVv1aND9rj/CwjLU0Vz40oDuSpWDayCeKe4JpL5NL0WdFvoOOCI3BRo69HahjbR1A==}
+    engines: {node: '>=4.0'}
+    peerDependencies:
+      debug: '*'
+    peerDependenciesMeta:
+      debug:
+        optional: true
+
   form-data@4.0.6:
     resolution: {integrity: sha512-vKatAh4SlVfgbv+YtmhiRjhEMJsYpsG1Y2rMQtR+SVSbytsSD1YGzDIcrAJmdFec88u/+VoGmxnl+80gL1tRCQ==}
     engines: {node: '>= 6'}
@@ -2645,8 +2658,8 @@ packages:
     engines: {node: '>=12'}
     hasBin: true
 
-  html-rspack-plugin@6.1.11:
-    resolution: {integrity: sha512-aWPstu/jzOFh0BoY9eHtUp3yJp+01CdHuTxnw3RR5Uv9wAl8pAtokzaF7SWYivqZWAA2P+DYCZVmLnp23HfuGQ==}
+  html-rspack-plugin@6.1.12:
+    resolution: {integrity: sha512-IbuYf56UO03JVvBRHBohlUAVFKgE0m9c6CTT6+gnbmHoZ5uHXQcREiZNIsgmR1vqagwrB9KVJrneFwYxzYlXKA==}
     engines: {node: '>=16.20.2'}
     peerDependencies:
       '@rspack/core': ^1.0.0 || ^2.0.0
@@ -2940,8 +2953,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  lint-staged@17.6.0:
-    resolution: {integrity: sha512-nOhBfYkZEwkFtNzD5pK9s9LkcWoxJ+whLzEnhqi9nl7zTB5n7tg8+9iYgMGx2Wm3VlLu8cbNj0RACzY+nWi5iQ==}
+  lint-staged@17.7.0:
+    resolution: {integrity: sha512-Sd6NxkMgy7tSRicpCTSUWxnE6gIdAdaZvHGqo/AVlhkosx5YbN+TGAY5Vz8qMn/4KKTceXRQidrkYd6paMybRw==}
     engines: {node: '>=22.22.1'}
     hasBin: true
 
@@ -3014,8 +3027,8 @@ packages:
     resolution: {integrity: sha512-g3FeP20LNwhALb/6Cz6Dd4F2ngze0jz7tbzrD2wAV+o9FeNHe4rL+yK2md0J/fiSf1sa1ADhXqi5+oVwOM/eGw==}
     engines: {node: '>=8'}
 
-  marked@18.1.3:
-    resolution: {integrity: sha512-9ChMH8EVVgjgID49nsL6IWxWk5c6GtAsq/xw7U1ggkjkU5AGuv68oLTVlFRtvcUYZtpbNyjyvGo3YDu0fGapiw==}
+  marked@18.4.1:
+    resolution: {integrity: sha512-t0LCLuEv9HH38OZDnLhwUQZ/bwCeg0tK8eY3ssZHKEtiYW0nS5CKWqwETSt/pP6OC46Zwa26S1m5bwbjKTJgPA==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -3632,8 +3645,8 @@ packages:
     resolution: {integrity: sha512-7qASPzhKF2l2KLboRZux8CCTRMdGiV08vWmyKzPz22qZ7ZjQBOeY7rNzNoCLSUiftJ7HUq0GERHmxw/t0dCdMw==}
     engines: {node: '>=4'}
 
-  postcss-selector-parser@7.1.7:
-    resolution: {integrity: sha512-wWBro/7hJ40ye6TPiXkUQoXKCw23xSsjriUvqd7Uls9Sso3oLiON1flc18cCdnjgCRXw4fBVqUJJeOdDTh3P3g==}
+  postcss-selector-parser@7.2.1:
+    resolution: {integrity: sha512-GwxlMgTTXwIom+ebC7an3k6RaJDwklRQQnfiXsLPGicu8FYV/k/+1/9YY2OU2+r938H2t4X0TDxoif+HP2rjzQ==}
     engines: {node: '>=4'}
 
   postcss-sorting@10.0.0:
@@ -3662,6 +3675,10 @@ packages:
 
   postcss@8.5.31:
     resolution: {integrity: sha512-YUbWYCgErwnMAVkjUnYa+KlMBzGpHwiIt/DE7f0G33AuX2LH9UcTk6KgWxd3zRU+pN3u/C+Xl3EnMLM4Hea7Sg==}
+    engines: {node: ^10 || ^12 || >=14}
+
+  postcss@8.5.34:
+    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
   prelude-ls@1.1.2:
@@ -3700,10 +3717,6 @@ packages:
   proxy-addr@2.0.8:
     resolution: {integrity: sha512-5nnx0yGyVUcY6t9RnWcARWtwT9F1D8O9rt08htPvnd49W1IgZtmLkhu9WfMzQj1cFxjHIO6connUNVW5k7AVyQ==}
     engines: {node: '>= 0.10'}
-
-  proxy-from-env@2.1.0:
-    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
-    engines: {node: '>=10'}
 
   pseudomap@1.0.2:
     resolution: {integrity: sha512-b/YwNhb8lk1Zz2+bXXpS/LK9OisiZZ1SNsSLxN1x2OXVEhW2Ckr/7mWE5vrC1ZTiJlD9g19jWszTmJsB+oEpFQ==}
@@ -4052,6 +4065,10 @@ packages:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
     engines: {node: '>=0.10.0'}
 
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
+    engines: {node: '>=6.0.0'}
+
   source-map-support@0.5.21:
     resolution: {integrity: sha512-uBHU3L3czsIyYXKX88fdrGovxdSCoTGDRZ6SYXtSRxLZUzHg5P/66Ht6uoUlHu9EZod+inXhKo3qQgwXUT/y1w==}
 
@@ -4103,9 +4120,9 @@ packages:
   streamx@2.28.1:
     resolution: {integrity: sha512-zEzXb0s5Cds7tqMH6rhZ05lcJydCWiQPEwiNngVqzsxCc962vLY4Uw+mW7od8kDH258k2Uz/JrOkdIAAhSh9VA==}
 
-  string-argv@0.3.2:
-    resolution: {integrity: sha512-aqD2Q0144Z+/RqG52NeHEkZauTAUWJO8c6yTftGJKO3Tja5tUgIfmIl6kExvhtxSDP7fXB6DvzkfMpCd/F3G+Q==}
-    engines: {node: '>=0.6.19'}
+  string-argv@0.4.0:
+    resolution: {integrity: sha512-UOtaksJ3SK3KLHba2i9I27fvuZNfBlImDP5wKsCOxCDMRDNxlipCe8rmnUAaDpqlQ93upnA0SzF2pjWhttozSA==}
+    engines: {node: '>=16.20.0'}
 
   string-width@2.1.1:
     resolution: {integrity: sha512-nOqH59deCq9SRHlxq1Aw85Jnt4w6KvLKqWVik6oA9ZklXLNIOlqg4F2yrT1MVaTjAqvVwdfeZ7w7aCvJD7ugkw==}
@@ -4168,11 +4185,11 @@ packages:
     peerDependencies:
       stylelint: '>= 11.x < 15'
 
-  stylelint-config-recess-order@7.10.0:
-    resolution: {integrity: sha512-sFQHOOwNYt8upCv4B7tY1EZ+iC1A7nTV7FbzsJOLdsoueFceMinE3Vf4cJPJj82raSZlfMa5ZOyheMRAh6vj6g==}
+  stylelint-config-recess-order@7.10.2:
+    resolution: {integrity: sha512-KZZTagoOcnqljXAeNeyFR7p+gs5axByiCbMdjx3KY2erCgSg79yZf/zL2DwVTfZwi6qS8t/mhlpxF+zo4Ru19A==}
     peerDependencies:
-      stylelint: ^16.18.0 || ^17.0.0
-      stylelint-order: ^7.0.0 || ^8.0.0
+      stylelint: ^16.18.0 || ^17.0.0 || ^18.0.0
+      stylelint-order: ^7.0.0 || ^8.0.0 || ^9.0.0
 
   stylelint-order@8.1.2:
     resolution: {integrity: sha512-A+bxnIMVmzkWr6KlIwHnjQqTWBXPlIixoJa962BpK1N5bkhq3lXhKHjs4fY8ecooktjd3B3TtRiqoLSj+MfbxQ==}
@@ -4180,8 +4197,8 @@ packages:
     peerDependencies:
       stylelint: ^16.18.0 || ^17.0.0
 
-  stylelint@18.0.0:
-    resolution: {integrity: sha512-kI10GsHXQvsH/AcklVZdQgwDuxtHi+A+h1Ujzd7h9LDf3e5jQiLQkWFlPtpynX3E6oVWHG1wo9v6dL0Mr+nnSA==}
+  stylelint@18.2.0:
+    resolution: {integrity: sha512-QTXlfi4m+jnei3ZgWOk4NqtLdCXEGNaM8MYAu9mCx+f+WrXJXL6qZiM9mA/GU8ZFZLZry/8vxFwPJTBVcy5MfQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
@@ -4303,8 +4320,8 @@ packages:
   tiny-emitter@2.1.0:
     resolution: {integrity: sha512-NB6Dk1A9xgQPMoGqC5CVXn123gWyte215ONT5Pp5a0yt4nlEoO1ZWeCwpncaekPHXO60i47ihFnZPiRPjRMq4Q==}
 
-  tinyexec@1.3.1:
-    resolution: {integrity: sha512-GCvB3aoys96IuDFBMcTB46JOR6mdMtAToqwiW8JlWhsoh1mhHi/xn9ss/Dg7N555GiJyEt2qzoG/NHCwM6h1EA==}
+  tinyexec@1.5.1:
+    resolution: {integrity: sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==}
     engines: {node: '>=18'}
 
   tinyglobby@0.2.17:
@@ -4415,6 +4432,7 @@ packages:
 
   uuid@8.3.2:
     resolution: {integrity: sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   v8-compile-cache@2.4.0:
@@ -5428,7 +5446,7 @@ snapshots:
       '@babel/helper-string-parser': 7.29.7
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@csstools/css-calc@3.4.3(@csstools/css-parser-algorithms@4.0.2(@csstools/css-tokenizer@4.0.2))(@csstools/css-tokenizer@4.0.2)':
+  '@csstools/css-calc@3.4.4(@csstools/css-parser-algorithms@4.0.2(@csstools/css-tokenizer@4.0.2))(@csstools/css-tokenizer@4.0.2)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.2(@csstools/css-tokenizer@4.0.2)
       '@csstools/css-tokenizer': 4.0.2
@@ -5437,39 +5455,39 @@ snapshots:
     dependencies:
       '@csstools/css-tokenizer': 4.0.2
 
-  '@csstools/css-syntax-patches-for-csstree@1.1.15(css-tree@3.2.1)':
+  '@csstools/css-syntax-patches-for-csstree@1.1.17(css-tree@3.2.1)':
     optionalDependencies:
       css-tree: 3.2.1
 
   '@csstools/css-tokenizer@4.0.2': {}
 
-  '@csstools/media-query-list-parser@5.0.2(@csstools/css-parser-algorithms@4.0.2(@csstools/css-tokenizer@4.0.2))(@csstools/css-tokenizer@4.0.2)':
+  '@csstools/media-query-list-parser@5.0.3(@csstools/css-parser-algorithms@4.0.2(@csstools/css-tokenizer@4.0.2))(@csstools/css-tokenizer@4.0.2)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.2(@csstools/css-tokenizer@4.0.2)
       '@csstools/css-tokenizer': 4.0.2
 
-  '@csstools/selector-resolve-nested@4.0.2(postcss-selector-parser@7.1.7)':
+  '@csstools/selector-resolve-nested@4.0.2(postcss-selector-parser@7.2.1)':
     dependencies:
-      postcss-selector-parser: 7.1.7
+      postcss-selector-parser: 7.2.1
 
-  '@csstools/selector-specificity@6.0.1(postcss-selector-parser@7.1.7)':
+  '@csstools/selector-specificity@6.0.1(postcss-selector-parser@7.2.1)':
     dependencies:
-      postcss-selector-parser: 7.1.7
+      postcss-selector-parser: 7.2.1
 
   '@discoveryjs/json-ext@0.5.7': {}
 
-  '@emnapi/core@1.11.3':
+  '@emnapi/core@2.0.0-beta.3':
     dependencies:
-      '@emnapi/wasi-threads': 1.2.3
+      '@emnapi/wasi-threads': 2.2.0
       tslib: 2.8.1
     optional: true
 
-  '@emnapi/runtime@1.11.3':
+  '@emnapi/runtime@2.0.0-beta.3':
     dependencies:
       tslib: 2.8.1
     optional: true
 
-  '@emnapi/wasi-threads@1.2.3':
+  '@emnapi/wasi-threads@2.2.0':
     dependencies:
       tslib: 2.8.1
     optional: true
@@ -5511,10 +5529,10 @@ snapshots:
 
   '@leichtgewicht/ip-codec@2.0.5': {}
 
-  '@napi-rs/wasm-runtime@1.1.6(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@napi-rs/wasm-runtime@1.2.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)':
     dependencies:
-      '@emnapi/core': 1.11.3
-      '@emnapi/runtime': 1.11.3
+      '@emnapi/core': 2.0.0-beta.3
+      '@emnapi/runtime': 2.0.0-beta.3
       '@tybys/wasm-util': 0.10.4
     optional: true
 
@@ -5536,87 +5554,87 @@ snapshots:
 
   '@polka/url@1.0.0-next.29': {}
 
-  '@rspack/binding-darwin-arm64@2.3.1':
+  '@rspack/binding-darwin-arm64@2.3.7':
     optional: true
 
-  '@rspack/binding-darwin-x64@2.3.1':
+  '@rspack/binding-darwin-x64@2.3.7':
     optional: true
 
-  '@rspack/binding-linux-arm64-gnu@2.3.1':
+  '@rspack/binding-linux-arm64-gnu@2.3.7':
     optional: true
 
-  '@rspack/binding-linux-arm64-musl@2.3.1':
+  '@rspack/binding-linux-arm64-musl@2.3.7':
     optional: true
 
-  '@rspack/binding-linux-ppc64-gnu@2.3.1':
+  '@rspack/binding-linux-ppc64-gnu@2.3.7':
     optional: true
 
-  '@rspack/binding-linux-riscv64-gnu@2.3.1':
+  '@rspack/binding-linux-riscv64-gnu@2.3.7':
     optional: true
 
-  '@rspack/binding-linux-riscv64-musl@2.3.1':
+  '@rspack/binding-linux-riscv64-musl@2.3.7':
     optional: true
 
-  '@rspack/binding-linux-s390x-gnu@2.3.1':
+  '@rspack/binding-linux-s390x-gnu@2.3.7':
     optional: true
 
-  '@rspack/binding-linux-x64-gnu@2.3.1':
+  '@rspack/binding-linux-x64-gnu@2.3.7':
     optional: true
 
-  '@rspack/binding-linux-x64-musl@2.3.1':
+  '@rspack/binding-linux-x64-musl@2.3.7':
     optional: true
 
-  '@rspack/binding-wasm32-wasi@2.3.1':
+  '@rspack/binding-wasm32-wasi@2.3.7':
     dependencies:
-      '@emnapi/core': 1.11.3
-      '@emnapi/runtime': 1.11.3
-      '@napi-rs/wasm-runtime': 1.1.6(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@emnapi/core': 2.0.0-beta.3
+      '@emnapi/runtime': 2.0.0-beta.3
+      '@napi-rs/wasm-runtime': 1.2.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
     optional: true
 
-  '@rspack/binding-win32-arm64-msvc@2.3.1':
+  '@rspack/binding-win32-arm64-msvc@2.3.7':
     optional: true
 
-  '@rspack/binding-win32-ia32-msvc@2.3.1':
+  '@rspack/binding-win32-ia32-msvc@2.3.7':
     optional: true
 
-  '@rspack/binding-win32-x64-msvc@2.3.1':
+  '@rspack/binding-win32-x64-msvc@2.3.7':
     optional: true
 
-  '@rspack/binding@2.3.1':
+  '@rspack/binding@2.3.7':
     optionalDependencies:
-      '@rspack/binding-darwin-arm64': 2.3.1
-      '@rspack/binding-darwin-x64': 2.3.1
-      '@rspack/binding-linux-arm64-gnu': 2.3.1
-      '@rspack/binding-linux-arm64-musl': 2.3.1
-      '@rspack/binding-linux-ppc64-gnu': 2.3.1
-      '@rspack/binding-linux-riscv64-gnu': 2.3.1
-      '@rspack/binding-linux-riscv64-musl': 2.3.1
-      '@rspack/binding-linux-s390x-gnu': 2.3.1
-      '@rspack/binding-linux-x64-gnu': 2.3.1
-      '@rspack/binding-linux-x64-musl': 2.3.1
-      '@rspack/binding-wasm32-wasi': 2.3.1
-      '@rspack/binding-win32-arm64-msvc': 2.3.1
-      '@rspack/binding-win32-ia32-msvc': 2.3.1
-      '@rspack/binding-win32-x64-msvc': 2.3.1
+      '@rspack/binding-darwin-arm64': 2.3.7
+      '@rspack/binding-darwin-x64': 2.3.7
+      '@rspack/binding-linux-arm64-gnu': 2.3.7
+      '@rspack/binding-linux-arm64-musl': 2.3.7
+      '@rspack/binding-linux-ppc64-gnu': 2.3.7
+      '@rspack/binding-linux-riscv64-gnu': 2.3.7
+      '@rspack/binding-linux-riscv64-musl': 2.3.7
+      '@rspack/binding-linux-s390x-gnu': 2.3.7
+      '@rspack/binding-linux-x64-gnu': 2.3.7
+      '@rspack/binding-linux-x64-musl': 2.3.7
+      '@rspack/binding-wasm32-wasi': 2.3.7
+      '@rspack/binding-win32-arm64-msvc': 2.3.7
+      '@rspack/binding-win32-ia32-msvc': 2.3.7
+      '@rspack/binding-win32-x64-msvc': 2.3.7
 
-  '@rspack/cli@2.3.1(@rspack/core@2.3.1)(@rspack/dev-server@2.2.2(@rspack/core@2.3.1))':
+  '@rspack/cli@2.3.7(@rspack/core@2.3.7)(@rspack/dev-server@2.2.3(@rspack/core@2.3.7))':
     dependencies:
-      '@rspack/core': 2.3.1
+      '@rspack/core': 2.3.7
     optionalDependencies:
-      '@rspack/dev-server': 2.2.2(@rspack/core@2.3.1)
+      '@rspack/dev-server': 2.2.3(@rspack/core@2.3.7)
 
-  '@rspack/core@2.3.1':
+  '@rspack/core@2.3.7':
     dependencies:
-      '@rspack/binding': 2.3.1
+      '@rspack/binding': 2.3.7
 
-  '@rspack/dev-middleware@2.0.6(@rspack/core@2.3.1)':
+  '@rspack/dev-middleware@2.0.6(@rspack/core@2.3.7)':
     optionalDependencies:
-      '@rspack/core': 2.3.1
+      '@rspack/core': 2.3.7
 
-  '@rspack/dev-server@2.2.2(@rspack/core@2.3.1)':
+  '@rspack/dev-server@2.2.3(@rspack/core@2.3.7)':
     dependencies:
-      '@rspack/core': 2.3.1
-      '@rspack/dev-middleware': 2.0.6(@rspack/core@2.3.1)
+      '@rspack/core': 2.3.7
+      '@rspack/dev-middleware': 2.0.6(@rspack/core@2.3.7)
 
   '@rspack/lite-tapable@1.3.0': {}
 
@@ -5628,13 +5646,13 @@ snapshots:
 
   '@sideway/pinpoint@2.0.0': {}
 
-  '@soda/friendly-errors-webpack-plugin@1.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))':
+  '@soda/friendly-errors-webpack-plugin@1.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))':
     dependencies:
       chalk: 3.0.0
       error-stack-parser: 2.1.4
       string-width: 4.2.3
       strip-ansi: 6.0.1
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
   '@soda/get-current-script@1.0.2': {}
 
@@ -5868,15 +5886,15 @@ snapshots:
 
   '@vue/cli-overlay@5.0.9': {}
 
-  '@vue/cli-plugin-babel@5.0.9(@vue/cli-service@5.0.9(@rspack/core@2.3.1)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0))(clean-css@5.3.3)(core-js@3.51.0)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(supports-color@8.1.1)(svgo@2.8.4)(vue@2.7.16)':
+  '@vue/cli-plugin-babel@5.0.9(@vue/cli-service@5.0.9(@rspack/core@2.3.7)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0))(clean-css@5.3.3)(core-js@3.51.0)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(supports-color@8.1.1)(svgo@2.8.4)(vue@2.7.16)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@vue/babel-preset-app': 5.0.9(@babel/core@7.29.7(supports-color@8.1.1))(core-js@3.51.0)(supports-color@8.1.1)(vue@2.7.16)
-      '@vue/cli-service': 5.0.9(@rspack/core@2.3.1)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0)
+      '@vue/cli-service': 5.0.9(@rspack/core@2.3.7)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0)
       '@vue/cli-shared-utils': 5.0.9
-      babel-loader: 8.4.1(@babel/core@7.29.7(supports-color@8.1.1))(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
-      thread-loader: 3.0.4(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      babel-loader: 8.4.1(@babel/core@7.29.7(supports-color@8.1.1))(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
+      thread-loader: 3.0.4(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -5900,29 +5918,29 @@ snapshots:
       - vue
       - webpack-cli
 
-  '@vue/cli-plugin-router@5.0.9(@vue/cli-service@5.0.9(@rspack/core@2.3.1)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0))':
+  '@vue/cli-plugin-router@5.0.9(@vue/cli-service@5.0.9(@rspack/core@2.3.7)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0))':
     dependencies:
-      '@vue/cli-service': 5.0.9(@rspack/core@2.3.1)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0)
+      '@vue/cli-service': 5.0.9(@rspack/core@2.3.7)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0)
       '@vue/cli-shared-utils': 5.0.9
     transitivePeerDependencies:
       - encoding
 
-  '@vue/cli-plugin-vuex@5.0.9(@vue/cli-service@5.0.9(@rspack/core@2.3.1)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0))':
+  '@vue/cli-plugin-vuex@5.0.9(@vue/cli-service@5.0.9(@rspack/core@2.3.7)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0))':
     dependencies:
-      '@vue/cli-service': 5.0.9(@rspack/core@2.3.1)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0)
+      '@vue/cli-service': 5.0.9(@rspack/core@2.3.7)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0)
 
-  '@vue/cli-service@5.0.9(@rspack/core@2.3.1)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0)':
+  '@vue/cli-service@5.0.9(@rspack/core@2.3.7)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0)':
     dependencies:
       '@babel/helper-compilation-targets': 7.29.7
-      '@soda/friendly-errors-webpack-plugin': 1.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      '@soda/friendly-errors-webpack-plugin': 1.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       '@soda/get-current-script': 1.0.2
       '@types/minimist': 1.2.5
       '@vue/cli-overlay': 5.0.9
-      '@vue/cli-plugin-router': 5.0.9(@vue/cli-service@5.0.9(@rspack/core@2.3.1)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0))
-      '@vue/cli-plugin-vuex': 5.0.9(@vue/cli-service@5.0.9(@rspack/core@2.3.1)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0))
+      '@vue/cli-plugin-router': 5.0.9(@vue/cli-service@5.0.9(@rspack/core@2.3.7)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0))
+      '@vue/cli-plugin-vuex': 5.0.9(@vue/cli-service@5.0.9(@rspack/core@2.3.7)(@vue/compiler-sfc@3.5.44)(clean-css@5.3.3)(csso@4.2.0)(html-minifier-terser@6.1.0)(lodash@4.18.1)(sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(supports-color@8.1.1)(svgo@2.8.4)(vue-template-compiler@2.7.16)(vue@2.7.16)(webpack-sources@3.6.0))
       '@vue/cli-shared-utils': 5.0.9
       '@vue/component-compiler-utils': 3.3.0(lodash@4.18.1)
-      '@vue/vue-loader-v15': vue-loader@15.9.8(@vue/compiler-sfc@3.5.44)(css-loader@6.11.0(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(lodash@4.18.1)(vue-template-compiler@2.7.16)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      '@vue/vue-loader-v15': vue-loader@15.9.8(@vue/compiler-sfc@3.5.44)(css-loader@6.11.0(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(lodash@4.18.1)(vue-template-compiler@2.7.16)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       '@vue/web-component-wrapper': 1.3.0
       acorn: 8.19.0
       acorn-walk: 8.3.5
@@ -5933,9 +5951,9 @@ snapshots:
       cli-highlight: 2.1.11
       clipboardy: 2.3.0
       cliui: 7.0.4
-      copy-webpack-plugin: 9.1.0(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
-      css-loader: 6.11.0(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
-      css-minimizer-webpack-plugin: 3.4.1(clean-css@5.3.3)(csso@4.2.0)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      copy-webpack-plugin: 9.1.0(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
+      css-loader: 6.11.0(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
+      css-minimizer-webpack-plugin: 3.4.1(clean-css@5.3.3)(csso@4.2.0)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       cssnano: 5.1.15(postcss@8.5.31)
       debug: 4.4.3(supports-color@8.1.1)
       default-gateway: 6.0.3
@@ -5944,32 +5962,32 @@ snapshots:
       fs-extra: 9.1.0
       globby: 11.1.0
       hash-sum: 2.0.0
-      html-webpack-plugin: 5.6.8(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      html-webpack-plugin: 5.6.8(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       is-file-esm: 1.0.0
       launch-editor-middleware: 2.14.2
       lodash.defaultsdeep: 4.6.1
       lodash.mapvalues: 4.6.0
-      mini-css-extract-plugin: 2.10.2(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      mini-css-extract-plugin: 2.10.2(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       minimist: 1.2.8
       module-alias: 2.3.4
       portfinder: 1.0.38(supports-color@8.1.1)
       postcss: 8.5.31
-      postcss-loader: 6.2.1(postcss@8.5.31)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
-      progress-webpack-plugin: 1.0.16(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      postcss-loader: 6.2.1(postcss@8.5.31)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
+      progress-webpack-plugin: 1.0.16(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       ssri: 8.0.1
-      terser-webpack-plugin: 5.6.1(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
-      thread-loader: 3.0.4(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
-      vue-loader: 17.4.2(@vue/compiler-sfc@3.5.44)(vue@2.7.16)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      terser-webpack-plugin: 5.6.1(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
+      thread-loader: 3.0.4(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
+      vue-loader: 17.4.2(@vue/compiler-sfc@3.5.44)(vue@2.7.16)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       vue-style-loader: 4.1.3
       webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
       webpack-bundle-analyzer: 4.10.2
       webpack-chain: 6.5.1
-      webpack-dev-server: 4.15.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      webpack-dev-server: 4.15.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       webpack-merge: 5.10.0
       webpack-virtual-modules: 0.4.6
       whatwg-fetch: 3.6.20
     optionalDependencies:
-      sass-loader: 10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      sass-loader: 10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       vue-template-compiler: 2.7.16
       webpack-sources: 3.6.0
     transitivePeerDependencies:
@@ -6388,18 +6406,17 @@ snapshots:
   autoprefixer@10.6.1(postcss@8.5.31):
     dependencies:
       browserslist: 4.29.4
-      caniuse-lite: 1.0.30001817
+      caniuse-lite: 1.0.30001823
       fraction.js: 5.3.4
       picocolors: 1.1.1
       postcss: 8.5.31
       postcss-value-parser: 4.2.0
 
-  axios@1.21.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
+  axios@1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
-      follow-redirects: 1.16.1(debug@4.4.3(supports-color@8.1.1))
+      follow-redirects: 1.16.3(debug@4.4.3(supports-color@8.1.1))
       form-data: 4.0.6
       https-proxy-agent: 5.0.1(supports-color@8.1.1)
-      proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -6420,22 +6437,22 @@ snapshots:
 
   babel-helper-vue-jsx-merge-props@2.0.3: {}
 
-  babel-loader@10.1.1(@babel/core@7.29.7(supports-color@8.1.1))(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  babel-loader@10.1.1(@babel/core@7.29.7(supports-color@8.1.1))(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       find-up: 5.0.0
     optionalDependencies:
-      '@rspack/core': 2.3.1
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      '@rspack/core': 2.3.7
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
-  babel-loader@8.4.1(@babel/core@7.29.7(supports-color@8.1.1))(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  babel-loader@8.4.1(@babel/core@7.29.7(supports-color@8.1.1))(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       find-cache-dir: 3.3.2
       loader-utils: 2.0.4
       make-dir: 3.1.0
       schema-utils: 2.7.1
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
   babel-plugin-dynamic-import-node@2.3.3:
     dependencies:
@@ -6554,7 +6571,7 @@ snapshots:
       http-errors: 2.0.1
       iconv-lite: 0.7.3
       on-finished: 2.4.1
-      qs: 6.16.1
+      qs: 6.17.1
       raw-body: 3.0.2
       type-is: 2.1.0
     transitivePeerDependencies:
@@ -6583,7 +6600,7 @@ snapshots:
   browserslist@4.29.4:
     dependencies:
       baseline-browser-mapping: 2.11.29
-      caniuse-lite: 1.0.30001823
+      caniuse-lite: 1.0.30001832
       electron-to-chromium: 1.5.459
       node-releases: 2.0.59
       update-browserslist-db: 1.3.4(browserslist@4.29.4)
@@ -6633,13 +6650,13 @@ snapshots:
   caniuse-api@3.0.0:
     dependencies:
       browserslist: 4.29.4
-      caniuse-lite: 1.0.30001817
+      caniuse-lite: 1.0.30001823
       lodash.memoize: 4.1.2
       lodash.uniq: 4.5.0
 
-  caniuse-lite@1.0.30001817: {}
-
   caniuse-lite@1.0.30001823: {}
+
+  caniuse-lite@1.0.30001832: {}
 
   case-sensitive-paths-webpack-plugin@2.4.0: {}
 
@@ -6750,6 +6767,8 @@ snapshots:
 
   colord@2.10.0: {}
 
+  colord@2.14.1: {}
+
   colorette@2.0.20: {}
 
   combined-stream@1.0.8:
@@ -6815,7 +6834,7 @@ snapshots:
 
   cookie@0.7.2: {}
 
-  copy-webpack-plugin@9.1.0(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  copy-webpack-plugin@9.1.0(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       fast-glob: 3.3.3
       glob-parent: 6.0.2
@@ -6823,7 +6842,7 @@ snapshots:
       normalize-path: 3.0.0
       schema-utils: 3.3.0
       serialize-javascript: 6.0.2
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
   core-js-compat@3.51.0:
     dependencies:
@@ -6873,7 +6892,7 @@ snapshots:
     dependencies:
       postcss: 8.5.31
 
-  css-loader@6.11.0(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  css-loader@6.11.0(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       icss-utils: 5.1.0(postcss@8.5.31)
       postcss: 8.5.31
@@ -6884,10 +6903,10 @@ snapshots:
       postcss-value-parser: 4.2.0
       semver: 7.8.5
     optionalDependencies:
-      '@rspack/core': 2.3.1
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      '@rspack/core': 2.3.7
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
-  css-loader@7.1.5(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  css-loader@7.1.5(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       icss-utils: 5.1.0(postcss@8.5.31)
       postcss: 8.5.31
@@ -6898,18 +6917,18 @@ snapshots:
       postcss-value-parser: 4.2.0
       semver: 7.8.5
     optionalDependencies:
-      '@rspack/core': 2.3.1
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      '@rspack/core': 2.3.7
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
-  css-minimizer-webpack-plugin@3.4.1(clean-css@5.3.3)(csso@4.2.0)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  css-minimizer-webpack-plugin@3.4.1(clean-css@5.3.3)(csso@4.2.0)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       cssnano: 5.1.15(postcss@8.5.31)
       jest-worker: 27.5.1
       postcss: 8.5.31
-      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       serialize-javascript: 6.0.2
       source-map: 0.6.1
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
     optionalDependencies:
       clean-css: 5.3.3
       csso: 4.2.0
@@ -7454,6 +7473,10 @@ snapshots:
     optionalDependencies:
       debug: 4.4.3(supports-color@8.1.1)
 
+  follow-redirects@1.16.3(debug@4.4.3(supports-color@8.1.1)):
+    optionalDependencies:
+      debug: 4.4.3(supports-color@8.1.1)
+
   form-data@4.0.6:
     dependencies:
       asynckit: 0.4.0
@@ -7617,15 +7640,15 @@ snapshots:
       relateurl: 0.2.7
       terser: 5.51.2
 
-  html-rspack-plugin@6.1.11(@rspack/core@2.3.1):
+  html-rspack-plugin@6.1.12(@rspack/core@2.3.7):
     dependencies:
       '@rspack/lite-tapable': 1.3.0
     optionalDependencies:
-      '@rspack/core': 2.3.1
+      '@rspack/core': 2.3.7
 
   html-tags@2.0.0: {}
 
-  html-webpack-plugin@5.6.8(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  html-webpack-plugin@5.6.8(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       '@types/html-minifier-terser': 6.1.0
       html-minifier-terser: 6.1.0
@@ -7633,8 +7656,8 @@ snapshots:
       pretty-error: 4.0.0
       tapable: 2.3.3
     optionalDependencies:
-      '@rspack/core': 2.3.1
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      '@rspack/core': 2.3.7
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
   htmlparser2@6.1.0:
     dependencies:
@@ -7885,11 +7908,11 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  lint-staged@17.6.0:
+  lint-staged@17.7.0:
     dependencies:
       picomatch: 4.0.7
-      string-argv: 0.3.2
-      tinyexec: 1.3.1
+      string-argv: 0.4.0
+      tinyexec: 1.5.1
     optionalDependencies:
       yaml: 2.9.1
 
@@ -7965,7 +7988,7 @@ snapshots:
     dependencies:
       semver: 6.3.1
 
-  marked@18.1.3: {}
+  marked@18.4.1: {}
 
   math-intrinsics@1.1.0: {}
 
@@ -8016,11 +8039,11 @@ snapshots:
 
   mimic-fn@2.1.0: {}
 
-  mini-css-extract-plugin@2.10.2(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  mini-css-extract-plugin@2.10.2(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
-      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       tapable: 2.3.3
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
   minimalistic-assert@1.0.1: {}
 
@@ -8034,19 +8057,34 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.13.1(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  minimizer-webpack-plugin@5.13.1(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
-      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       terser: 5.51.2
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
     optionalDependencies:
       clean-css: 5.3.3
       cssnano: 5.1.15(postcss@8.5.31)
       csso: 4.2.0
       html-minifier-terser: 6.1.0
       postcss: 8.5.31
+      svgo: 2.8.4
+
+  minimizer-webpack-plugin@5.13.1(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
+    dependencies:
+      '@jridgewell/trace-mapping': 0.3.31
+      jest-worker: 27.5.1
+      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
+      terser: 5.51.2
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
+    optionalDependencies:
+      clean-css: 5.3.3
+      cssnano: 5.1.15(postcss@8.5.31)
+      csso: 4.2.0
+      html-minifier-terser: 6.1.0
+      postcss: 8.5.34
       svgo: 2.8.4
 
   minipass@3.3.6:
@@ -8329,13 +8367,13 @@ snapshots:
     dependencies:
       postcss: 8.5.31
 
-  postcss-loader@6.2.1(postcss@8.5.31)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  postcss-loader@6.2.1(postcss@8.5.31)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       cosmiconfig: 7.1.0
       klona: 2.0.6
       postcss: 8.5.31
       semver: 7.8.5
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
   postcss-merge-longhand@5.1.7(postcss@8.5.31):
     dependencies:
@@ -8459,9 +8497,9 @@ snapshots:
       postcss: 8.5.31
       postcss-value-parser: 4.2.0
 
-  postcss-safe-parser@7.1.0(postcss@8.5.31):
+  postcss-safe-parser@7.1.0(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.31
+      postcss: 8.5.34
 
   postcss-selector-parser@6.1.4:
     dependencies:
@@ -8473,9 +8511,8 @@ snapshots:
       cssesc: 3.0.0
       util-deprecate: 1.0.2
 
-  postcss-selector-parser@7.1.7:
+  postcss-selector-parser@7.2.1:
     dependencies:
-      cssesc: 3.0.0
       util-deprecate: 1.0.2
 
   postcss-sorting@10.0.0(postcss@8.5.31):
@@ -8506,6 +8543,12 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.2
 
+  postcss@8.5.34:
+    dependencies:
+      nanoid: 3.3.20
+      picocolors: 1.1.1
+      source-map-js: 1.3.0
+
   prelude-ls@1.1.2: {}
 
   prettier-linter-helpers@1.0.1:
@@ -8523,12 +8566,12 @@ snapshots:
 
   process@0.11.10: {}
 
-  progress-webpack-plugin@1.0.16(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  progress-webpack-plugin@1.0.16(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       chalk: 2.4.2
       figures: 2.0.0
       log-update: 2.3.0
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
   progress@2.0.3: {}
 
@@ -8536,8 +8579,6 @@ snapshots:
     dependencies:
       forwarded: 0.2.0
       ipaddr.js: 1.9.1
-
-  proxy-from-env@2.1.0: {}
 
   pseudomap@1.0.2: {}
 
@@ -8729,14 +8770,14 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  sass-loader@10.5.2(sass@1.32.13)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       klona: 2.0.6
       loader-utils: 2.0.4
       neo-async: 2.6.2
       schema-utils: 3.3.0
       semver: 7.8.5
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
     optionalDependencies:
       sass: 1.32.13
 
@@ -8758,14 +8799,14 @@ snapshots:
       ajv: 6.15.0
       ajv-keywords: 3.5.2(ajv@6.15.0)
 
-  schema-utils@4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  schema-utils@4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
   screenfull@5.2.0: {}
 
@@ -8914,6 +8955,8 @@ snapshots:
 
   source-map-js@1.2.2: {}
 
+  source-map-js@1.3.0: {}
+
   source-map-support@0.5.21:
     dependencies:
       buffer-from: 1.1.2
@@ -8979,7 +9022,7 @@ snapshots:
       - bare-abort-controller
       - react-native-b4a
 
-  string-argv@0.3.2: {}
+  string-argv@0.4.0: {}
 
   string-width@2.1.1:
     dependencies:
@@ -9024,9 +9067,9 @@ snapshots:
 
   strip-json-comments@3.1.1: {}
 
-  style-loader@4.0.0(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  style-loader@4.0.0(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
   stylehacks@5.1.1(postcss@8.5.31):
     dependencies:
@@ -9034,39 +9077,39 @@ snapshots:
       postcss: 8.5.31
       postcss-selector-parser: 6.1.4
 
-  stylelint-config-prettier@9.0.5(stylelint@18.0.0):
+  stylelint-config-prettier@9.0.5(stylelint@18.2.0):
     dependencies:
-      stylelint: 18.0.0
+      stylelint: 18.2.0
 
-  stylelint-config-recess-order@7.10.0(stylelint-order@8.1.2(stylelint@18.0.0))(stylelint@18.0.0):
+  stylelint-config-recess-order@7.10.2(stylelint-order@8.1.2(stylelint@18.2.0))(stylelint@18.2.0):
     dependencies:
-      stylelint: 18.0.0
-      stylelint-order: 8.1.2(stylelint@18.0.0)
+      stylelint: 18.2.0
+      stylelint-order: 8.1.2(stylelint@18.2.0)
 
-  stylelint-order@8.1.2(stylelint@18.0.0):
+  stylelint-order@8.1.2(stylelint@18.2.0):
     dependencies:
       postcss: 8.5.31
       postcss-sorting: 10.0.0(postcss@8.5.31)
-      stylelint: 18.0.0
+      stylelint: 18.2.0
 
-  stylelint@18.0.0:
+  stylelint@18.2.0:
     dependencies:
-      '@csstools/css-calc': 3.4.3(@csstools/css-parser-algorithms@4.0.2(@csstools/css-tokenizer@4.0.2))(@csstools/css-tokenizer@4.0.2)
+      '@csstools/css-calc': 3.4.4(@csstools/css-parser-algorithms@4.0.2(@csstools/css-tokenizer@4.0.2))(@csstools/css-tokenizer@4.0.2)
       '@csstools/css-parser-algorithms': 4.0.2(@csstools/css-tokenizer@4.0.2)
-      '@csstools/css-syntax-patches-for-csstree': 1.1.15(css-tree@3.2.1)
+      '@csstools/css-syntax-patches-for-csstree': 1.1.17(css-tree@3.2.1)
       '@csstools/css-tokenizer': 4.0.2
-      '@csstools/media-query-list-parser': 5.0.2(@csstools/css-parser-algorithms@4.0.2(@csstools/css-tokenizer@4.0.2))(@csstools/css-tokenizer@4.0.2)
-      '@csstools/selector-resolve-nested': 4.0.2(postcss-selector-parser@7.1.7)
-      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.1.7)
-      colord: 2.10.0
+      '@csstools/media-query-list-parser': 5.0.3(@csstools/css-parser-algorithms@4.0.2(@csstools/css-tokenizer@4.0.2))(@csstools/css-tokenizer@4.0.2)
+      '@csstools/selector-resolve-nested': 4.0.2(postcss-selector-parser@7.2.1)
+      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.2.1)
+      colord: 2.14.1
       cosmiconfig: 10.0.1
       css-tree: 3.2.1
       ignore: 7.0.14
       import-meta-resolve: 4.2.0
       picomatch: 4.0.7
-      postcss: 8.5.31
-      postcss-safe-parser: 7.1.0(postcss@8.5.31)
-      postcss-selector-parser: 7.1.7
+      postcss: 8.5.34
+      postcss-safe-parser: 7.1.0(postcss@8.5.34)
+      postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
       tinyglobby: 0.2.17
       write-file-atomic: 8.0.0
@@ -9124,13 +9167,13 @@ snapshots:
       - bare-abort-controller
       - react-native-b4a
 
-  terser-webpack-plugin@5.6.1(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  terser-webpack-plugin@5.6.1(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
-      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       terser: 5.51.2
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
     optionalDependencies:
       clean-css: 5.3.3
       cssnano: 5.1.15(postcss@8.5.31)
@@ -9161,14 +9204,14 @@ snapshots:
     dependencies:
       any-promise: 1.3.0
 
-  thread-loader@3.0.4(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  thread-loader@3.0.4(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       json-parse-better-errors: 1.0.2
       loader-runner: 4.3.2
       loader-utils: 2.0.4
       neo-async: 2.6.2
       schema-utils: 3.3.0
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
   throttle-debounce@1.1.0: {}
 
@@ -9178,7 +9221,7 @@ snapshots:
 
   tiny-emitter@2.1.0: {}
 
-  tinyexec@1.3.1: {}
+  tinyexec@1.5.1: {}
 
   tinyglobby@0.2.17:
     dependencies:
@@ -9300,15 +9343,15 @@ snapshots:
 
   vue-hot-reload-api@2.3.4: {}
 
-  vue-loader@15.9.8(@vue/compiler-sfc@3.5.44)(css-loader@6.11.0(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(lodash@4.18.1)(vue-template-compiler@2.7.16)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  vue-loader@15.9.8(@vue/compiler-sfc@3.5.44)(css-loader@6.11.0(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(lodash@4.18.1)(vue-template-compiler@2.7.16)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       '@vue/component-compiler-utils': 3.3.0(lodash@4.18.1)
-      css-loader: 6.11.0(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      css-loader: 6.11.0(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       hash-sum: 1.0.2
       loader-utils: 1.4.2
       vue-hot-reload-api: 2.3.4
       vue-style-loader: 4.1.3
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.44
       vue-template-compiler: 2.7.16
@@ -9367,15 +9410,15 @@ snapshots:
       - walrus
       - whiskers
 
-  vue-loader@15.9.8(@vue/compiler-sfc@3.5.44)(css-loader@7.1.5(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)))(lodash@4.18.1)(vue-template-compiler@2.7.16)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  vue-loader@15.9.8(@vue/compiler-sfc@3.5.44)(css-loader@7.1.5(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)))(lodash@4.18.1)(vue-template-compiler@2.7.16)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       '@vue/component-compiler-utils': 3.3.0(lodash@4.18.1)
-      css-loader: 7.1.5(@rspack/core@2.3.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      css-loader: 7.1.5(@rspack/core@2.3.7)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       hash-sum: 1.0.2
       loader-utils: 1.4.2
       vue-hot-reload-api: 2.3.4
       vue-style-loader: 4.1.3
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.44
       vue-template-compiler: 2.7.16
@@ -9434,12 +9477,12 @@ snapshots:
       - walrus
       - whiskers
 
-  vue-loader@17.4.2(@vue/compiler-sfc@3.5.44)(vue@2.7.16)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  vue-loader@17.4.2(@vue/compiler-sfc@3.5.44)(vue@2.7.16)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       chalk: 4.1.2
       hash-sum: 2.0.0
       watchpack: 2.6.3
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.44
       vue: 2.7.16
@@ -9506,16 +9549,16 @@ snapshots:
       deepmerge: 1.5.2
       javascript-stringify: 2.1.0
 
-  webpack-dev-middleware@5.3.4(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  webpack-dev-middleware@5.3.4(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       colorette: 2.0.20
       memfs: 3.5.3
       mime-types: 2.1.35
       range-parser: 1.3.0
-      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
 
-  webpack-dev-server@4.15.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)):
+  webpack-dev-server@4.15.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)):
     dependencies:
       '@types/bonjour': 3.5.13
       '@types/connect-history-api-fallback': 1.5.4
@@ -9540,15 +9583,15 @@ snapshots:
       open: 8.4.2
       p-retry: 4.6.2
       rimraf: 3.0.2
-      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       selfsigned: 2.4.1
       serve-index: 1.9.2(supports-color@8.1.1)
       sockjs: 0.3.24
       spdy: 4.0.2(supports-color@8.1.1)
-      webpack-dev-middleware: 5.3.4(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      webpack-dev-middleware: 5.3.4(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       ws: 8.22.0
     optionalDependencies:
-      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)
+      webpack: 5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)
     transitivePeerDependencies:
       - bufferutil
       - debug
@@ -9579,8 +9622,45 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.13.1(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
-      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4))
+      minimizer-webpack-plugin: 5.13.1(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.31)(svgo@2.8.4)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
+      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
+      tapable: 2.3.3
+      watchpack: 2.6.3
+      webpack-sources: 3.6.0
+    transitivePeerDependencies:
+      - '@minify-html/node'
+      - '@napi-rs/image'
+      - '@swc/core'
+      - '@swc/css'
+      - '@swc/html'
+      - clean-css
+      - cssnano
+      - csso
+      - esbuild
+      - html-minifier-terser
+      - imagemin
+      - lightningcss
+      - postcss
+      - sharp
+      - svgo
+      - uglify-js
+
+  webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4):
+    dependencies:
+      '@types/estree': 1.0.9
+      '@types/json-schema': 7.0.15
+      '@webassemblyjs/ast': 1.14.1
+      '@webassemblyjs/wasm-edit': 1.14.1
+      '@webassemblyjs/wasm-parser': 1.14.1
+      browserslist: 4.29.4
+      chrome-trace-event: 1.0.4
+      enhanced-resolve: 5.26.0
+      es-module-lexer: 2.3.2
+      events: 3.3.0
+      graceful-fs: 4.2.11
+      mime-db: 1.54.0
+      minimizer-webpack-plugin: 5.13.1(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
+      schema-utils: 4.8.1(webpack@5.112.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.31))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4))
       tapable: 2.3.3
       watchpack: 2.6.3
       webpack-sources: 3.6.0

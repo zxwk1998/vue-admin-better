@@ -304,6 +304,21 @@ export const asyncRoutes = [
     ],
   },
   {
+    path: '/rights',
+    component: Layout,
+    redirect: 'noRedirect',
+    name: 'Rights',
+    meta: { title: '维权', icon: 'shield-alt', permissions: ['admin'] },
+    children: [
+      {
+        path: 'piracyEvidence',
+        name: 'PiracyEvidence',
+        component: () => import('@/views/rights/piracyEvidence/index'),
+        meta: { title: '盗版取证', badge: 'New' },
+      },
+    ],
+  },
+  {
     path: '/mall',
     component: Layout,
     redirect: 'noRedirect',
