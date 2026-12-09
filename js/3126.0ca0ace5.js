@@ -1,0 +1,17 @@
+/*!
+ * vue-admin-better
+ * GitHub: https://github.com/zxwk1998/vue-admin-better
+ * Gitee: https://gitee.com/chu1204505056/vue-admin-better
+ *
+ * 版权所有 (c) 2025 vue-admin-better
+ * 本项目使用 MIT 许可证
+ * 构建时间: 2026-12-9 07:44:36
+ */
+"use strict";
+(self["rspackChunkvue_admin_better"] = self["rspackChunkvue_admin_better"] || []).push([[3126], {
+68885: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/19.a21e3a06d293fe71.jpg";
+
+}),
+
+}]);
