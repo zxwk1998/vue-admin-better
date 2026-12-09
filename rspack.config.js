@@ -196,6 +196,60 @@ module.exports = {
           );
         });
       }
+    },
+    // 生成 SEO 静态快照页（/piracy-evidence/ 与 /wit-ui/）及 sitemap.xml
+    // 原因：站点是 hash 路由的 SPA，百度等搜索引擎不执行 JS，SPA 内容无法收录；
+    // 这里把同一份文案产出为可直接抓取的静态 HTML，两份页面共用 seo/piracy-evidence.html 模板，避免重复维护。
+    {
+      apply(compiler) {
+        compiler.hooks.afterEmit.tap('SeoStaticPagesPlugin', () => {
+          const seoTemplate = resolve('seo/piracy-evidence.html');
+          if (!fs.existsSync(seoTemplate)) return;
+
+          // 站点对外真实地址（部署在 /vue-admin-better/ 子目录），可用 SEO_ORIGIN 覆盖
+          const origin = process.env.SEO_ORIGIN || 'https://vuejs-core.cn';
+          const base = process.env.SEO_BASE || '/vue-admin-better/';
+          const siteUrl = `${origin}${base}`;
+          const canonicalUrl = `${siteUrl}piracy-evidence/`;
+          const updated = dayjs().format('YYYY-MM-DD');
+          const template = fs.readFileSync(seoTemplate, 'utf8');
+
+          // 同一文案两个入口：/piracy-evidence/ 为主收录页，/wit-ui/ 为品牌词入口，canonical 统一指向主页
+          ;['piracy-evidence', 'wit-ui'].forEach((dir) => {
+            const html = template
+              .replace(/__PAGE_URL__/g, `${siteUrl}${dir}/`)
+              .replace(/__CANONICAL__/g, canonicalUrl)
+              .replace(/__HOME_URL__/g, siteUrl)
+              .replace(/__UPDATED_ISO__/g, updated)
+              .replace(/__UPDATED__/g, updated);
+            fs.outputFileSync(path.resolve(__dirname, 'dist', dir, 'index.html'), html);
+          });
+
+          const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>${siteUrl}</loc><lastmod>${updated}</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>${canonicalUrl}</loc><lastmod>${updated}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>${siteUrl}wit-ui/</loc><lastmod>${updated}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>${siteUrl}wit-admin-report/</loc><lastmod>${updated}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+</urlset>
+`;
+          fs.outputFileSync(path.resolve(__dirname, 'dist', 'sitemap.xml'), sitemap);
+
+          // 技术比对报告：独立静态页（构建产物级取证，供采购方/监管方/同行查阅）
+          const reportTemplate = resolve('seo/wit-admin-report.html');
+          if (!fs.existsSync(reportTemplate)) return;
+          const reportUrl = `${siteUrl}wit-admin-report/`;
+          const reportHtml = fs
+            .readFileSync(reportTemplate, 'utf8')
+            .replace(/__PAGE_URL__/g, reportUrl)
+            .replace(/__CANONICAL__/g, reportUrl)
+            .replace(/__HOME_URL__/g, siteUrl)
+            .replace(/__EVIDENCE_URL__/g, canonicalUrl)
+            .replace(/__UPDATED_ISO__/g, updated)
+            .replace(/__UPDATED__/g, updated);
+          fs.outputFileSync(path.resolve(__dirname, 'dist', 'wit-admin-report', 'index.html'), reportHtml);
+        });
+      }
     }
   ],
   optimization: {

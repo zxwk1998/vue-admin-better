@@ -8,6 +8,32 @@
     <meta content="vue shop vite 源码,vue admin pro 源码,vue admin plus 源码" name="keywords" />
     <meta content="<%= VUE_APP_AUTHOR %>" name="author" />
     <link href="<%= BASE_URL %>static/css/loading.css" rel="stylesheet" />
+    <script>
+      /**
+       * 对外直达链接支持：允许不带 # 访问公开页面，
+       * 例如 https://example.com/piracy-evidence → 自动转为 #/piracy-evidence。
+       * 仅对白名单内的公开路径生效，其余路径一律保持原样，不影响后台路由。
+       */
+      ;(function () {
+        var PUBLIC_PATHS = ['/piracy-evidence']
+        var path = window.location.pathname
+        var prefix = null
+        for (var i = 0; i < PUBLIC_PATHS.length; i++) {
+          var p = PUBLIC_PATHS[i]
+          if (path.slice(-p.length) === p) {
+            prefix = path.slice(0, path.length - p.length)
+            break
+          }
+          if (path.slice(-(p.length + 1)) === p + '/') {
+            prefix = path.slice(0, path.length - p.length - 1)
+            break
+          }
+        }
+        if (prefix !== null) {
+          window.location.replace(prefix + '/#/piracy-evidence' + window.location.search)
+        }
+      })()
+    </script>
   </head>
   <body>
     <noscript>非常抱歉鉴于安全考量,您无法查看<%= VUE_APP_TITLE %> 源代码，该系统基于vue-admin-better开发</noscript>

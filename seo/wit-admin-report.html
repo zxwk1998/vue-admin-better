@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <!-- prettier-ignore -->
+    <title>wit-admin 与 Vue Shop Vite 同源比对报告｜构建产物级技术取证（湖南三雅 / 智慧药学平台）</title>
+    <meta
+      name="description"
+      content="对交付医院的 wit-admin（智慧药学平台）构建产物与付费版 Vue Shop Vite 逐项比对：loading.css 116 行除版权头外逐字节同源、编译产物泄漏 197 条原始模块路径（含 vabAutoComponents）、settingConfig 27 字段与 themeConfig 26 字段顺序完全一致、664 处 .wit-* 命名空间由 .vab-* 改名而来、.wit-shop-item1 等商城残留未清理干净，并把上游快照锁定在 2023-12-02 至 2024-02-03 之间。"
+    />
+    <meta
+      name="keywords"
+      content="wit-admin 比对报告,wit-admin 同源,智慧药学平台 源码比对,vue shop vite 破解,loading.css 同源,vab 前缀改名,wit-shop-item1,湖南三雅信息技术有限公司,中山大学附属第一医院 智慧药学服务平台"
+    />
+    <link rel="canonical" href="__CANONICAL__" />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+    <meta name="author" content="vue-admin-better" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="vue-admin-better" />
+    <meta property="og:title" content="wit-admin 与 Vue Shop Vite 同源比对报告（构建产物级技术取证）" />
+    <meta
+      property="og:description"
+      content="116 行 loading.css 逐字节同源、197 条原始模块路径泄漏、27+26 个配置字段顺序完全一致、664 处 .vab-* 改名 .wit-*、商城类名残留。附版本窗口推导：2023-12-02 至 2024-02-03 之间的上游快照。"
+    />
+    <meta property="og:url" content="__PAGE_URL__" />
+    <meta property="article:published_time" content="2026-12-09" />
+    <meta property="article:modified_time" content="__UPDATED_ISO__" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "wit-admin（智慧药学平台）与 Vue Shop Vite 同源比对报告",
+        "description": "对交付医院的 wit-admin 构建产物与付费版 Vue Shop Vite 做逐项比对，给出 9 组技术证据与上游快照版本窗口。",
+        "datePublished": "2026-12-09",
+        "dateModified": "__UPDATED_ISO__",
+        "inLanguage": "zh-CN",
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "__CANONICAL__" },
+        "author": { "@type": "Organization", "name": "vue-admin-better" },
+        "publisher": { "@type": "Organization", "name": "vue-admin-better" },
+        "about": [
+          { "@type": "Thing", "name": "wit-admin" },
+          { "@type": "Thing", "name": "Vue Shop Vite" },
+          { "@type": "Organization", "name": "湖南三雅信息技术有限公司" }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "__HOME_URL__" },
+          { "@type": "ListItem", "position": 2, "name": "wit-ui 抄袭维权取证", "item": "__EVIDENCE_URL__" },
+          { "@type": "ListItem", "position": 3, "name": "同源比对报告", "item": "__CANONICAL__" }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 0 16px 48px;
+        background: #f7f8fa;
+        color: #1f2329;
+        font: 16px/1.75 -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      }
+      .wrap {
+        max-width: 960px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 32px 28px 36px;
+        border-radius: 10px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 26px;
+        line-height: 1.45;
+        letter-spacing: 0.2px;
+      }
+      h2 {
+        scroll-margin-top: 16px;
+        margin: 34px 0 12px;
+        padding-left: 10px;
+        border-left: 4px solid #d32f2f;
+        font-size: 19px;
+        line-height: 1.5;
+      }
+      h3 {
+        margin: 24px 0 8px;
+        font-size: 16px;
+      }
+      p {
+        margin: 0 0 14px;
+        text-align: justify;
+      }
+      .meta {
+        margin-bottom: 18px;
+        padding-bottom: 14px;
+        border-bottom: 1px solid #ebeef5;
+        color: #8a9099;
+        font-size: 13px;
+      }
+      .meta span {
+        display: inline-block;
+        margin-right: 6px;
+      }
+      .meta span + span::before {
+        content: '·';
+        margin-right: 8px;
+        color: #c0c4cc;
+      }
+      .notice {
+        margin: 0 0 22px;
+        padding: 12px 14px;
+        border: 1px solid #f3d19e;
+        border-left: 4px solid #e6a23c;
+        border-radius: 6px;
+        background: #fdf6ec;
+        font-size: 14px;
+        color: #8a5a00;
+      }
+      .notice p:last-child {
+        margin-bottom: 0;
+      }
+      .lead {
+        font-size: 16px;
+        color: #303133;
+      }
+      strong {
+        color: #d32f2f;
+      }
+      em {
+        color: #5f6b7a;
+        font-style: normal;
+      }
+      ul,
+      ol {
+        margin: 0 0 16px;
+        padding-left: 22px;
+      }
+      li {
+        margin-bottom: 8px;
+        text-align: justify;
+      }
+      .toc {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        padding: 10px 12px;
+        margin: 0 0 20px;
+        background: #fff;
+        border: 1px solid #e8e8e8;
+        border-radius: 10px;
+      }
+      .toc-label {
+        font-size: 13px;
+        color: #888;
+      }
+      .toc a {
+        padding: 3px 10px;
+        font-size: 13px;
+        color: #444;
+        text-decoration: none;
+        background: #f4f6f9;
+        border-radius: 20px;
+      }
+      .toc a:hover {
+        color: #fff;
+        background: #2b2b2b;
+      }
+      code {
+        padding: 1px 5px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 13px;
+        color: #c0341d;
+        background: #f4f5f7;
+        border-radius: 3px;
+        overflow-wrap: anywhere;
+      }
+      pre {
+        margin: 0 0 16px;
+        padding: 12px 14px;
+        overflow-x: auto;
+        background: #f6f8fa;
+        border: 1px solid #e6e8eb;
+        border-radius: 8px;
+        font-size: 12.5px;
+        line-height: 1.65;
+      }
+      pre code {
+        padding: 0;
+        color: #24292f;
+        background: none;
+        word-break: normal;
+        white-space: pre;
+      }
+      pre .del {
+        color: #b42318;
+      }
+      pre .add {
+        color: #1a7f37;
+      }
+      pre .cmt {
+        color: #8a9099;
+      }
+      .table-wrap {
+        margin: 0 0 18px;
+        overflow-x: auto;
+        border: 1px solid #ebeef5;
+        border-radius: 8px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      th,
+      td {
+        padding: 9px 12px;
+        border-bottom: 1px solid #ebeef5;
+        text-align: left;
+        vertical-align: top;
+      }
+      th {
+        background: #f7f8fa;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      tr:last-child td {
+        border-bottom: none;
+      }
+      td code {
+        font-size: 12.5px;
+      }
+      .verdict {
+        white-space: nowrap;
+        font-weight: 600;
+        color: #c45656;
+      }
+      .verdict.plain {
+        color: #5f6b7a;
+        font-weight: 500;
+      }
+      .cta {
+        display: inline-block;
+        margin: 6px 10px 6px 0;
+        padding: 11px 20px;
+        border-radius: 6px;
+        background: #d32f2f;
+        color: #fff;
+        font-size: 15px;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .cta.secondary {
+        background: #fff;
+        border: 1px solid #dcdfe6;
+        color: #606266;
+        font-weight: 500;
+      }
+      footer {
+        margin-top: 32px;
+        padding-top: 16px;
+        border-top: 1px solid #ebeef5;
+        color: #909399;
+        font-size: 13px;
+      }
+      @media (max-width: 600px) {
+        body {
+          padding: 0 8px 32px;
+        }
+        .wrap {
+          padding: 22px 16px 26px;
+        }
+        h1 {
+          font-size: 21px;
+        }
+        h2 {
+          font-size: 17px;
+        }
+        th,
+        td {
+          padding: 8px 10px;
+          font-size: 13px;
+        }
+        pre {
+          font-size: 11.5px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>wit-admin（智慧药学平台）与 Vue Shop Vite 同源比对报告</h1>
+      <div class="meta">
+        <span>比对方：vue-admin-better（Vue Shop Vite 著作权人）</span>
+        <span>报告生成：2026-12-09</span>
+        <span>最近更新：__UPDATED__</span>
+        <span>比对方式：构建产物级</span>
+      </div>
+
+      <div class="toc">
+        <span class="toc-label">目录</span>
+        <a href="#sec-1">一、结论摘要</a>
+        <a href="#sec-2">二、运行与复现</a>
+        <a href="#sec-3">三、证据清单 E1—E9</a>
+        <a href="#sec-4">四、版本定位</a>
+        <a href="#sec-5">五、可补强方向</a>
+      </div>
+
+      <p class="lead">
+        比对对象是交付给医院的
+        <code>wit-admin</code>
+        构建产物（纯产物，无源码、无 <code>package.json</code>、无 sourcemap），比对基准是我方付费版
+        <code>shop-vite</code>
+        私有库（含完整 git 历史）。产物内编译常量显示其构建于
+        <strong>2024-06-04 20:32:17</strong>
+        。
+      </p>
+      <p class="lead">
+        一句话结论：<strong>框架层是同一套代码</strong>，通过全局改名（<code>vab</code> → <code>wit</code>、<code>Vue Shop Vite</code> →
+        <code>sunya</code>）完成「去品牌化」，但残留了大量无法抹除的同源痕迹——包括连版权头都被主动改写过的样式文件。
+      </p>
+
+      <div class="notice">
+        <p>
+          <strong>说明：</strong>本页给出的是<strong>代码同源性的技术判断</strong>；「改写版权头」（见 E1）属于主动移除上游权利人标识的行为，与是否持有授权无关。
+        </p>
+        <p>
+          本页所有命令均可复现，比对过程未修改任何原始文件，产物文件 mtime 仍为 2024-06-04。
+        </p>
+      </div>
+
+      <h2 id="sec-1">一、结论摘要</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>维度</th>
+              <th>判定</th>
+              <th>关键依据</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>加载动画样式 <code>loading.css</code></td>
+              <td class="verdict">逐字节同源</td>
+              <td>116 行中仅前 2 行版权头被替换，其余规则、keyframes、4 个品牌色完全相同</td>
+            </tr>
+            <tr>
+              <td>全局配置三件套</td>
+              <td class="verdict">同源（字段顺序一致）</td>
+              <td><code>setting</code> 27 字段、<code>theme</code> 26 字段顺序 100% 对齐</td>
+            </tr>
+            <tr>
+              <td>框架插件层</td>
+              <td class="verdict">同源（改名）</td>
+              <td><code>plugins/Vab*</code> → <code>plugins/wit*</code>，7 个目录仅前缀不同</td>
+            </tr>
+            <tr>
+              <td>样式命名空间</td>
+              <td class="verdict">同源（改名）</td>
+              <td><code>.vab-*</code> → <code>.wit-*</code>，664 处；35 个类名仅前缀不同即完全对上</td>
+            </tr>
+            <tr>
+              <td>shop 业务残留</td>
+              <td class="verdict">铁证</td>
+              <td>产物中仍存在 <code>.wit-shop-item1</code> / <code>.wit-shop-layout</code>，上游出处为 <code>VabThemeDrawer.vue</code></td>
+            </tr>
+            <tr>
+              <td>入口 HTML</td>
+              <td class="verdict">结构同构</td>
+              <td>meta 顺序、viewport 串、<code>&lt;noscript&gt;</code> 位置、5 点 loading figure 一致</td>
+            </tr>
+            <tr>
+              <td>PWA manifest</td>
+              <td class="verdict">文案模板同源</td>
+              <td>「X官网、文档、演示地址」句式一致，「Vue Shop Vite」→「sunya」</td>
+            </tr>
+            <tr>
+              <td>版本定位</td>
+              <td class="verdict">可精确定位窗口</td>
+              <td>2023-12-02 ～ 2024-02-03 之间的上游快照</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="sec-2">二、运行与复现（含跨域处理）</h2>
+
+      <h3>2.1 为什么登不进去</h3>
+      <p>产物内写死的后端地址是第三方 mock 服务：</p>
+      <pre><code>baseURL: "https://mock.apipark.cn/m1/4593503-4242983-default"</code></pre>
+      <p>
+        浏览器直连被 CORS 拦截；且该 mock 服务本身存在<strong>间歇性 503</strong>（<code>/system/menu/getRouters</code> 会不定时返回 503），日志实测：
+      </p>
+      <pre><code>[proxy] GET /auth/login              -&gt; 200 430B
+[proxy] GET /system/user/getInfo     -&gt; 200 4457B
+[proxy] GET /system/menu/getRouters  -&gt; 503 606B   <span class="cmt">← 登录后取路由失败，页面报「服务不可用」</span></code></pre>
+
+      <h3>2.2 解决办法</h3>
+      <p>
+        复现用的本地服务做了三件事，<strong>磁盘上的产物文件保持原样，不破坏证据</strong>：
+      </p>
+      <ol>
+        <li>静态托管到 <code>/demo/wit-admin/</code> 前缀（产物内资源路径是绝对路径，必须挂在同前缀下）；</li>
+        <li>
+          响应时把 <code>https://mock.apipark.cn/...</code> 字符串<strong>在内存中</strong>替换为同源
+          <code>/demo/wit-admin/mockapi</code>，再由服务端转发到原后端 → 绕开浏览器 CORS；
+        </li>
+        <li>上游 5xx 自动重试 3 次，成功响应落盘缓存，上游持续失败时回落到缓存。</li>
+      </ol>
+      <p>
+        登录结果（已实测）：<code>admin</code> / 页面预填密码，<code>POST /auth/login</code> 返回 200，进入 <code>#/index</code>；
+        <code>#/businessConf/matchingTool/DDD</code>（药品 DDD 设置）表格正常出数，共 6 条。首页内容空白是后端路由指向了本产物未包含的页面（如
+        <code>views/prescriptionApproval/*</code>），与本地切片有关，不是登录问题。
+      </p>
+
+      <h2 id="sec-3">三、证据清单</h2>
+
+      <h3>E1（最强）加载动画 <code>loading.css</code> 逐字节同源，且版权头被改写</h3>
+      <pre><code>diff shop-vite/public/static/css/loading.css \
+     wit-admin/static/css/loading.css</code></pre>
+      <p>实测输出仅 3 类差异：</p>
+      <pre><code><span class="del">- /*!  build: Vue Shop Vite
+-      copyright: https://vuejs-core.cn/shop-vite</span>   <span class="cmt">← 2024 同期版本为 https://vue-admin-beautiful.com/shop-vite</span>
+<span class="add">+ /*!  build: sunya
++      copyright: https://www.gitee.com/i1240121619/sunya</span></code></pre>
+      <p>
+        其余差异只有 6 处空行与文件末尾换行。即：<strong
+          >除前 2 行版权头以外，116 行样式规则（含 <code>@keyframes rotate/dotsY/dotsX/flash</code> 与
+          <code>#f56c6c</code> / <code>#e6a23c</code> / <code>#67c23a</code> / <code>#4e88f3</code> 四个品牌色）完全一致</strong
+        >。
+      </p>
+      <p>
+        判定要点：这不是「通用代码」，而是带版权声明的定制资产；把上游版权行替换成自己的（<code>gitee.com/i1240121619/sunya</code>）属于<strong>主动移除权利人标识</strong>。
+      </p>
+
+      <h3>E2 编译产物泄漏了未混淆的原始模块图（197 条）</h3>
+      <p>Vite 的预加载映射把 <code>import()</code> 的原始相对路径原样写进了入口 chunk：</p>
+      <pre><code>grep -oE '"\.\./(views|plugins|components)/[^"]+\.vue"' \
+  wit-admin/static/js/index-CmC8Jr0A.js | sort -u | wc -l
+<span class="cmt"># 197</span></code></pre>
+      <p>
+        分布：<code>views</code> 172 条、<code>plugins</code> 20 条、<code>components</code> 4 条、<code>App</code> 1 条。其中包含：
+      </p>
+      <pre><code>../views/matchingTools/ruleEditor/components/Attribute/vabAutoComponents/logisticsAttributes.vue</code></pre>
+      <p>
+        <code>vabAutoComponents</code> —— 业务目录里直接残留框架缩写 <code>vab</code>（Vue Admin Better）。
+      </p>
+
+      <h3>E3 配置对象：字段名、顺序、取值三重对齐</h3>
+      <p>产物中 <code>settingConfig</code> / <code>themeConfig</code> 未被压缩改写（对象字面量无法压缩键名）：</p>
+      <pre><code>settingConfig={title:"智慧药学平台",titleSeparator:" - ",titleReverse:!1,
+abbreviation:"智慧药学平台",copyright:"智慧药学平台",keepAliveMaxNum:99,
+isHashRouterMode:!0,routesWhiteList:["/login","/register","/404","/403","/redirect","/portal","/product","/test-page1"],
+loadingText:"正在加载中...",tokenName:"access_token",tokenTableName:"sunya_token",
+storage:"sessionStorage",recordRoute:!0,logo:"vite",i18n:"zh",messageDuration:3e3,
+errorLog:"development",loginInterception:!0,loginRSA:!0,authentication:"all",
+supportVisit:!1,rolesControl:!0,uniqueOpened:!1,
+defaultOpeneds:["/wit/icon","/wit/table","/wit/editor","/wit/form","/operate/dynamicSegment","/other/iframe"],
+debounce:["doEdit"],openFirstMenu:!0,persistenceTab:!0}</code></pre>
+      <p>与基准 <code>src/config/setting.config.ts</code> 对照：</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>项</th>
+              <th>wit-admin</th>
+              <th>shop-vite</th>
+              <th>判定</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>字段总数</td>
+              <td>27</td>
+              <td>28（多 <code>errorFilter</code>）</td>
+              <td>少 1 项</td>
+            </tr>
+            <tr>
+              <td>字段顺序</td>
+              <td>完全一致</td>
+              <td>—</td>
+              <td class="verdict">27/27 同序</td>
+            </tr>
+            <tr>
+              <td><code>loadingText</code></td>
+              <td><code>正在加载中...</code></td>
+              <td><code>正在加载中...</code></td>
+              <td>一致</td>
+            </tr>
+            <tr>
+              <td><code>logo</code></td>
+              <td><code>vite</code></td>
+              <td><code>vite</code></td>
+              <td>一致（药学平台留 <code>vite</code> logo 属残留）</td>
+            </tr>
+            <tr>
+              <td><code>i18n</code></td>
+              <td><code>zh</code></td>
+              <td><code>zh</code></td>
+              <td>一致</td>
+            </tr>
+            <tr>
+              <td><code>errorLog</code></td>
+              <td><code>development</code>（字符串）</td>
+              <td><code>development</code>（字符串）</td>
+              <td>一致（非数组形态）</td>
+            </tr>
+            <tr>
+              <td><code>keepAliveMaxNum</code> / <code>messageDuration</code></td>
+              <td>99 / 3000</td>
+              <td>99 / 3000</td>
+              <td>一致</td>
+            </tr>
+            <tr>
+              <td><code>debounce</code></td>
+              <td><code>['doEdit']</code></td>
+              <td><code>['doEdit']</code></td>
+              <td>一致</td>
+            </tr>
+            <tr>
+              <td>
+                <code>recordRoute</code> / <code>loginInterception</code> / <code>loginRSA</code> / <code>authentication</code> /
+                <code>supportVisit</code> / <code>rolesControl</code> / <code>persistenceTab</code>
+              </td>
+              <td>同名同位</td>
+              <td>同名同位</td>
+              <td>一致</td>
+            </tr>
+            <tr>
+              <td><code>defaultOpeneds</code></td>
+              <td>
+                <code>/wit/icon</code>、<code>/wit/table</code>、<code>/wit/editor</code>、<code>/wit/form</code>、<code>/operate/dynamicSegment</code>、<code>/other/iframe</code>
+              </td>
+              <td>
+                <code>/vab/icon</code>、<code>/vab/table</code>、<code>/vab/editor</code>、<code>/vab/form</code>、<code>/operate/dynamicSegment</code>、<code>/other/iframe</code>
+              </td>
+              <td class="verdict"><code>vab</code> → <code>wit</code> 改名</td>
+            </tr>
+            <tr>
+              <td><code>routesWhiteList</code></td>
+              <td>含 <code>/portal</code>、<code>/product</code></td>
+              <td>含 <code>/portal</code>、<code>/product</code></td>
+              <td class="verdict">商城路由残留</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <code>themeConfig</code> 26 字段顺序同样完全对齐（<code
+          >layout, themeName, menuWidth, columnStyle, color, isFollow, fixedHeader, showProgressBar, showFooter, showTabs, tabsBarStyle,
+          showTabsIcon, showLanguage, showRefresh, showSearch, showTheme, showNotice, showFullScreen, showThemeSetting, showDark,
+          foldSidebar, pageTransition, radius, showLock, showColorPicker, colorWeakness</code
+        >），其中 <code>menuWidth:"266px"</code>、<code>columnStyle:"card"</code> 保持原值；被改动的是
+        <code>color</code>（#2D60DD）、<code>radius</code>（4）、<code>tabsBarStyle</code>（smooth）三项。
+      </p>
+      <p>其余两块同源配置：</p>
+      <ul>
+        <li>
+          <code>netConfig</code>：<code>{contentType:"application/json;charset=UTF-8", timeout:2e4, successCode:[200,0,"200","0"], statusName:"code", messageName:"msg"}</code>
+          —— 字段与顺序同 <code>net.config.ts</code>，仅 <code>timeout</code> 改了。
+        </li>
+        <li>
+          <code>cliConfig</code>：<code>{include:["element-plus"], exclude:[], https:!1, report:!1, noDebugger:!0}</code> ——
+          <code>noDebugger</code> 是上游 2024-06 版之前的字段名（新版已改名 <code>disableDebugger</code>），可作版本路标。
+        </li>
+      </ul>
+      <p>
+        统计意义：28 个自定义字段名、26 个主题字段名，<strong>顺序不约而同完全一致</strong>的概率可忽略，属复制后编辑。
+      </p>
+
+      <h3>E4 框架插件层：目录命名 1:1</h3>
+      <p>产物泄漏的 16 个插件目录 vs 上游 <code>src/plugins</code>：</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>wit-admin</th>
+              <th>shop-vite</th>
+              <th>判定</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>witChart</code></td>
+              <td><code>VabChart</code></td>
+              <td>仅前缀不同</td>
+            </tr>
+            <tr>
+              <td><code>witCity</code></td>
+              <td><code>VabCity</code></td>
+              <td>仅前缀不同</td>
+            </tr>
+            <tr>
+              <td><code>witCount</code></td>
+              <td><code>VabCount</code></td>
+              <td>仅前缀不同</td>
+            </tr>
+            <tr>
+              <td><code>witIconSelector</code></td>
+              <td><code>VabIconSelector</code></td>
+              <td>仅前缀不同</td>
+            </tr>
+            <tr>
+              <td><code>witMagnifier</code></td>
+              <td><code>VabMagnifier</code></td>
+              <td>仅前缀不同</td>
+            </tr>
+            <tr>
+              <td><code>witPaneSplit</code></td>
+              <td><code>VabPaneSplit</code></td>
+              <td>仅前缀不同</td>
+            </tr>
+            <tr>
+              <td><code>witUpdate</code></td>
+              <td><code>VabUpdate</code></td>
+              <td>仅前缀不同</td>
+            </tr>
+            <tr>
+              <td>
+                <code>witConfirm</code> <code>witDataSelector</code> <code>witResultNotify</code> <code>witSearch</code> <code>witSplit</code>
+                <code>witSteps</code> <code>witTable</code> <code>witTooltip</code> <code>witTree</code>
+              </td>
+              <td>该版本无同名目录</td>
+              <td class="verdict plain">沿用同一 <code>plugins/XxxXxx/index</code> 命名与注册范式自行扩展</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>7 个直接对应，其余 9 个沿用同一套插件目录规范与注册方式。</p>
+
+      <h3>E5 样式命名空间：<code>.vab-*</code> → <code>.wit-*</code> 批量改名</h3>
+      <pre><code>grep -o "wit-" static/css/style-HNlw9bW8.css | wc -l    <span class="cmt"># 664</span></code></pre>
+      <ul>
+        <li>
+          产物中共 59 个不同的 <code>.wit-*</code> 类名，其中 <strong>35 个把前缀换回 <code>vab-</code> 即与上游类名完全一致</strong>（59.3%）：
+          <code>wit-auto-box</code>、<code>wit-column-grid</code>、<code>wit-dark</code>、<code>wit-data-empty</code>、
+          <code>wit-data-fullscreen</code>、<code>wit-dot</code>、<code>wit-dot-error</code>、<code>wit-dot-success</code>、
+          <code>wit-drawer</code>、<code>wit-dropdown-active</code>、<code>wit-fieldset</code>、<code>wit-hey-message-*</code>、
+          <code>wit-icon</code>、<code>wit-layout-column</code>、<code>wit-layout-header</code>、<code>wit-layout-horizontal</code>、
+          <code>wit-main</code>、<code>wit-main-horizontal</code>、<code>wit-main-semicircle</code>、<code>wit-query-form</code>、
+          <code>wit-screen-lock*</code> 等。
+        </li>
+        <li>
+          剩余 24 个多为 SCSS <code>&amp;</code> 拼接产物（如 <code>&amp;-danger</code>、<code>&amp;-info</code> 在
+          <code>library/styles/vab.scss</code> 中为嵌套写法），源码中不存在字面量，实际同源率高于 59.3%。
+        </li>
+        <li>上游对照量级：<code>vab-</code> 出现 1742 处、235 个不同类名。</li>
+      </ul>
+
+      <h3>E6（铁证）商城类名没改干净：<code>.wit-shop-item1</code> / <code>.wit-shop-layout</code></h3>
+      <p>产物 CSS 中：</p>
+      <pre><code>.wit-drawer .el-drawer__body .el-scrollbar__wrap .el-form-item.wit-shop-item1{display:block!important}
+... .wit-shop-item1 .el-form-item__content .wit-shop-layout .el-radio-button{
+  position:relative;display:block;float:left;width:50px;height:50px;...}</code></pre>
+      <p>出现次数：<code>.wit-shop-item1</code> 9 次、<code>.wit-shop-layout</code> 8 次。</p>
+      <p>上游出处（<code>git show a6540ea7:library/components/vabTheme/components/VabThemeDrawer.vue</code>）：</p>
+      <pre><code>&lt;el-form-item class="vab-shop-item1"&gt;</code></pre>
+      <pre><code>&amp;.vab-shop-item1 {
+  display: block !important;
+  .el-form-item__content { margin-top: 10px;
+    .vab-shop-layout { .el-radio-button { position: relative; display: block; float: left; ... } } }
+}</code></pre>
+      <p>
+        一个临床药学平台的主题配置抽屉里保留 <code>shop</code> 字样，只能来自商城模板；且该字样在团队自己手里已于
+        <code>13b65c5b (2024-02-03)</code> 删除——对方拿到的是<strong>该时间点之前的快照</strong>。
+      </p>
+
+      <h3>E7 路由白名单残留 + logo 残留</h3>
+      <ul>
+        <li><code>routesWhiteList</code> 保留 <code>/portal</code>、<code>/product</code>（商城门户／商品页），该产物内不存在这两个页面。</li>
+        <li>
+          <code>logo: "vite"</code>、<code>tokenTableName: "sunya_token"</code>、<code>storage: "sessionStorage"</code> ——
+          模板默认值只做字符串替换，未做语义清理。
+        </li>
+      </ul>
+
+      <h3>E8 入口 HTML 结构同构</h3>
+      <p>
+        wit-admin 的 <code>index.html</code> 与上游 <code>index.html</code>（2024-06-04 版）对比：meta 顺序（charset →
+        X-UA-Compatible → renderer → viewport → Cache-Control）、viewport 串
+        <code>width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no</code>、favicon／apple-touch-icon 三连、
+        <code>loading.css</code> 位置、<code>&lt;noscript&gt;</code> 位置、<code>#app</code> 内 5 点 <code>figure</code>
+        结构全部一致。差异仅为：资源前缀加了 <code>/demo/wit-admin/</code>、标题与描述改为「智慧药学平台」、入口脚本换成
+        <code>type="module" crossorigin</code> + 微前端 <code>__POWERED_BY_WUJIE__</code> 判断。
+      </p>
+
+      <h3>E9 PWA manifest 文案模板同源</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>字段</th>
+              <th>wit-admin</th>
+              <th>shop-vite(dist)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>name / short_name</td>
+              <td><code>sunya</code></td>
+              <td><code>Vue Shop Vite</code></td>
+            </tr>
+            <tr>
+              <td>description</td>
+              <td><code>sunya官网、文档、演示地址</code></td>
+              <td><code>Vue Shop Vite官网、文档、演示地址</code></td>
+            </tr>
+            <tr>
+              <td>icons</td>
+              <td>64/192/512/maskable 四项，顺序一致</td>
+              <td>同</td>
+            </tr>
+            <tr>
+              <td>其余</td>
+              <td><code>start_url:"./"</code>、<code>display:"standalone"</code>、<code>lang:"zh"</code>、<code>#ffffff</code></td>
+              <td>同</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        整套 PWA 产物（<code>pwa-64x64.png</code>、<code>pwa-192x192.png</code>、<code>pwa-512x512.png</code>、<code>maskable-icon-512x512.png</code>、<code>apple-touch-icon-180x180.png</code>）文件名与清单结构一一对应，仅图标内容被换成自家 logo。
+      </p>
+
+      <h2 id="sec-4">四、版本定位（时间窗口推导）</h2>
+      <p>用上游 git 历史做 pickaxe，可把对方拿到的快照锁定到一个 2 个月窗口：</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>线索</th>
+              <th>上游变更</th>
+              <th>结论</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>产物含 <code>persistenceTab</code></td>
+              <td><code>de80c02a 2023-12-02</code> 引入</td>
+              <td>快照<strong>晚于</strong> 2023-12-02</td>
+            </tr>
+            <tr>
+              <td>产物仍含 <code>wit-shop-item1</code> / <code>wit-shop-layout</code></td>
+              <td><code>13b65c5b 2024-02-03</code> 删除</td>
+              <td>快照<strong>早于</strong> 2024-02-03</td>
+            </tr>
+            <tr>
+              <td>主题配置止于 <code>colorWeakness</code></td>
+              <td><code>4539e5a4 2024-07-24</code> 才加 <code>showFontSize</code></td>
+              <td>与窗口一致</td>
+            </tr>
+            <tr>
+              <td><code>cliConfig.noDebugger</code></td>
+              <td>后续改名 <code>disableDebugger</code></td>
+              <td>与窗口一致</td>
+            </tr>
+            <tr>
+              <td>产物 <code>VITE_APP_UPDATE_TIME</code></td>
+              <td>—</td>
+              <td>构建于 2024-06-04 20:32</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        即：<strong>2023-12-02 ～ 2024-02-03 之间取的上游快照，改到 2024-06-04 出包。</strong>
+      </p>
+
+      <h2 id="sec-5">五、可以补强的方向</h2>
+      <ol>
+        <li>
+          <strong>源码级比对</strong>：现有对象只有构建产物，规则级 CSS diff 受版本演化影响（跨版本精确同规则仅 17 条可直接对上）。若能取得对方源码仓或对方服务器上的
+          <code>src/</code>、<code>vite.config.ts</code>、<code>pnpm-lock.yaml</code>，可做编译前逐文件 diff，证据强度最高。
+        </li>
+        <li><strong>编译指纹</strong>：<code>pnpm-lock.yaml</code> 与上游依赖版本树对比，能进一步锁定快照时点。</li>
+        <li>
+          <strong>函数体级比对</strong>：产物经 terser 压缩，但字符串常量、模板结构、正则、枚举值仍保留，可做 N-gram 指纹比对给出量化相似度。
+        </li>
+        <li>
+          <strong>授权凭证</strong>：建议同步确认对方是否持有付费授权、授权范围是否允许去除版权标识（<code>setting.config.ts</code> 中注释写的是「付费版本
+          copyright 可随意修改」——若其持有授权，则版权行改写不构成违约，但 E6／E7 的残留仍能证明代码来源）。
+        </li>
+      </ol>
+
+      <p>
+        <a class="cta" href="__EVIDENCE_URL__">← 返回完整维权取证页（39 组截图）</a>
+        <a class="cta secondary" href="https://wit-ui-fanzuizhengjuliucun.vuejs-core.cn/">打开 wit-ui 镜像站快照（已偷偷关闭的公开站点抓取，不涉源码）</a>
+        <a class="cta secondary" href="__HOME_URL__">站点首页</a>
+      </p>
+
+      <footer>
+        报告生成时间：2026-12-09。比对脚本与产物未做任何修改，原始文件 mtime 保持 2024-06-04。本页为技术比对结论，供采购方、监管方与同行查阅核对，不构成法律意见。
+      </footer>
+    </main>
+  </body>
+</html>
