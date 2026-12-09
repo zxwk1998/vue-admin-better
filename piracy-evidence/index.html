@@ -139,6 +139,7 @@
         letter-spacing: 0.2px;
       }
       h2 {
+        scroll-margin-top: 16px;
         margin: 34px 0 12px;
         padding-left: 10px;
         border-left: 4px solid #d32f2f;
@@ -217,6 +218,37 @@
       .evidence li b {
         color: #303133;
       }
+      .toc {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        padding: 10px 12px;
+        margin: 0 0 20px;
+        background: #fff;
+        border: 1px solid #e8e8e8;
+        border-radius: 10px;
+      }
+
+      .toc-label {
+        font-size: 13px;
+        color: #888;
+      }
+
+      .toc a {
+        padding: 3px 10px;
+        font-size: 13px;
+        color: #444;
+        text-decoration: none;
+        background: #f4f6f9;
+        border-radius: 20px;
+      }
+
+      .toc a:hover {
+        color: #fff;
+        background: #2b2b2b;
+      }
+
       .faq h3 {
         margin-bottom: 6px;
         color: #1f2329;
@@ -294,7 +326,19 @@
         。本页是该事件的静态取证快照，交互版（含 31 张原始截图、可放大查看）见文末入口。
       </p>
 
-      <h2>一、事件经过与关键事实</h2>
+      <nav class="toc">
+        <span class="toc-label">目录</span>
+        <a href="#sec-1">事件经过</a>
+        <a href="#sec-2">抄袭表现</a>
+        <a href="#sec-3">平台处置</a>
+        <a href="#sec-4">闲鱼战线</a>
+        <a href="#sec-5">证据索引</a>
+        <a href="#sec-6">法律依据</a>
+        <a href="#sec-7">时间线</a>
+        <a href="#sec-8">常见问题</a>
+      </nav>
+
+      <h2 id="sec-1">一、事件经过与关键事实</h2>
       <ul class="facts">
         <li>
           <b>1399 元</b>
@@ -347,7 +391,7 @@
         </li>
       </ol>
 
-      <h2>二、被指抄袭的具体表现</h2>
+      <h2 id="sec-2">二、被指抄袭的具体表现</h2>
       <ul>
         <li>
           <b>前缀替换冒充自研：</b>
@@ -390,7 +434,7 @@
         </li>
       </ul>
 
-      <h2>三、平台处置结果</h2>
+      <h2 id="sec-3">三、平台处置结果</h2>
       <ul>
         <li>
           <b>DCloud 插件市场：</b>
@@ -411,7 +455,7 @@
       </ul>
       <p>平台能封仓库、能下架插件、能删文章，唯独封不住一个人继续嘴硬。这也是本页存在的理由——证据由我们自己留。</p>
 
-      <h2>四、闲鱼：比 wit-ui 更长的另一条战线</h2>
+      <h2 id="sec-4">四、闲鱼：比 wit-ui 更长的另一条战线</h2>
       <p>
         这件事不止一个人干过。这些年我们一直在闲鱼上追另一批人——他们店里的货架上摆的不是我们的产品，就是同行的产品，一套源码两块钱、五块钱地卖，包更新、24
         小时自动发货。
@@ -443,7 +487,7 @@
       </p>
       <p>商品可以下架，账号可以注销，但侵权在“自动秒发”的那一刻就已经完成。我们的截图、时间戳与平台回执，不会跟着一起消失。</p>
 
-      <h2>五、证据索引（31 组）</h2>
+      <h2 id="sec-5">五、证据索引（31 组）</h2>
       <ol class="evidence">
         <li>
           <b>中标公告：</b>
@@ -571,7 +615,7 @@
         </li>
       </ol>
 
-      <h2>六、法律依据（摘要）</h2>
+      <h2 id="sec-6">六、法律依据（摘要）</h2>
       <ul>
         <li>
           <b>民事：</b>
@@ -596,7 +640,7 @@
         </li>
       </ul>
 
-      <h2>七、时间线</h2>
+      <h2 id="sec-7">七、时间线</h2>
       <ul>
         <li>
           <b>2018 年前后：</b>
@@ -628,7 +672,7 @@
         </li>
       </ul>
 
-      <h2>八、常见问题</h2>
+      <h2 id="sec-8">八、常见问题</h2>
       <div class="faq">
         <h3>wit-ui 是什么？和湖南三雅信息技术有限公司是什么关系？</h3>
         <p>
@@ -657,7 +701,7 @@
         </p>
       </div>
 
-      <h2>九、查看完整证据</h2>
+      <h2 id="sec-9">九、查看完整证据</h2>
       <p>
         本页为便于搜索引擎收录的静态快照，只保留文字结论。31
         张原始截图（含中标公告、系统后台、群聊记录、平台回执）请到交互版查看，支持点击放大。
