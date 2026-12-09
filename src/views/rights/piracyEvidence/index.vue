@@ -489,6 +489,19 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
             登录页机构下拉默认「中山大学第一附属医院」· 页脚「湖南三某雅信息技术有限公司 sunyahealth.com」· 当前版本 1.0.0，由于杨先生销毁证据的速度太快，我们只能提供他众多犯罪证据的一小部分，欢迎查阅，不行了，页面做的太烂了，一想到这是个140万的项目我就想笑。
           </span>
         </a>
+
+        <a class="report-link mirror-link" href="https://wit-book-dbfzzjlc.vuejs-core.cn/">
+          <span class="report-link-head">
+            <i class="el-icon-document" />
+            <span class="report-link-title">
+              wit-ui 所谓「官方文档」照抄 shop-vite 官方文档的证据留存（117 篇组件文档逐篇改名，作者却宣称微前端架构「由作者 Wit 独自完成」）
+            </span>
+            <span class="report-link-arrow">打开快照 →</span>
+          </span>
+          <span class="report-link-meta">
+            由于他已经偷偷关站，我们贴心的通过 baidu 快照为您呈现：介绍、快速开始、core-concepts 下 117 篇组件文档全部在列，组件名一律由 vab 换成 wit，目录结构、章节顺序与示例代码原样保留。
+          </span>
+        </a>
         <!-- <a class="report-link" href="wit-admin-report/">
           <span class="report-link-head">
             <i class="el-icon-document" />
