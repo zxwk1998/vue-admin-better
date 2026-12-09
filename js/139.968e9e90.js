@@ -1,0 +1,1216 @@
+/*!
+ * vue-admin-better
+ * GitHub: https://github.com/zxwk1998/vue-admin-better
+ * Gitee: https://gitee.com/chu1204505056/vue-admin-better
+ *
+ * 版权所有 (c) 2025 vue-admin-better
+ * 本项目使用 MIT 许可证
+ * 构建时间: 2026-12-9 10:20:06
+ */
+"use strict";
+(self["rspackChunkvue_admin_better"] = self["rspackChunkvue_admin_better"] || []).push([[139], {
+52720: (function (module, __webpack_exports__, __webpack_require__) {
+__webpack_require__.r(__webpack_exports__);
+/* import */ var _node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_noSourceMaps_js__rspack_import_1 = __webpack_require__(1790);
+/* import */ var _node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_noSourceMaps_js__rspack_import_1_default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_noSourceMaps_js__rspack_import_1);
+/* import */ var _node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_api_js__rspack_import_0 = __webpack_require__(9391);
+/* import */ var _node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_api_js__rspack_import_0_default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_api_js__rspack_import_0);
+// Imports
+
+
+var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_api_js__rspack_import_0_default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_noSourceMaps_js__rspack_import_1_default()));
+// Module
+___CSS_LOADER_EXPORT___.push([module.id, ".page-header{background:linear-gradient(135deg, #4d8af0 0%, #1a56db 100%);border-radius:12px;padding:30px;margin-bottom:24px;color:#fff;box-shadow:0 8px 32px rgba(102,126,234,.3)}.page-header .header-content{display:flex;justify-content:space-between;align-items:center}.page-header .header-content .header-left .page-title{font-size:2rem;font-weight:700;margin:0 0 8px 0;display:flex;align-items:center;gap:12px}.page-header .header-content .header-left .page-title .vab-icon{font-size:1.8rem}.page-header .header-content .header-left .page-description{font-size:1rem;opacity:.9;margin:0}.page-header .header-content .header-right{display:flex;align-items:center;gap:8px;font-size:1.1rem;font-weight:600}.page-header .header-content .header-right .vab-icon{font-size:1.3rem}", ""]);
+// Exports
+/* export default */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
+
+
+}),
+39529: (function (module, __webpack_exports__, __webpack_require__) {
+__webpack_require__.r(__webpack_exports__);
+/* import */ var _node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_noSourceMaps_js__rspack_import_1 = __webpack_require__(1790);
+/* import */ var _node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_noSourceMaps_js__rspack_import_1_default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_noSourceMaps_js__rspack_import_1);
+/* import */ var _node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_api_js__rspack_import_0 = __webpack_require__(9391);
+/* import */ var _node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_api_js__rspack_import_0_default = /*#__PURE__*/__webpack_require__.n(_node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_api_js__rspack_import_0);
+// Imports
+
+
+var ___CSS_LOADER_EXPORT___ = _node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_api_js__rspack_import_0_default()((_node_modules_pnpm_css_loader_7_1_5_rspack_core_2_3_7_webpack_5_112_0_clean_css_5_3_3_cssnano_5_1_15_post_ae5d76df6eac6bd197bf5ff2eb88176b_node_modules_css_loader_dist_runtime_noSourceMaps_js__rspack_import_1_default()));
+// Module
+___CSS_LOADER_EXPORT___.push([module.id, ".piracy-evidence-container[data-v-bcb7ecb6]  .page-header{margin-bottom:14px}.piracy-evidence-container.is-standalone[data-v-bcb7ecb6]{min-height:100vh;padding:20px;background-color:#f5f7fa}.piracy-evidence-container.is-standalone>*[data-v-bcb7ecb6]{max-width:1200px;margin-right:auto;margin-left:auto}.piracy-evidence-container>.case-hero[data-v-bcb7ecb6],.piracy-evidence-container>.section-nav[data-v-bcb7ecb6],.piracy-evidence-container>.key-alert[data-v-bcb7ecb6],.piracy-evidence-container>.detail-card[data-v-bcb7ecb6]{box-sizing:border-box;width:100%;max-width:1200px;margin-right:auto;margin-left:auto}.piracy-evidence-container>.detail-card[data-v-bcb7ecb6]{scroll-margin-top:56px}.piracy-evidence-container .case-hero[data-v-bcb7ecb6]{position:relative;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;box-sizing:border-box;width:100%;gap:14px 28px;padding:18px 22px;margin-bottom:14px;overflow:hidden;color:#fff;background:linear-gradient(135deg, #0f172a 0%, #1b2437 52%, #232f45 100%);border-radius:12px}.piracy-evidence-container .case-hero[data-v-bcb7ecb6]::before{position:absolute;top:0;bottom:0;left:0;width:4px;content:\"\";background:linear-gradient(180deg, #f04438 0%, #b42318 100%)}.piracy-evidence-container .case-hero[data-v-bcb7ecb6]::after{position:absolute;top:-70%;right:-8%;width:480px;height:300px;pointer-events:none;content:\"\";background:radial-gradient(closest-side, rgba(240, 68, 56, 0.2), transparent 100%)}.piracy-evidence-container .hero-main[data-v-bcb7ecb6]{position:relative;z-index:1;flex:1 1 340px;min-width:0}.piracy-evidence-container .hero-kicker[data-v-bcb7ecb6]{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:600;color:#94a3b8;letter-spacing:.1em}.piracy-evidence-container .hero-dot[data-v-bcb7ecb6]{width:6px;height:6px;background-color:#f04438;border-radius:50%;box-shadow:0 0 0 3px rgba(240,68,56,.18)}.piracy-evidence-container .hero-title[data-v-bcb7ecb6]{margin:8px 0 6px;font-size:22px;font-weight:700;line-height:1.2;letter-spacing:.02em}.piracy-evidence-container .hero-desc[data-v-bcb7ecb6]{max-width:560px;margin:0;font-size:13px;line-height:1.65;color:#cbd5e1}.piracy-evidence-container .hero-meta[data-v-bcb7ecb6]{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px;font-size:12px;color:#8b9bb4}.piracy-evidence-container .hero-facts[data-v-bcb7ecb6]{position:relative;z-index:1;display:grid;flex:0 0 auto;grid-template-columns:repeat(2, minmax(0, auto));gap:10px 28px;align-content:center}.piracy-evidence-container .hero-fact[data-v-bcb7ecb6]{min-width:86px}.piracy-evidence-container .hero-fact b[data-v-bcb7ecb6]{display:block;font-size:17px;font-weight:700;line-height:1.3;color:#fff}.piracy-evidence-container .hero-fact span[data-v-bcb7ecb6]{font-size:11px;color:#93a4bd}.piracy-evidence-container .section-nav[data-v-bcb7ecb6]{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;box-sizing:border-box;width:100%;padding:8px 14px;margin-bottom:12px;background-color:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid #ebeef5;border-radius:10px;box-shadow:0 2px 10px rgba(15,23,42,.06)}.piracy-evidence-container .speech-btn[data-v-bcb7ecb6]{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;font-size:12px;color:#475669;cursor:pointer;background-color:#f4f6f9;border:1px solid #e4e7ed;border-radius:20px;transition:all .15s}.piracy-evidence-container .speech-btn[data-v-bcb7ecb6]:hover{color:#fff;background-color:#1b2437;border-color:#1b2437}.piracy-evidence-container .nav-label[data-v-bcb7ecb6]{margin-right:4px;font-size:12px;color:#909399;letter-spacing:.06em}.piracy-evidence-container .nav-link[data-v-bcb7ecb6]{padding:3px 10px;font-size:12px;color:#475669;cursor:pointer;user-select:none;background-color:#f4f6f9;border-radius:20px;transition:all .15s}.piracy-evidence-container .nav-link[data-v-bcb7ecb6]:hover{color:#fff;background-color:#1b2437}.piracy-evidence-container .unit-note[data-v-bcb7ecb6]{padding:12px 14px;margin:14px 0 0;font-size:13px;line-height:1.8;color:#303133;text-align:justify;background-color:#fef4f3;border-left:3px solid #d93025;border-radius:4px}.piracy-evidence-container .unit-note b[data-v-bcb7ecb6]{color:#d93025}.piracy-evidence-container .detail-card[data-v-bcb7ecb6]{margin-bottom:14px;overflow:hidden}.piracy-evidence-container .key-alert[data-v-bcb7ecb6]{margin-bottom:14px}.piracy-evidence-container .key-alert[data-v-bcb7ecb6]  .el-alert__title{line-height:1.6}@media(max-width: 767px){.piracy-evidence-container .case-hero[data-v-bcb7ecb6]{padding:16px 16px 16px 18px}.piracy-evidence-container .hero-title[data-v-bcb7ecb6]{font-size:20px}.piracy-evidence-container .hero-facts[data-v-bcb7ecb6]{gap:10px 18px}}.piracy-evidence-container[data-v-bcb7ecb6]  .el-descriptions-item__label{white-space:nowrap}.piracy-evidence-container .card-header[data-v-bcb7ecb6]{display:flex;align-items:center;justify-content:space-between}.piracy-evidence-container .card-title[data-v-bcb7ecb6]{font-size:15px;font-weight:600;color:#303133}.piracy-evidence-container .card-subtitle[data-v-bcb7ecb6]{font-size:12px;color:#909399}.piracy-evidence-container .article-body[data-v-bcb7ecb6]{max-width:980px}.piracy-evidence-container .article-title[data-v-bcb7ecb6]{margin:0 0 20px;font-size:20px;font-weight:700;line-height:1.4;color:#303133}.piracy-evidence-container .article-paragraph[data-v-bcb7ecb6]{margin:0 0 16px;font-size:14px;line-height:1.9;color:#303133;text-align:justify}.piracy-evidence-container .tech-strong[data-v-bcb7ecb6]{font-weight:700;color:#d32f2f}.piracy-evidence-container .article-body[data-v-bcb7ecb6]  code{padding:1px 5px;font-family:Menlo,Consolas,monospace;font-size:13px;color:#d32f2f;background-color:#fdecea;border-radius:4px}.piracy-evidence-container .tech-quote[data-v-bcb7ecb6]{margin-bottom:0;font-size:16px;font-weight:700;color:#d32f2f}.piracy-evidence-container .thanks-card[data-v-bcb7ecb6]{border-left:3px solid #67c23a}.piracy-evidence-container .info-list[data-v-bcb7ecb6]{margin:0 0 16px}.piracy-evidence-container .info-item[data-v-bcb7ecb6]{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;margin-bottom:8px;border-radius:6px;font-size:14px;line-height:1.8}.piracy-evidence-container .info-name[data-v-bcb7ecb6]{flex:none;min-width:116px;font-weight:700}.piracy-evidence-container .info-text[data-v-bcb7ecb6]{color:#303133;text-align:justify}.piracy-evidence-container .thanks-card .info-item[data-v-bcb7ecb6]{background-color:#f0f9eb}.piracy-evidence-container .thanks-card .info-name[data-v-bcb7ecb6]{color:#529b2e}.piracy-evidence-container .xianyu-card .info-item[data-v-bcb7ecb6]{background-color:#fdf6ec}.piracy-evidence-container .xianyu-card .info-name[data-v-bcb7ecb6]{color:#b88230}.piracy-evidence-container .thanks-quote[data-v-bcb7ecb6]{margin-bottom:0;font-weight:700;color:#529b2e}.piracy-evidence-container .xianyu-quote[data-v-bcb7ecb6]{margin-bottom:12px;font-weight:700;color:#b88230}.piracy-evidence-container .evidence-grid[data-v-bcb7ecb6]{display:grid;grid-template-columns:repeat(auto-fill, minmax(min(280px, 100%), 1fr));gap:20px;align-items:start}.piracy-evidence-container .evidence-item[data-v-bcb7ecb6]{display:flex;flex-direction:column}.piracy-evidence-container .evidence-thumb[data-v-bcb7ecb6]{position:relative;height:260px;overflow:hidden;cursor:zoom-in;background-color:#f5f7fa;border:1px solid #ebeef5;border-radius:6px}.piracy-evidence-container .evidence-thumb[data-v-bcb7ecb6]  .el-image{display:block;width:100%;height:100%}.piracy-evidence-container .evidence-thumb[data-v-bcb7ecb6]  .el-image__inner{display:block;width:100%;height:100%}.piracy-evidence-container .evidence-thumb.is-tall[data-v-bcb7ecb6]  .el-image__inner{object-position:top center}.piracy-evidence-container .evidence-image[data-v-bcb7ecb6]{display:block;width:100%;height:100%}.piracy-evidence-container .evidence-title[data-v-bcb7ecb6]{margin-bottom:8px;font-size:14px;font-weight:600;line-height:20px;color:#303133}@media(min-width: 992px){.piracy-evidence-container .evidence-title[data-v-bcb7ecb6]{display:flex;align-items:flex-end;min-height:40px}}.piracy-evidence-container .evidence-desc[data-v-bcb7ecb6]{margin-top:8px;font-size:12px;line-height:1.6;color:#909399}.piracy-evidence-container .legal-card[data-v-bcb7ecb6]  .el-card__body{display:flex;flex-direction:column;gap:16px}.piracy-evidence-container .legal-lead[data-v-bcb7ecb6]{font-size:14px;line-height:1.9;color:#303133;text-align:justify}.piracy-evidence-container .legal-strong[data-v-bcb7ecb6]{font-weight:700;color:#d32f2f}.piracy-evidence-container .legal-list[data-v-bcb7ecb6]{display:flex;flex-direction:column;gap:12px}.piracy-evidence-container .legal-row[data-v-bcb7ecb6]{display:flex;align-items:flex-start;gap:14px;padding:14px 16px;background-color:#fafbfc;border:1px solid #ebeef5;border-radius:5px}@media(max-width: 767px){.piracy-evidence-container .legal-row[data-v-bcb7ecb6]{flex-direction:column;gap:8px}}.piracy-evidence-container .legal-type[data-v-bcb7ecb6]{flex:none;width:84px;padding:2px 0;font-size:13px;font-weight:600;line-height:20px;color:#d32f2f;text-align:center;background-color:#fdecea;border-radius:5px}.piracy-evidence-container .legal-content[data-v-bcb7ecb6]{display:flex;flex-direction:column;gap:6px}.piracy-evidence-container .legal-act[data-v-bcb7ecb6]{font-size:13px;font-weight:600;line-height:1.7;color:#303133}.piracy-evidence-container .legal-basis[data-v-bcb7ecb6]{font-size:12px;line-height:1.6;color:#909399}.piracy-evidence-container .legal-result[data-v-bcb7ecb6]{font-size:13px;line-height:1.8;color:#606266;text-align:justify}.piracy-evidence-container .legal-notes[data-v-bcb7ecb6]{display:flex;flex-direction:column;gap:12px}.piracy-evidence-container .legal-note[data-v-bcb7ecb6]{display:flex;align-items:flex-start;gap:10px;padding:12px 14px;background-color:#fef6f6;border-left:3px solid #d32f2f;border-radius:5px}.piracy-evidence-container .legal-note-index[data-v-bcb7ecb6]{display:flex;flex:none;align-items:center;justify-content:center;width:20px;height:20px;font-size:12px;font-weight:600;color:#fff;background-color:#d32f2f;border-radius:5px}.piracy-evidence-container .legal-note-text[data-v-bcb7ecb6]{font-size:13px;line-height:1.8;color:#303133;text-align:justify}.piracy-evidence-container .legal-footer[data-v-bcb7ecb6]{font-size:13px;font-weight:600;line-height:1.8;color:#d32f2f}.piracy-evidence-container .timeline-title[data-v-bcb7ecb6]{font-size:14px;font-weight:600;color:#303133}.piracy-evidence-container .timeline-desc[data-v-bcb7ecb6]{margin-top:4px;font-size:13px;line-height:1.6;color:#606266}", ""]);
+// Exports
+/* export default */ __webpack_exports__["default"] = (___CSS_LOADER_EXPORT___);
+
+
+}),
+28353: (function (__unused_rspack_module, __webpack_exports__, __webpack_require__) {
+// ESM COMPAT FLAG
+__webpack_require__.r(__webpack_exports__);
+
+// EXPORTS
+__webpack_require__.d(__webpack_exports__, {
+  "default": function() { return /* binding */ VabPageHeader; }
+});
+
+;// CONCATENATED MODULE: ./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/index.js??vue-loader-options!./src/components/VabPageHeader/index.vue?vue&type=template&id=2b14fb2d&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"page-header",class:_vm.customClass},[_c('div',{staticClass:"header-content"},[_c('div',{staticClass:"header-left"},[_c('h1',{staticClass:"page-title"},[(_vm.icon)?_c('vab-icon',{attrs:{"icon":_vm.icon}}):_vm._e(),_vm._v("\n        "+_vm._s(_vm.title)+"\n      ")],1),(_vm.description)?_c('p',{staticClass:"page-description",domProps:{"innerHTML":_vm._s(_vm.description)}}):_vm._e()]),(_vm.rightIcon || _vm.rightText)?_c('div',{staticClass:"header-right"},[_vm._t("right",function(){return [(_vm.rightIcon)?_c('vab-icon',{attrs:{"icon":_vm.rightIcon}}):_vm._e(),(_vm.rightText)?_c('span',[_vm._v(_vm._s(_vm.rightText))]):_vm._e()]})],2):_vm._e()])])}
+var staticRenderFns = []
+
+
+;// CONCATENATED MODULE: ./node_modules/.pnpm/babel-loader@10.1.1_@babel+core@7.29.7_supports-color@8.1.1__@rspack+core@2.3.7_webpack_b1224a16e3de6b2c0e34dfa9a8882e3d/node_modules/babel-loader/lib/index.js??clonedRuleSet-1[0].rules[0].use!./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/index.js??vue-loader-options!./src/components/VabPageHeader/index.vue?vue&type=script&lang=js&
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+
+/* export default */ var VabPageHeadervue_type_script_lang_js_ = ({
+  name: 'VabPageHeader',
+  props: {
+    title: {
+      type: String,
+      required: true
+    },
+    description: {
+      type: String,
+      default: ''
+    },
+    icon: {
+      type: Array,
+      default: () => []
+    },
+    rightIcon: {
+      type: Array,
+      default: () => []
+    },
+    rightText: {
+      type: String,
+      default: ''
+    },
+    customClass: {
+      type: String,
+      default: ''
+    }
+  }
+});
+;// CONCATENATED MODULE: ./src/components/VabPageHeader/index.vue?vue&type=script&lang=js&
+ /* export default */ var components_VabPageHeadervue_type_script_lang_js_ = (VabPageHeadervue_type_script_lang_js_); 
+// EXTERNAL MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js
+var injectStylesIntoStyleTag = __webpack_require__(51935);
+var injectStylesIntoStyleTag_default = /*#__PURE__*/__webpack_require__.n(injectStylesIntoStyleTag);
+// EXTERNAL MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/runtime/styleDomAPI.js
+var styleDomAPI = __webpack_require__(83836);
+var styleDomAPI_default = /*#__PURE__*/__webpack_require__.n(styleDomAPI);
+// EXTERNAL MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/runtime/insertBySelector.js
+var insertBySelector = __webpack_require__(86672);
+var insertBySelector_default = /*#__PURE__*/__webpack_require__.n(insertBySelector);
+// EXTERNAL MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js
+var setAttributesWithoutAttributes = __webpack_require__(8727);
+var setAttributesWithoutAttributes_default = /*#__PURE__*/__webpack_require__.n(setAttributesWithoutAttributes);
+// EXTERNAL MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/runtime/insertStyleElement.js
+var insertStyleElement = __webpack_require__(58891);
+var insertStyleElement_default = /*#__PURE__*/__webpack_require__.n(insertStyleElement);
+// EXTERNAL MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/runtime/styleTagTransform.js
+var styleTagTransform = __webpack_require__(14248);
+var styleTagTransform_default = /*#__PURE__*/__webpack_require__.n(styleTagTransform);
+// EXTERNAL MODULE: ./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@2.3.7_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_post_ae5d76df6eac6bd197bf5ff2eb88176b/node_modules/css-loader/dist/cjs.js??clonedRuleSet-3[0].rules[0].use[1]!./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/loaders/stylePostLoader.js!./node_modules/.pnpm/sass-loader@10.5.2_sass@1.32.13_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@_60636548f662a22c5314eff9f9beb42a/node_modules/sass-loader/dist/cjs.js??clonedRuleSet-3[0].rules[0].use[2]!./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/index.js??vue-loader-options!./src/components/VabPageHeader/index.vue?vue&type=style&index=0&lang=scss&
+var VabPageHeadervue_type_style_index_0_lang_scss_ = __webpack_require__(52720);
+;// CONCATENATED MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/cjs.js!./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@2.3.7_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_post_ae5d76df6eac6bd197bf5ff2eb88176b/node_modules/css-loader/dist/cjs.js??clonedRuleSet-3[0].rules[0].use[1]!./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/loaders/stylePostLoader.js!./node_modules/.pnpm/sass-loader@10.5.2_sass@1.32.13_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@_60636548f662a22c5314eff9f9beb42a/node_modules/sass-loader/dist/cjs.js??clonedRuleSet-3[0].rules[0].use[2]!./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/index.js??vue-loader-options!./src/components/VabPageHeader/index.vue?vue&type=style&index=0&lang=scss&
+
+      
+      
+      
+      
+      
+      
+      
+      
+      
+
+var options = {};
+
+options.styleTagTransform = (styleTagTransform_default());
+options.setAttributes = (setAttributesWithoutAttributes_default());
+options.insert = insertBySelector_default().bind(null, "head");
+options.domAPI = (styleDomAPI_default());
+options.insertStyleElement = (insertStyleElement_default());
+
+var update = injectStylesIntoStyleTag_default()(VabPageHeadervue_type_style_index_0_lang_scss_["default"], options);
+
+
+
+
+       /* export default */ var components_VabPageHeadervue_type_style_index_0_lang_scss_ = (VabPageHeadervue_type_style_index_0_lang_scss_["default"] && VabPageHeadervue_type_style_index_0_lang_scss_["default"].locals ? VabPageHeadervue_type_style_index_0_lang_scss_["default"].locals : undefined);
+
+;// CONCATENATED MODULE: ./src/components/VabPageHeader/index.vue?vue&type=style&index=0&lang=scss&
+
+// EXTERNAL MODULE: ./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/runtime/componentNormalizer.js
+var componentNormalizer = __webpack_require__(30677);
+;// CONCATENATED MODULE: ./src/components/VabPageHeader/index.vue
+
+
+
+;
+
+
+/* normalize component */
+
+var component = componentNormalizer["default"](
+  components_VabPageHeadervue_type_script_lang_js_,
+  render,
+  staticRenderFns,
+  false,
+  null,
+  null,
+  null
+  
+)
+
+/* export default */ var VabPageHeader = (component.exports);
+
+}),
+53574: (function (__unused_rspack_module, __webpack_exports__, __webpack_require__) {
+// ESM COMPAT FLAG
+__webpack_require__.r(__webpack_exports__);
+
+// EXPORTS
+__webpack_require__.d(__webpack_exports__, {
+  "default": function() { return /* binding */ piracyEvidence; }
+});
+
+;// CONCATENATED MODULE: ./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/index.js??vue-loader-options!./src/views/rights/piracyEvidence/index.vue?vue&type=template&id=bcb7ecb6&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{class:['piracy-evidence-container', { 'is-standalone': _vm.isStandalone }]},[_c('nav',{staticClass:"section-nav"},[_c('span',{staticClass:"nav-label"},[_vm._v("直达")]),_vm._l((_vm.sectionNav),function(item){return _c('a',{key:item.id,staticClass:"nav-link",on:{"click":function($event){$event.preventDefault();return _vm.goSection(item.id)}}},[_vm._v(_vm._s(item.label))])})],2),_c('header',{staticClass:"case-hero"},[_vm._m(0),_c('div',{staticClass:"hero-facts"},[_vm._m(1),_vm._m(2),_c('div',{staticClass:"hero-fact"},[_c('b',[_vm._v(_vm._s(_vm.unitList.length)+" 家")]),_c('span',[_vm._v("我方逐条核实到出处的")])]),_c('div',{staticClass:"hero-fact"},[_c('b',[_vm._v(_vm._s(_vm.evidenceList.length)+" 张")]),_c('span',[_vm._v("已固定取证截图")])])])]),_c('el-alert',{staticClass:"key-alert",attrs:{"closable":false,"description":"公开就公开吧，就算这套代码我们不卖了，这一口气也要争。","show-icon":"","title":"对方未经我方任何同意，为“证明”卖给医院的代码不是我们的代码，直接混淆视听，私自在自家网站公开破解教程与授权接口，随后又关闭网站注销社交账号。","type":"error"}}),_c('el-card',{staticClass:"detail-card",attrs:{"id":"sec-process","shadow":"never"}},[_c('div',{staticClass:"card-header",attrs:{"slot":"header"},slot:"header"},[_c('span',{staticClass:"card-title"},[_vm._v("事发经过（原文）")]),(_vm.speechSupported)?_c('button',{staticClass:"speech-btn",attrs:{"type":"button"},on:{"click":_vm.toggleSpeech}},[_c('vab-icon',{attrs:{"icon":['fas', _vm.speechIcon]}}),_vm._v("\n        "+_vm._s(_vm.speechLabel)+"\n      ")],1):_vm._e()]),_c('div',{staticClass:"article-body"},[_c('h2',{staticClass:"article-title"},[_vm._v("关于付费版本的盗版、抄袭，与一次不得不说的维权")]),_vm._l((_vm.articleParagraphs),function(item,index){return _c('p',{key:index,staticClass:"article-paragraph",domProps:{"innerHTML":_vm._s(item)}})})],2)]),_c('el-card',{staticClass:"detail-card",attrs:{"id":"sec-subject","shadow":"never"}},[_c('div',{staticClass:"card-header",attrs:{"slot":"header"},slot:"header"},[_c('span',{staticClass:"card-title"},[_vm._v("侵权主体")]),_c('el-tag',{attrs:{"size":"small","type":"danger"}},[_vm._v("已完成取证")])],1),_c('el-descriptions',{attrs:{"column":2,"border":""}},[_c('el-descriptions-item',{attrs:{"label":"涉事企业"}},[_vm._v("湖南三某信息技术有限公司")]),_c('el-descriptions-item',{attrs:{"label":"企业地址"}},[_vm._v("长沙高新开发区麓龙路")]),_c('el-descriptions-item',{attrs:{"label":"侵权产品"}},[_vm._v("wit-ui（我方产品经 AI 改造后更名）")]),_c('el-descriptions-item',{attrs:{"label":"演示地址"}},[_vm._v("wit-ui.com（举报时截图留证，现已删除）")]),_c('el-descriptions-item',{attrs:{"label":"中标金额"}},[_vm._v("140.0000000 万元")]),_c('el-descriptions-item',{attrs:{"label":"公告日期"}},[_vm._v("2025-12-23（中国政府采购网）")]),_c('el-descriptions-item',{attrs:{"label":"涉事项目"}},[_vm._v("中山大学附属第一医院智慧药学服务平台—抗肿瘤药物专项智能管理系统项目")]),_c('el-descriptions-item',{attrs:{"label":"项目编号"}},[_vm._v("M4400000707532728")]),_c('el-descriptions-item',{attrs:{"label":"软件著作权"}},[_vm._v("已使用我方代码申请并获通过")]),_c('el-descriptions-item',{attrs:{"label":"沟通结果"}},[_vm._v("知情但拒不承认；仅爱尔眼科作出回复")]),_c('el-descriptions-item',{attrs:{"label":"后续侵权"}},[_vm._v("未经同意，在自有网站公开破解教程与授权接口")]),_c('el-descriptions-item',{attrs:{"label":"骚扰行为"}},[_vm._v("以不明来源电话骚扰本人领导与家人")]),_c('el-descriptions-item',{attrs:{"label":"文章处置"}},[_vm._v("败露后已删除大多数宣传文章，我方逐篇截图留存")]),_c('el-descriptions-item',{attrs:{"label":"盗版使用方"}},[_vm._v("\n        未向我方付过任何费用，为向医院自圆其说，以上家公司的购买记录主张\"已购买\"，并反过来指控我方造谣\n      ")]),_c('el-descriptions-item',{attrs:{"label":"证据留存"}},[_vm._v("已保留大量未公开证据，防止对方反诉诬陷")])],1)],1),_c('el-card',{staticClass:"detail-card",attrs:{"id":"sec-units","shadow":"never"}},[_c('div',{staticClass:"card-header",attrs:{"slot":"header"},slot:"header"},[_c('span',{staticClass:"card-title"},[_vm._v("已发现的采购单位")]),_c('span',{staticClass:"card-subtitle"},[_vm._v("共 "+_vm._s(_vm.unitList.length)+" 家，来源见备注")])]),_c('el-table',{attrs:{"data":_vm.unitList,"stripe":""}},[_c('el-table-column',{attrs:{"label":"序号","type":"index","width":"70"}}),_c('el-table-column',{attrs:{"label":"单位名称","prop":"name","show-overflow-tooltip":""}}),_c('el-table-column',{attrs:{"label":"线索来源","prop":"source","show-overflow-tooltip":"","width":"320"}})],1),_c('p',{staticClass:"unit-note"},[_vm._v("\n      对方公司在官网上对外声称，这套盗版系统\n      "),_c('b',[_vm._v("「已被上千家医院选择」")]),_vm._v("\n      。我方能逐条核实到出处、可对外举证的，是目前上表中的 "+_vm._s(_vm.unitList.length)+" 家——两者的差距有多大，交给看到这页的人自己判断。\n    ")])],1),_c('el-alert',{staticClass:"key-alert",attrs:{"closable":false,"description":"事件曝光后，对方已陆续删除演示站、公众号文章与 gitee 仓库，本页截图多为删除前抢存。建议立即保存、截图或转发本页；页面链接随时可能失效，我方仅对已固证部分负责。","show-icon":"","title":"以下证据随时可能被对方销毁 —— 如需吃瓜，请尽快保存","type":"warning"}}),_c('el-card',{staticClass:"detail-card",attrs:{"id":"sec-source","shadow":"never"}},[_c('div',{staticClass:"card-header",attrs:{"slot":"header"},slot:"header"},[_c('span',{staticClass:"card-title"},[_vm._v("技术同源判断")]),_c('el-tag',{attrs:{"size":"small","type":"danger"}},[_vm._v("一眼可辨")])],1),_c('div',{staticClass:"article-body"},[_c('p',{staticClass:"article-paragraph"},[_vm._v("\n        图 16—28 的共同点只有一句话：\n        "),_c('strong',{staticClass:"tech-strong"},[_vm._v("所谓 wit-ui，全部代码都基于我方付费版项目开发，再叠加 AI 做改名与改写")]),_vm._v("\n        ——把 vab 前缀换成 wit、打乱文档顺序、重写一部分注释。\n      ")]),_c('p',{staticClass:"article-paragraph"},[_vm._v("\n        任何有经验的程序员把两个项目并排打开，一眼就能看出同源：目录结构、配置文件字段、组件实现思路、注释语气，甚至命名习惯和错别字都对得上。\n      ")]),_c('p',{staticClass:"article-paragraph"},[_vm._v("\n        更直接的是一条完整的依赖链：图 17 他抄走的《安装说明》要求安装 element-plus-helper（输入\n        "),_c('code',[_vm._v("vab-")]),_vm._v("\n        生成语法糖模板）；图 24 这个插件是我方发布、22,266\n        次安装、页面写着付费版演示地址，插件内还内置了版权信息。文档可以照抄，插件里的版权声明抄不走——他把这条链整体搬走的时候，并不知道自己每天都在用我们的东西。\n      ")]),_c('p',{staticClass:"article-paragraph tech-quote"},[_vm._v("AI 能改掉变量名，改不掉工程的骨相。")])])]),_c('el-card',{staticClass:"detail-card thanks-card",attrs:{"id":"sec-thanks","shadow":"never"}},[_c('div',{staticClass:"card-header",attrs:{"slot":"header"},slot:"header"},[_c('span',{staticClass:"card-title"},[_vm._v("平台处置与致谢")]),_c('el-tag',{attrs:{"size":"small","type":"success"}},[_vm._v("已处置")])],1),_c('div',{staticClass:"article-body"},[_c('p',{staticClass:"article-paragraph"},[_vm._v("\n        这件事能推进到今天，必须感谢三家平台的工作人员。他们在收到举报后没有推诿、没有拖流程，而是第一时间查明事实、处置盗版。\n      ")]),_c('div',{staticClass:"info-list"},[_c('div',{staticClass:"info-item"},[_c('span',{staticClass:"info-name"},[_vm._v("DCloud 插件市场")]),_c('span',{staticClass:"info-text"},[_vm._v("\n            2024-09-23 收到举报当日即响应，两日内下架涉事插件（图 26），并指出其「引导用户到站外交易」本身已足以直接下架。\n          ")])]),_c('div',{staticClass:"info-item"},[_c('span',{staticClass:"info-name"},[_vm._v("CSDN")]),_c('span',{staticClass:"info-text"},[_vm._v("我方举报后，其在主站、「AI 编程社区」与「开发者社区」铺开的 wit 系列宣传文被大面积清理。")])]),_c('div',{staticClass:"info-item"},[_c('span',{staticClass:"info-name"},[_vm._v("码云 Gitee")]),_c('span',{staticClass:"info-text"},[_vm._v("逐条出具「用户举报处理结果」「仓库举报处理结果」书面回执（图 27），盗版仓库被清理。")])])]),_c('p',{staticClass:"article-paragraph thanks-quote"},[_vm._v("\n        平台能封仓库、能下架插件、能删文章，唯独封不住一个人继续嘴硬。这也是本页存在的理由——证据由我们自己留。\n      ")])])]),_c('el-card',{staticClass:"detail-card xianyu-card",attrs:{"id":"sec-xianyu","shadow":"never"}},[_c('div',{staticClass:"card-header",attrs:{"slot":"header"},slot:"header"},[_c('span',{staticClass:"card-title"},[_vm._v("闲鱼：比 wit-ui 更长的另一条战线")]),_c('el-tag',{attrs:{"size":"small","type":"warning"}},[_vm._v("持续多年")])],1),_c('div',{staticClass:"article-body"},[_c('p',{staticClass:"article-paragraph"},[_vm._v("\n        这件事不止一个人干过。这些年我们一直在闲鱼上追另一批人——他们店里的货架上摆的不是我们的产品，就是同行的产品，一套源码两块钱、五块钱地卖，包更新、24\n        小时自动发货。\n      ")]),_c('div',{staticClass:"info-list"},[_c('div',{staticClass:"info-item"},[_c('span',{staticClass:"info-name"},[_vm._v("图 29")]),_c('span',{staticClass:"info-text"},[_vm._v("\n            鱼小铺 L2，在售 53 件、评价 52 条；货架上同时挂着 .NET JNPF v5.2.7 低代码平台、医院挂号系统（SpringBoot + Vue + MySQL）、Java\n            图书管理系统，标价 2.58－5.58 元。\n          ")])]),_c('div',{staticClass:"info-item"},[_c('span',{staticClass:"info-name"},[_vm._v("图 30")]),_c('span',{staticClass:"info-text"},[_vm._v("\n            鱼小铺 L4、242 粉丝，自称「7 年 web 前端开发工程师」；在售 53 件、累计评价 1231 条，Java 版 ERP 系统与工程项目管理系统标价\n            25.80 元、48.80 元。\n          ")])]),_c('div',{staticClass:"info-item"},[_c('span',{staticClass:"info-name"},[_vm._v("图 31")]),_c('span',{staticClass:"info-text"},[_vm._v("\n            IP 重庆，在售 58 件、累计评价 741 条；JNPF v5.2.7 .NET 版标着「热销第 2 名」，12.80 元一套，另有 39.90 元的 Java 版 ERP。\n          ")])])]),_c('p',{staticClass:"article-paragraph"},[_vm._v("\n        这些店卖的不止我们一家的东西：JNPF 低代码平台、Java 版\n        ERP、医院挂号系统、工程项目管理系统，同行的产品被一起打包叫卖。有的店累计销量到几千份、评价上千条。我们为此付出的代价是：逐店截图、逐件商品比对本方代码特征、逐单向平台提交侵权投诉、逐条跟进处理回执，必要时再发律师函——全部做完，往往要好几个月。\n      ")]),_c('p',{staticClass:"article-paragraph xianyu-quote"},[_vm._v("\n        而最后的结果高度一致：宝贝清空、商品下架、账号注销。今天再点开，页面干干净净，像什么事情都没有发生过一样——就和这位杨某蒲一模一样。\n      ")]),_c('p',{staticClass:"article-paragraph tech-quote"},[_vm._v("\n        商品可以下架，账号可以注销，但侵权在「自动秒发」的那一刻就已经完成。我们的截图、时间戳与平台回执，不会跟着一起消失。\n      ")])])]),_c('el-card',{staticClass:"detail-card",attrs:{"id":"sec-evidence","shadow":"never"}},[_c('div',{staticClass:"card-header",attrs:{"slot":"header"},slot:"header"},[_c('span',{staticClass:"card-title"},[_vm._v("证据截图")]),_c('span',{staticClass:"card-subtitle"},[_vm._v("共 "+_vm._s(_vm.evidenceList.length)+" 张，点击可查看原图")])]),_c('div',{staticClass:"evidence-grid"},_vm._l((_vm.evidenceList),function(item){return _c('div',{key:item.id,staticClass:"evidence-item"},[_c('div',{staticClass:"evidence-title"},[_vm._v(_vm._s(item.title))]),_c('div',{class:['evidence-thumb', { 'is-tall': item.tall }]},[_c('el-image',{staticClass:"evidence-image",attrs:{"fit":item.tall ? 'cover' : 'contain',"preview-src-list":[item.full || item.src],"src":item.src}})],1),_c('div',{staticClass:"evidence-desc"},[_vm._v(_vm._s(item.desc))])])}),0)]),_c('el-card',{staticClass:"detail-card legal-card",attrs:{"id":"sec-legal","shadow":"never"}},[_c('div',{staticClass:"card-header",attrs:{"slot":"header"},slot:"header"},[_c('span',{staticClass:"card-title"},[_vm._v("私自公开破解他人授权接口，要承担什么")]),_c('el-tag',{attrs:{"size":"small","type":"danger"}},[_vm._v("已固证")])],1),_c('div',{staticClass:"legal-lead"},[_vm._v("\n      卖一份破解版，影响的是卖出去的那几份；\n      "),_c('strong',{staticClass:"legal-strong"},[_vm._v("把破解教程和授权接口公开到自家网站上，等于向不特定公众永久开放一道后门")]),_vm._v("\n      ，损害后果按“全部潜在授权流失”计算。同一行为会同时落进著作权、商业秘密、计算机信息系统三条追责路径，民事、行政、刑事可以并行。\n    ")]),_c('div',{staticClass:"legal-list"},_vm._l((_vm.legalList),function(item,index){return _c('div',{key:index,staticClass:"legal-row"},[_c('div',{staticClass:"legal-type"},[_vm._v(_vm._s(item.type))]),_c('div',{staticClass:"legal-content"},[_c('div',{staticClass:"legal-act"},[_vm._v(_vm._s(item.act))]),_c('div',{staticClass:"legal-basis"},[_vm._v(_vm._s(item.basis))]),_c('div',{staticClass:"legal-result"},[_vm._v(_vm._s(item.result))])])])}),0),_c('div',{staticClass:"legal-notes"},_vm._l((_vm.legalNotes),function(item,index){return _c('div',{key:index,staticClass:"legal-note"},[_c('span',{staticClass:"legal-note-index"},[_vm._v(_vm._s(index + 1))]),_c('div',{staticClass:"legal-note-text",domProps:{"innerHTML":_vm._s(item)}})])}),0),_c('div',{staticClass:"legal-footer"},[_vm._v(_vm._s(_vm.legalFooter))])]),_c('el-card',{staticClass:"detail-card",attrs:{"id":"sec-timeline","shadow":"never"}},[_c('div',{staticClass:"card-header",attrs:{"slot":"header"},slot:"header"},[_c('span',{staticClass:"card-title"},[_vm._v("事件时间线")])]),_c('el-timeline',_vm._l((_vm.timelineList),function(item,index){return _c('el-timeline-item',{key:index,attrs:{"timestamp":item.timestamp,"placement":"top"}},[_c('div',{staticClass:"timeline-title"},[_vm._v(_vm._s(item.title))]),_c('div',{staticClass:"timeline-desc"},[_vm._v(_vm._s(item.desc))])])}),1)],1),_c('el-alert',{attrs:{"closable":false,"description":"本页内容仅用于维权举证与内部留档，涉及自然人信息的部分已做遮挡处理。","show-icon":"","title":"使用说明","type":"warning"}})],1)}
+var staticRenderFns = [function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"hero-main"},[_c('div',{staticClass:"hero-kicker"},[_c('span',{staticClass:"hero-dot"}),_vm._v("\n        维权取证 · 公开档案\n      ")]),_c('h1',{staticClass:"hero-title"},[_vm._v("盗版取证")]),_c('p',{staticClass:"hero-desc"},[_vm._v("付费版本被破解、改名、冒充自研，再随项目卖给医院。这里是我们公开的全部证据——包括对方官网自己写下的那句话。")]),_c('div',{staticClass:"hero-meta"},[_c('span',[_vm._v("涉事产品：Vue Shop Vite / Vue Admin Plus")]),_c('span',[_vm._v("涉事主体：湖南三某雅信息技术有限公司（wit-ui）")]),_c('span',[_vm._v("最近更新：2026-12-09")])])])},function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"hero-fact"},[_c('b',[_vm._v("140 万元")]),_c('span',[_vm._v("中山一院项目中标金额")])])},function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"hero-fact"},[_c('b',[_vm._v("上千家")]),_c('span',[_vm._v("对方官网自称服务医院数")])])}]
+
+
+// EXTERNAL MODULE: ./node_modules/.pnpm/core-js@3.51.0/node_modules/core-js/modules/es.iterator.constructor.js
+var es_iterator_constructor = __webpack_require__(65649);
+// EXTERNAL MODULE: ./node_modules/.pnpm/core-js@3.51.0/node_modules/core-js/modules/es.iterator.map.js
+var es_iterator_map = __webpack_require__(14167);
+// EXTERNAL MODULE: ./src/components/VabPageHeader/index.vue + 5 modules
+var VabPageHeader = __webpack_require__(28353);
+;// CONCATENATED MODULE: ./node_modules/.pnpm/babel-loader@10.1.1_@babel+core@7.29.7_supports-color@8.1.1__@rspack+core@2.3.7_webpack_b1224a16e3de6b2c0e34dfa9a8882e3d/node_modules/babel-loader/lib/index.js??clonedRuleSet-1[0].rules[0].use!./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/index.js??vue-loader-options!./src/views/rights/piracyEvidence/index.vue?vue&type=script&lang=js&
+
+
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+
+
+const highlight = text => `<strong style="color:#d32f2f">${text}</strong>`;
+/* export default */ var piracyEvidencevue_type_script_lang_js_ = ({
+  name: 'PiracyEvidence',
+  components: {
+    VabPageHeader: VabPageHeader["default"]
+  },
+  computed: {
+    // 对外公开地址（/piracy-evidence）不带后台布局，需要自己补齐页边距与背景
+    isStandalone() {
+      return this.$route.name === 'PiracyEvidencePublic';
+    },
+    speechLabel() {
+      if (this.speechState === 'speaking') return '暂停播报';
+      if (this.speechState === 'paused') return '继续播报';
+      return '语音播报';
+    },
+    speechIcon() {
+      if (this.speechState === 'speaking') return 'pause';
+      if (this.speechState === 'paused') return 'play';
+      return 'volume-up';
+    }
+  },
+  mounted() {
+    this.applySeoMeta();
+  },
+  beforeDestroy() {
+    this.stopSpeech();
+  },
+  methods: {
+    // 语音播报：用浏览器内置的语音合成读正文，不想看的人可以听
+    buildSpeechText() {
+      const plain = this.articleParagraphs.map(item => item.replace(/<[^>]+>/g, '')).join('\n');
+      return '关于付费版本的盗版、抄袭，与一次不得不说的维权。' + plain;
+    },
+    toggleSpeech() {
+      if (!this.speechSupported) return;
+      const synth = window.speechSynthesis;
+      if (this.speechState === 'speaking') {
+        synth.pause();
+        this.speechState = 'paused';
+        return;
+      }
+      if (this.speechState === 'paused') {
+        synth.resume();
+        this.speechState = 'speaking';
+        return;
+      }
+      synth.cancel();
+      const utterance = new SpeechSynthesisUtterance(this.buildSpeechText());
+      utterance.lang = 'zh-CN';
+      utterance.rate = 1;
+      utterance.onend = () => {
+        this.speechState = 'idle';
+      };
+      utterance.onerror = () => {
+        this.speechState = 'idle';
+      };
+      synth.speak(utterance);
+      this.speechState = 'speaking';
+    },
+    stopSpeech() {
+      if (this.speechSupported) window.speechSynthesis.cancel();
+      this.speechState = 'idle';
+    },
+    // 锚点直达：不写 href="#xxx"，避免与 hash 路由冲突；
+    // 统一走 scrollIntoView，容器的滚动行为由浏览器处理
+    goSection(id) {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    },
+    // SPA 默认沿用站点标题，这里按页面改写 title/description/keywords，
+    // 便于分享卡片与支持 JS 渲染的搜索引擎（Google/Bing）识别本页主题
+    applySeoMeta() {
+      const seo = {
+        title: 'wit-ui 抄袭维权取证｜湖南三某雅信息技术有限公司 140 万中标中山大学附属第一医院智慧药学服务平台项目',
+        description: 'wit-ui（运营方：湖南三某雅信息技术有限公司）被指将我司付费软件 Vue Shop Vite 破解、把 vab 前缀换成 wit 后冒充自研，并以 140 万元中标中山大学附属第一医院智慧药学服务平台-抗肿瘤药物专项智能管理系统项目。本页汇总 31 组取证截图、平台处置结果与法律依据。',
+        keywords: 'wit-ui,湖南三某雅信息技术有限公司,中山大学附属第一医院智慧药学服务平台-抗肿瘤药物专项智能管理系统项目,wit-ui 抄袭,wit-ui 盗版,vue shop vite 破解,软件著作权侵权'
+      };
+      const upsert = (selector, create) => {
+        let el = document.head.querySelector(selector);
+        if (!el) {
+          el = create();
+          document.head.appendChild(el);
+        }
+        return el;
+      };
+      document.title = seo.title;
+      upsert('meta[name="description"]', () => {
+        const el = document.createElement('meta');
+        el.setAttribute('name', 'description');
+        return el;
+      }).setAttribute('content', seo.description);
+      upsert('meta[name="keywords"]', () => {
+        const el = document.createElement('meta');
+        el.setAttribute('name', 'keywords');
+        return el;
+      }).setAttribute('content', seo.keywords);
+      upsert('meta[property="og:title"]', () => {
+        const el = document.createElement('meta');
+        el.setAttribute('property', 'og:title');
+        return el;
+      }).setAttribute('content', seo.title);
+    }
+  },
+  data() {
+    return {
+      speechSupported: typeof window !== 'undefined' && 'speechSynthesis' in window,
+      speechState: 'idle',
+      // idle | speaking | paused
+      sectionNav: [{
+        id: 'sec-process',
+        label: '事发经过'
+      }, {
+        id: 'sec-subject',
+        label: '侵权主体'
+      }, {
+        id: 'sec-units',
+        label: '采购单位'
+      }, {
+        id: 'sec-source',
+        label: '技术同源'
+      }, {
+        id: 'sec-thanks',
+        label: '平台处置'
+      }, {
+        id: 'sec-xianyu',
+        label: '闲鱼战线'
+      }, {
+        id: 'sec-evidence',
+        label: '证据截图'
+      }, {
+        id: 'sec-legal',
+        label: '法律责任'
+      }, {
+        id: 'sec-timeline',
+        label: '时间线'
+      }],
+      articleParagraphs: ['这么多年来，为了让付费产品能卖出去，面对盗版软件，我们不得不睁一只眼闭一只眼，甚至给很多盗版商家付费让他们下架。从付费软件诞生的那一天起，我们累计发现至少上百次盗版、破解软件在第三方平台销售的问题，多发生在闲鱼、小红书、掘金、CSDN、Dcloud。其中 CSDN 、Dcloud 处理得比较快，提交证据就可以下架盗版；闲鱼和小红书就没有那么友好了，经常提示"证据不足"。', '在我们的不懈努力之下，在第三方平台终于下架了大量的盗版软件，但同时也受到了这些盗版商家的报复——他们眼看自己的盗版卖不出去，就开始免费分享出去，夹带自己的私货，加上自己的"授权服务"重新收费，更有甚至冒充我们的名义故意与其他开源作者制造对立，拉高踩低，对我们造成了更大的损失。于是为了产品继续卖得出去，我们只能忍气吞声，被迫加入一些防盗版措施。但这些代码会影响阅读，违背我们的初心，但为了活下去，我们只能如此。', '在我们维权的同时，我们发现不止我们一家的软件深受盗版的影响：帆软、JNPF、layuiadmin 等等各种付费软件，都在闲鱼上以 3-5 元的价格对外销售，要知道他们可是售价几千几万付出了巨大人力维护的项目。我发现这些比我们更知名的产品，面对盗版依旧无能为力。', `直到 2026 年，我们收到一封来自湖南的匿名举报信：${highlight('我们 1399 元的产品，被人用 AI 修改后改名叫 wit-ui，被一家名为三某信息技术有限公司的企业卖给医院，卖了 140 多万。')}`, '我们尝试与他们交涉。我以为公司不知情，没想到他们知情且拒不承认，并删除演示地址和相关服务。还好举报者给我们附上了地址，我们截图了一部分。一开始我们是不信的，打开一看，发现竟然是真的。', `我们继续深入了解后发现，${highlight('这个盗版项目的发布者，竟然是我们长久以来免费帮助的一名网友。他在很多年前就已经在恒某昌信息技术有限公司入职时，就开始破解盗版我们的项目。很多年前，他以一个求学者的姿态，天天向我们的开发人员免费提问问题，我们对他毫无保留，结果在他学成之后，背后插刀。')}更可笑的是，这个产品不止卖给了一家医院。我们已发现的医院和公司有：中山大学附属第一医院、爱尔眼科、中南大学湘雅医院、恒昌医药集团、益丰大药房、桃源县人民医院、暨南大学附属顺德医院（顺德第二人民医院）、广东医科大学附属医院、长沙市第四医院（长沙市中西医结合医院）、祈福医院、广东省第一荣军优抚医院、湛江中心人民医院（广东医科大学附属湛江中心医院），等等。`, '在我们尝试沟通后，只获得了爱尔眼科的回复，他们起码关注了这件事情，其余的我只能呵呵了。三某公司用我们的代码申请了软件著作权，并且获得了通过，卖给了这么多家医院，其实挺佩服的，正版软件好几年的总收入都没盗版一个项目赚的多，为了防止他们反咬一口说我们诬陷他们，我们特意保留了很多未公开的证据。', `${highlight('对方未经我方任何同意，为“证明”卖给医院的代码不是我们的代码，直接混淆视听，私自在自家网站公开破解教程与授权接口，随后又关闭网站注销社交账号。')}面对这么多证据仍然嘴硬不敢承认，${highlight('不知道哪里找来的电话骚扰本人领导家人')}，这件事继续扩大，其想坐牢的心也变得非常急切，其之前对外发布的文档、宣传全部照抄我公司付费项目，事情败露后，已删除了大多数文章，但我非常贴心的为他截图了，${highlight('这些截图不足他罪证的万分之一')}，本来拿着别人东西破解了，自己偷偷骗公司说是自己的，危害也不至于那么大，${highlight('可他不，他想着把破解的产品瞒着公司卖给所有人')}`, `${highlight('更荒唐的是这家公司的员工所在的公司：他们并没有向我们付过任何费用，为了跟医院自圆其说，却拿着上家公司的购买记录来证明自己"买过"，如今还要反过来告我们造谣。')}`, '直到今天才敢公开这些事情，是因为 AI 的发展一日千里，盗版和复刻别人的产品就显得更为简单和容易。我们今天已经不怕受到盗版的影响了，也不会再对盗版忍气吞声了，因为我们已经活不下去了。', `${highlight('其实我已经想好了接下来的剧本了，该公司会紧急开通AI编程最高等级会员，全面复刻修改重写正版项目的代码，发布一个新版本，覆盖所有提交记录，和服务器部署记录，然后证明自己没有盗版也没有抄袭骗钱，当然也可能无所谓装都不装，反正钱已经到手了。')}`, '哈哈哈，但走之前，有些话不吐不快，江湖路远，各位珍重。'],
+      unitList: [{
+        name: '中山大学附属第一医院',
+        source: '某某采购网中标公告（140 万元）'
+      }, {
+        name: '爱尔眼科',
+        source: '沟通回复（唯一作出回复的机构）'
+      }, {
+        name: '中南大学湘雅医院',
+        source: 'wit-ui 官网客户墙'
+      }, {
+        name: '恒昌医药集团',
+        source: 'wit-ui 官网客户墙'
+      }, {
+        name: '益丰大药房',
+        source: 'wit-ui 官网客户墙'
+      }, {
+        name: '桃源县人民医院',
+        source: 'wit-ui 官网客户墙'
+      }, {
+        name: '暨南大学附属顺德医院（顺德第二人民医院）',
+        source: 'wit-ui 官网客户墙'
+      }, {
+        name: '广东医科大学附属医院',
+        source: 'wit-ui 官网客户墙'
+      }, {
+        name: '长沙市第四医院（长沙市中西医结合医院）',
+        source: 'wit-ui 官网客户墙'
+      }, {
+        name: '祈福医院',
+        source: 'wit-ui 官网客户墙'
+      }, {
+        name: '广东省第一荣军优抚医院',
+        source: 'wit-ui 官网客户墙'
+      }, {
+        name: '湛江中心人民医院（广东医科大学附属湛江中心医院）',
+        source: 'wit-ui 官网客户墙'
+      }],
+      evidenceList: [{
+        id: 1,
+        title: '图 1 · 中标公告',
+        desc: '某某采购网公示，供应商为湖南三某信息技术有限公司，中标金额 140.0000000 万元',
+        src: __webpack_require__(81967)
+      }, {
+        id: 2,
+        title: '图 2 · 官网客户墙',
+        desc: 'wit-ui.com/introduction.html 展示的"客户"logo 墙，与本页采购单位名单基本对应',
+        src: __webpack_require__(91648)
+      }, {
+        id: 3,
+        title: '图 3 · 盗版系统后台',
+        desc: '登录身份显示为"三某管理员"，功能模块与我方产品一一对应',
+        src: __webpack_require__(59741)
+      }, {
+        id: 4,
+        title: '图 4 · 盗版系统后台（另一页）',
+        desc: '同一套系统的另一个页面，页面结构、交互与我方产品一致',
+        src: __webpack_require__(53398)
+      }, {
+        id: 5,
+        title: '图 5 · 盗版破解者小号自述改动代码',
+        desc: '"没有关系，他们的代码我从头到尾改了一遍""90% 都是自己改过的"',
+        src: __webpack_require__(81811)
+      }, {
+        id: 6,
+        tall: true,
+        title: '图 6 · 盗版破解者小号对源码来源的答复',
+        desc: '先称"我也是别人发给我的"，被追问后改口"破解版 到处都有""咸鱼买的""网友发的"——即承认并非自正规渠道购买',
+        src: __webpack_require__(60145),
+        full: __webpack_require__(55588)
+      }, {
+        id: 7,
+        tall: true,
+        title: '图 7 · 破解手法',
+        desc: '"打包，注释掉这个插件就可以打包了""它的防盗确实简单了点"；并称破解点"大大小小 10 几个地方"',
+        src: __webpack_require__(29185)
+      }, {
+        id: 8,
+        tall: true,
+        title: '图 8 · 破解讨论记录（与图 7 同源的另一份截图）',
+        desc: '同一段对话另行留存的一份记录，内容与图 7 一致，用于固定取证时间与发送方',
+        src: __webpack_require__(98810)
+      }, {
+        id: 9,
+        tall: true,
+        title: '图 9 · 群内传播破解版',
+        desc: '直接给出 gitee.com/wit-ui 仓库地址并称"破解好了"，同时在掘金以"免费开源"名义发布并导流至 wit-ui（长图，点击查看完整内容）',
+        src: __webpack_require__(89034),
+        full: __webpack_require__(50743)
+      }, {
+        id: 10,
+        tall: true,
+        title: '图 10 · 我方在群内的交涉与劝阻',
+        desc: '2024-09-27，我们在对方所建的 wit-ui 群内明确劝阻：两三年间每个问题都无偿解答、还远程帮忙修复 electron 打包，对方"一早自己破解了自己用"我们并未追究，但建群分享付费版破解"真的影响到我们了"',
+        src: __webpack_require__(29552),
+        full: __webpack_require__(86335)
+      }, {
+        id: 11,
+        title: '图 11 · 侵权告知书（多次告诫无效）',
+        desc: '同日向湖南三某信息技术有限公司多个邮箱送达《vab 系列软件侵权告知书》：载明该公司员工修改付费框架样式类名后以公司名义二次打包销售，附侵权网址与联系电话，要求立即下架，否则委托律师事务所追究法律责任——未获回应',
+        src: __webpack_require__(28518)
+      }, {
+        id: 12,
+        tall: true,
+        title: '图 12 · 购买协议中的授权与禁止条款',
+        desc: '协议明确：可开发商业项目、不限域名与项目数量，但不得将源码或代码片段分享第三方、不得二次销售、不得二次转售或倒卖、不得开源，尤其不得"对授权的产品进行简单包装后声称为自己的产品"，否则收回授权并追究法律责任（长图，点击查看完整内容）',
+        src: __webpack_require__(1218),
+        full: __webpack_require__(86573)
+      }, {
+        id: 13,
+        tall: true,
+        title: '图 13 · 长期答疑与 799 元购买记录',
+        desc: '2022—2023 年间持续向我们的开发人员免费提问；期间以 799 元购买 PRO 版，并要求发票开给"恒昌（上海）信息技术有限公司"（长图，点击查看完整内容）',
+        src: __webpack_require__(13887),
+        full: __webpack_require__(2000)
+      }, {
+        id: 14,
+        title: '图 14 · wit-ui 声明（2026-12-08 节选）',
+        desc: '将我方指控定性为"造谣"，称已完成证据保全、保留追究法律责任的权利，全文未回应代码来源',
+        src: __webpack_require__(66795)
+      }, {
+        id: 15,
+        tall: true,
+        title: '图 15 · 我方公开发布的长文（2026-10-05）',
+        desc: '完整叙述事件经过，附正版与盗版系统 9 图对比（长图，点击查看完整内容）',
+        src: __webpack_require__(90449),
+        full: __webpack_require__(5126)
+      }, {
+        id: 16,
+        tall: true,
+        title: '图 16 · 照抄付费版启动流程图',
+        desc: 'wit_ui 公众号《启动流程》一文的流程图与我方开源仓库「功能地图」逐节点对应：routesWhiteList、hasToken、是否拥有权限（admin/roles/ability）、loginInterceptors、user/getUserInfo、user/setVirtualRoles、acl.setFull／setRole／setAbility、routes.setRoutes——节点文案、判断顺序、分支与回到「访问页面」的闭环全部一致，仅换了水印',
+        src: __webpack_require__(32678),
+        full: __webpack_require__(62897)
+      }, {
+        id: 17,
+        tall: true,
+        title: '图 17 · 照搬付费版代码生成器的配套文档',
+        desc: '《安装说明》逐条照搬我方付费版文档的开发环境清单：node 版本、Chinese 语言包、element-plus-helper（快速生成语法糖模板）、ESLint、stylelint、Vue - Official、Auto Import、Auto Close Tag、Auto Rename Tag、Import Cost、Git History，顺序与「必须／推荐／可不安装」标注全部对应，并直接贴出 gitee.com/wit-ui 仓库地址',
+        src: __webpack_require__(71203),
+        full: __webpack_require__(49172)
+      }, {
+        id: 18,
+        tall: true,
+        title: '图 18 · 换前缀冒充自有项目',
+        desc: 'witPlayer（对应我方基于 xgplayer 的视频播放器组件）、witDeepseek（对应我方 DeepSeek AI 对话弹框组件）、witEditor（AI 富文本组件）、微前端架构与大屏设计器，连「P2P 加速、AI 去水印、AI 画面搜索、打字机效果、双向数据绑定」的能力描述都照搬，只把 vab 前缀改成 wit 前缀（长图，点击查看完整内容）',
+        src: __webpack_require__(7704),
+        full: __webpack_require__(96647)
+      }, {
+        id: 19,
+        tall: true,
+        title: '图 19 · 目录结构、配置项与文档整体照抄',
+        desc: 'wit-ui 官网公开文档《Wit-ui大型系统微前端架构-多端 Vue3+Pinia+Vite+TS+Element-plus》的代码目录与我方付费版逐行一致：src/api、src/config（cli.config／net.config／setting.config／theme.config 同名同位）、src/components（原「所有 vab 组件」写作「所有 wit 组件」）、src/layouts、src/store、src/utils、public/static、mock；配置字段与注释同样对应，连「启动流程」「常用正则校验（validate.ts）」两章一并照搬（长图，点击查看完整内容）',
+        src: __webpack_require__(68885),
+        full: __webpack_require__(842)
+      }, {
+        id: 20,
+        tall: true,
+        title: '图 20 · 在 CSDN 以「原创」身份发布（2025-09-23）',
+        desc: '《Wit-ui 大型系统多端 模块化微前端架构 完全解耦、独立部署、不受前端技术框架限制》，署名「wit-ui」（码龄 18 年），阅读 1.2k、收藏 25、10 赞，标签 wit-ui架构／javascript／vscode',
+        src: __webpack_require__(21057),
+        full: __webpack_require__(44474)
+      }, {
+        id: 21,
+        tall: true,
+        title: '图 21 · CSDN 博客主页：12 篇「原创」全是 wit 前缀组件',
+        desc: '1306243098的博客，IP 属地湖南省、等级 Lv2、访问 5474；文章列表含 witPlayer 播放器、witBarChart／witBallSuspension／witBall／witAreaChart 大屏组件、witContextMenu 右键菜单、wTable 虚拟滚动 30w 行、《智能AI聊天组件——witAiChat详解 仿狼deepseek对话效果》，与我方付费版组件逐一对应，只换前缀（长图，点击查看完整内容）',
+        src: __webpack_require__(43012),
+        full: __webpack_require__(15639)
+      }, {
+        id: 22,
+        tall: true,
+        title: '图 22 · 同一篇文章搬进 CSDN「AI 编程社区」',
+        desc: 'aicoding.csdn.net《智能AI聊天组件——witAiChat详解 仿照deepseek 对话效果》，作者 i306243089，2026-01-05 15:11:40，290 浏览；页面正中挂着「欢迎商务合作咨询」的招揽牌，对外公开接商用项目',
+        src: __webpack_require__(78291),
+        full: __webpack_require__(4712)
+      }, {
+        id: 23,
+        tall: true,
+        title: '图 23 · CSDN「开发者社区」同步铺文',
+        desc: 'devpress.csdn.net 文章列表：witTable 后台管理系统表格组件、witAiChat AI 对话框组件，标签 #javascript #vscode #前端框架 #ui——同一套代码换皮后在 CSDN 系三个入口反复发布',
+        src: __webpack_require__(31478),
+        full: __webpack_require__(48677)
+      }, {
+        id: 24,
+        title: '图 24 · 它的「代码生成器」依赖的是我方的插件',
+        desc: 'VS Code 扩展市场的 Element Plus Helper，发布者 vabjs，安装量 22,266（搜索列表显示 22K，全国累计使用已超两万），五星评价；说明页写明「适用于 Vue Admin Plus、Vue Shop Vite 等基于 element-plus 开发的项目」，用法是「在 vue 文件中输入 vab- 快速生成模板」。它照着文档把这个插件装进开发环境、当成自己的配套工具，却不知道插件本身就是我方资产，插件里也内置了版权信息',
+        src: __webpack_require__(62941),
+        full: __webpack_require__(95994)
+      }, {
+        id: 25,
+        tall: true,
+        title: '图 25 · 在知乎发布盗版内容被平台封号',
+        desc: '账号「知乎用户FTkr9C」（IP 湖南）发布《【Wit-ui 微前端架构】AI播放器组件：witPlayer，支持 P2P 加速；支持 AI 动态去……》，主页被平台挂出「由于违反知乎用户信息管理规范，该用户暂时处于改名状态」；所发内容仍是我方组件的宣传文案（长图，点击查看完整内容）',
+        src: __webpack_require__(7360),
+        full: __webpack_require__(86299)
+      }, {
+        id: 26,
+        tall: true,
+        title: '图 26 · DCloud 插件市场：举报后两日内下架',
+        desc: '2024-09-23 提交举报，09-25 17:48 工作人员回复「我同事说下架处理了」「有引导用户到站外交易，这一条直接就可以下架了。侵权还得认定流程慢」；19:31 我方致谢。涉事插件页 ext.dcloud.net.cn/plugin?id=20344 已不可用（长图，点击查看完整内容）',
+        src: __webpack_require__(20975),
+        full: __webpack_require__(9324)
+      }, {
+        id: 27,
+        title: '图 27 · 码云（Gitee）：每次举报都有书面回执',
+        desc: '邮箱里成排的「Gitee | 用户举报处理结果」「Gitee | 仓库举报处理结果」，逐封对应我方提交的侵权举报（含 2022-12-12 集中处理的一批），另有 2023-01-10「Gitee | 帐号异常登录告警」；平台受理、核查、处置，盗版仓库随之清理',
+        src: __webpack_require__(53042),
+        full: __webpack_require__(26161)
+      }, {
+        id: 28,
+        tall: true,
+        title: '图 28 · 举报信原文（2024-09-23）',
+        desc: 'wit-ui 将我公司付费软件 Vue Shop Vite 破解、替换 class 类名后直接宣称是自己公司的产品，并修改付款码、假借开源 uniapp 名义收费；盗版地址 demo.wit-ui.com/wit-admin/#/partner——「证据非常明显，他甚至连购买链接都没改全，最后还是跳转到了我们产品的购买页」；手法隐蔽：不在插件市场直接上传插件，而是通过 README 外链把流量引到盗版项目（长图，点击查看完整内容）',
+        src: __webpack_require__(31753),
+        full: __webpack_require__(10130)
+      }, {
+        id: 29,
+        title: '图 29 · 闲鱼店铺一：在售 53 件、评价 52 条',
+        desc: '鱼小铺 L2，货架上同时挂着 .NET JNPF v5.2.7 低代码平台、医院挂号系统（SpringBoot + Vue + MySQL）、Java 图书管理系统，标价 2.58－5.58 元——不止倒卖我们一家的产品',
+        src: __webpack_require__(70028),
+        full: __webpack_require__(70159)
+      }, {
+        id: 30,
+        title: '图 30 · 闲鱼店铺二：累计评价 1231 条',
+        desc: '鱼小铺 L4、242 粉丝，自称「7 年 web 前端开发工程师」；在售 53 件，Java 版 ERP 系统与工程项目管理系统标价 25.80 元、48.80 元',
+        src: __webpack_require__(70282),
+        full: __webpack_require__(13841)
+      }, {
+        id: 31,
+        title: '图 31 · 闲鱼店铺三：在售 58 件、评价 741 条',
+        desc: 'IP 重庆，JNPF v5.2.7 .NET 版标着「热销第 2 名」12.80 元一套，另有 39.90 元的 Java 版 ERP；这些账号最终多为注销或清空商品',
+        src: __webpack_require__(26119),
+        full: __webpack_require__(99508)
+      }],
+      legalList: [{
+        type: '民事赔偿',
+        act: '未经许可故意避开或者破坏技术措施，公开破解方法与可用授权接口',
+        basis: '《著作权法》第 53 条第（六）项、第 54 条；《反不正当竞争法》关于商业秘密与网络不正当竞争的规定；《民法典》第 1165 条、第 1169 条',
+        result: '停止侵害、删除教程与接口页面、消除影响、赔礼道歉；赔偿按权利人实际损失或侵权获利计算，故意且情节严重的可判 1—5 倍惩罚性赔偿，法定赔偿上限 500 万元；提供破解工具与方法的，与直接实施者承担连带责任'
+      }, {
+        type: '行政处罚',
+        act: '公开传播破解教程、提供绕过授权的接口与工具',
+        basis: '《著作权法》第 53 条；《计算机软件保护条例》第 24 条',
+        result: '责令停止侵权、予以警告；没收违法所得，没收并销毁侵权复制品及主要用于制作侵权复制品的材料、工具、设备；违法经营额 5 万元以上的，可并处 1—5 倍罚款；无经营额或难以计算的，可并处 25 万元以下罚款'
+      }, {
+        type: '刑事追责',
+        act: '以营利为目的复制发行并破坏技术措施；披露授权接口、密钥等商业秘密；提供破解程序与工具',
+        basis: '《刑法》第 217 条（侵犯著作权罪）、第 219 条（侵犯商业秘密罪）、第 285 条第 2 款与第 3 款、第 286 条',
+        result: '侵犯著作权罪、侵犯商业秘密罪：情节严重处 3 年以下有期徒刑或拘役并处罚金，情节特别严重处 3—10 年并处罚金；提供侵入、非法控制计算机信息系统程序、工具罪：情节严重处 3 年以下——该罪不以营利为目的为前提'
+      }, {
+        type: '采购使用方',
+        act: '明知是侵权复制品仍采购、部署、使用',
+        basis: '《计算机软件保护条例》第 30 条；《著作权法》第 53 条',
+        result: '不知道且无合理理由知道的，不承担赔偿责任，但应当停止使用并销毁该复制品；明知或应知仍使用的，承担停止使用、销毁复制品并赔偿损失的责任。公立机构还将同时面临采购合规与审计层面的追责'
+      }],
+      legalNotes: [`${highlight('“免费公开”不是免责理由。')}《刑法》第 285 条第 2 款、第 3 款并不以营利为目的作为前提，公开破解教程、提供破解工具本身即可入罪；以“开源”“技术分享”的名义发布，只影响量刑情节，不改变行为的违法性。`, `${highlight('“只写教程、只给链接”同样要担责。')}提供破解步骤、绕过授权的具体方法、可直接使用的接口地址，属于帮助侵权，可判令与直接实施者承担连带责任。`, `${highlight('公开授权接口的后果比售卖破解版更重。')}售卖是复制发行，公开接口是向不特定公众永久开放鉴权后门；若接口签名规则、密钥、白名单机制构成商业秘密，公开行为本身即构成披露，无需证明对方获利。`, `${highlight('删除不等于免责。')}侵权行为在公开的那一刻即已完成，事后删除只影响赔偿数额的认定，不影响责任成立；网页快照、搜索引擎缓存、第三方转载与访问日志，均可作为持续侵权的证据。`],
+      legalFooter: '上述教程页面、接口文档与访问记录，我方在发现当日已通过网页快照、时间戳与第三方存证方式固定。是否追究、追究到哪一步，取决于对方接下来的选择。',
+      timelineList: [{
+        timestamp: '2018 年前后',
+        title: '产品对外授权',
+        desc: '前端框架对外售价 799–1399 元，涉事方从未购买过任何授权。'
+      }, {
+        timestamp: '2024',
+        title: '涉事方在群内公开破解与传播',
+        desc: '盗版破解者小号直接给出 gitee.com/wit-ui 仓库并称"破解好了"；讨论中称"注释掉这个插件就可以打包了""它的防盗确实简单了点"，破解点"大大小小 10 几个地方"；同期在掘金以"免费开源"名义发布并导流至 wit-ui。'
+      }, {
+        timestamp: '2025-12-23',
+        title: '中山一院项目中标',
+        desc: '中国政府采购网公示：湖南三某信息技术有限公司以 140 万元中标中山大学附属第一医院智慧药学服务平台项目。'
+      }, {
+        timestamp: '2026-10-05',
+        title: '完成系统比对取证',
+        desc: '对盗版系统与正版系统逐模块比对并截图留证，盗版系统登录身份显示为"三某管理员"。'
+      }, {
+        timestamp: '2026-12-08',
+        title: '涉事方发布声明',
+        desc: 'wit-ui 发布声明，将我方指控定性为"造谣"，称已完成证据保全并保留追究法律责任的权利，全文未回应代码来源；同期未经我方同意，在自有网站公开破解教程与授权接口。'
+      }, {
+        timestamp: '至今',
+        title: '交涉无果',
+        desc: '涉事企业知情但拒不承认，删除演示地址与相关服务；此后以不明来源电话骚扰我方人员的领导与家人；仅爱尔眼科作出回复。'
+      }]
+    };
+  }
+});
+;// CONCATENATED MODULE: ./src/views/rights/piracyEvidence/index.vue?vue&type=script&lang=js&
+ /* export default */ var rights_piracyEvidencevue_type_script_lang_js_ = (piracyEvidencevue_type_script_lang_js_); 
+// EXTERNAL MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js
+var injectStylesIntoStyleTag = __webpack_require__(51935);
+var injectStylesIntoStyleTag_default = /*#__PURE__*/__webpack_require__.n(injectStylesIntoStyleTag);
+// EXTERNAL MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/runtime/styleDomAPI.js
+var styleDomAPI = __webpack_require__(83836);
+var styleDomAPI_default = /*#__PURE__*/__webpack_require__.n(styleDomAPI);
+// EXTERNAL MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/runtime/insertBySelector.js
+var insertBySelector = __webpack_require__(86672);
+var insertBySelector_default = /*#__PURE__*/__webpack_require__.n(insertBySelector);
+// EXTERNAL MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js
+var setAttributesWithoutAttributes = __webpack_require__(8727);
+var setAttributesWithoutAttributes_default = /*#__PURE__*/__webpack_require__.n(setAttributesWithoutAttributes);
+// EXTERNAL MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/runtime/insertStyleElement.js
+var insertStyleElement = __webpack_require__(58891);
+var insertStyleElement_default = /*#__PURE__*/__webpack_require__.n(insertStyleElement);
+// EXTERNAL MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/runtime/styleTagTransform.js
+var styleTagTransform = __webpack_require__(14248);
+var styleTagTransform_default = /*#__PURE__*/__webpack_require__.n(styleTagTransform);
+// EXTERNAL MODULE: ./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@2.3.7_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_post_ae5d76df6eac6bd197bf5ff2eb88176b/node_modules/css-loader/dist/cjs.js??clonedRuleSet-3[0].rules[0].use[1]!./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/loaders/stylePostLoader.js!./node_modules/.pnpm/sass-loader@10.5.2_sass@1.32.13_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@_60636548f662a22c5314eff9f9beb42a/node_modules/sass-loader/dist/cjs.js??clonedRuleSet-3[0].rules[0].use[2]!./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/index.js??vue-loader-options!./src/views/rights/piracyEvidence/index.vue?vue&type=style&index=0&id=bcb7ecb6&lang=scss&scoped=true&
+var piracyEvidencevue_type_style_index_0_id_bcb7ecb6_lang_scss_scoped_true_ = __webpack_require__(39529);
+;// CONCATENATED MODULE: ./node_modules/.pnpm/style-loader@4.0.0_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@8.5.31__csso@_c2bbcbc9670dae7368d30050480b3ada/node_modules/style-loader/dist/cjs.js!./node_modules/.pnpm/css-loader@7.1.5_@rspack+core@2.3.7_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_post_ae5d76df6eac6bd197bf5ff2eb88176b/node_modules/css-loader/dist/cjs.js??clonedRuleSet-3[0].rules[0].use[1]!./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/loaders/stylePostLoader.js!./node_modules/.pnpm/sass-loader@10.5.2_sass@1.32.13_webpack@5.112.0_clean-css@5.3.3_cssnano@5.1.15_postcss@_60636548f662a22c5314eff9f9beb42a/node_modules/sass-loader/dist/cjs.js??clonedRuleSet-3[0].rules[0].use[2]!./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/index.js??vue-loader-options!./src/views/rights/piracyEvidence/index.vue?vue&type=style&index=0&id=bcb7ecb6&lang=scss&scoped=true&
+
+      
+      
+      
+      
+      
+      
+      
+      
+      
+
+var options = {};
+
+options.styleTagTransform = (styleTagTransform_default());
+options.setAttributes = (setAttributesWithoutAttributes_default());
+options.insert = insertBySelector_default().bind(null, "head");
+options.domAPI = (styleDomAPI_default());
+options.insertStyleElement = (insertStyleElement_default());
+
+var update = injectStylesIntoStyleTag_default()(piracyEvidencevue_type_style_index_0_id_bcb7ecb6_lang_scss_scoped_true_["default"], options);
+
+
+
+
+       /* export default */ var rights_piracyEvidencevue_type_style_index_0_id_bcb7ecb6_lang_scss_scoped_true_ = (piracyEvidencevue_type_style_index_0_id_bcb7ecb6_lang_scss_scoped_true_["default"] && piracyEvidencevue_type_style_index_0_id_bcb7ecb6_lang_scss_scoped_true_["default"].locals ? piracyEvidencevue_type_style_index_0_id_bcb7ecb6_lang_scss_scoped_true_["default"].locals : undefined);
+
+;// CONCATENATED MODULE: ./src/views/rights/piracyEvidence/index.vue?vue&type=style&index=0&id=bcb7ecb6&lang=scss&scoped=true&
+
+// EXTERNAL MODULE: ./node_modules/.pnpm/vue-loader@15.9.8_@vue+compiler-sfc@3.5.44_css-loader@7.1.5_@rspack+core@2.3.7_webpack@_cd471a4d19dbb5ed8e73029219520e8c/node_modules/vue-loader/lib/runtime/componentNormalizer.js
+var componentNormalizer = __webpack_require__(30677);
+;// CONCATENATED MODULE: ./src/views/rights/piracyEvidence/index.vue
+
+
+
+;
+
+
+/* normalize component */
+
+var component = componentNormalizer["default"](
+  rights_piracyEvidencevue_type_script_lang_js_,
+  render,
+  staticRenderFns,
+  false,
+  null,
+  "bcb7ecb6",
+  null
+  
+)
+
+/* export default */ var piracyEvidence = (component.exports);
+
+}),
+81967: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/1.542f1fc526743f7b.jpg";
+
+}),
+86335: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/10.b76c39ead197c175.jpg";
+
+}),
+28518: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/11.3269ff3a521db20c.png";
+
+}),
+86573: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/12.d8bfb726fba4ddfa.jpg";
+
+}),
+2000: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/13.ac21e31d13e7708c.jpg";
+
+}),
+66795: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/14.d05099b4d0d5472e.png";
+
+}),
+5126: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/15.9521a0a59bdc9b91.jpg";
+
+}),
+62897: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/16.e719efdeb5e4a314.jpg";
+
+}),
+49172: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/17.4e348c2d2999a56d.jpg";
+
+}),
+96647: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/18.83248c7c58def4bd.jpg";
+
+}),
+842: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/19.aebe53878916b663.jpg";
+
+}),
+91648: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/2.0b0184fee8711444.jpg";
+
+}),
+44474: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/20.37a06b63cb978065.jpg";
+
+}),
+15639: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/21.a8b73d793696054b.jpg";
+
+}),
+4712: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/22.165cdae7a7e7683a.jpg";
+
+}),
+48677: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/23.e6de3e87295cb7a4.jpg";
+
+}),
+95994: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/24.5750a67bf14e83d2.png";
+
+}),
+86299: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/25.4ae87fa89b551459.jpg";
+
+}),
+9324: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/26.6bbe577d54956749.jpg";
+
+}),
+26161: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/27.c9b7795b095b4550.png";
+
+}),
+10130: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/28.5f1f7a6dde1c27e5.jpg";
+
+}),
+70159: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/29.63e13d81c7e4fe2c.jpg";
+
+}),
+59741: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/3.5a1097f2c03d35b2.jpg";
+
+}),
+13841: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/30.07126ba1f69ca23c.jpg";
+
+}),
+99508: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/31.8dc06c0818bfd044.jpg";
+
+}),
+53398: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/4.3c6d8f18bcb18e30.jpg";
+
+}),
+81811: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/5.10559fd405ebb3c2.jpg";
+
+}),
+55588: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/6.e48c4e2cc4899557.jpg";
+
+}),
+29185: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/7.663323ae82f0177d.jpg";
+
+}),
+98810: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/8.663323ae82f0177d.jpg";
+
+}),
+50743: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/9.388b3f28c7175e69.jpg";
+
+}),
+29552: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/10.8225e90c3feead18.jpg";
+
+}),
+1218: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/12.e4785832161a245a.jpg";
+
+}),
+13887: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/13.ffa8df794301c495.jpg";
+
+}),
+90449: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/15.17bc48abf73864e0.jpg";
+
+}),
+32678: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/16.7f13bd06543c3d5f.jpg";
+
+}),
+71203: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/17.e67f9d332c3b20d3.jpg";
+
+}),
+7704: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/18.5809a8fc817d9f3d.jpg";
+
+}),
+68885: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/19.a21e3a06d293fe71.jpg";
+
+}),
+21057: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/20.a92dce1a44a7d643.jpg";
+
+}),
+43012: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/21.12bf987803d3cd50.jpg";
+
+}),
+78291: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/22.fa2d01c3a058de7a.jpg";
+
+}),
+31478: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/23.989f30f7c70b938c.jpg";
+
+}),
+62941: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/24.a537c1d9b9b97372.jpg";
+
+}),
+7360: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/25.3565a1fe19ffe6bf.jpg";
+
+}),
+20975: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/26.854f7603b8f9cf00.jpg";
+
+}),
+53042: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/27.7138a7ff1200a13f.jpg";
+
+}),
+31753: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/28.fa54614a463efcf4.jpg";
+
+}),
+70028: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/29.f40ae1ca85534d2c.jpg";
+
+}),
+70282: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/30.5593a7b1882ddc70.jpg";
+
+}),
+26119: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/31.7843d267e7d97b3b.jpg";
+
+}),
+60145: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/6.7b855b64d4134050.jpg";
+
+}),
+89034: (function (module, __unused_rspack_exports, __webpack_require__) {
+module.exports = __webpack_require__.p + "static/9.77744bb8958cb40c.jpg";
+
+}),
+
+}]);
