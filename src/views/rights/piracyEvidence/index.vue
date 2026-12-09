@@ -1261,7 +1261,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
           {
             timestamp: '2018 年前后',
             title: '产品对外授权',
-            desc: '前端框架对外售价 799–1399 元，涉事方从未购买过任何授权。',
+            desc: '前端框架对外售价 799–1399 元，涉事方从未购买任何授权，源码渠道大概率是从上家入职公司 恒某昌信息技术有限公司 偷盗所得 或按他聊天截图所说为咸鱼购得。',
           },
           {
             timestamp: '2024',
