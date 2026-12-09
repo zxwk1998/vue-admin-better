@@ -24,3 +24,6 @@ public/video
 /src/styles/themes/dark.scss
 /src/styles/themes/glory.scss
 /.history
+
+# 本地工作数据（含服务器信息，禁止入库）
+.workbuddy/
