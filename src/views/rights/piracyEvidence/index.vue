@@ -481,7 +481,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
           <span class="report-link-head">
             <i class="el-icon-link" />
             <span class="report-link-title">
-              wit-ui 镜像站快照备份（基于已偷偷关闭的公开站点抓取的镜像，不涉及源码和反编译，因为反编译了代码全是我们的）
+              wit-ui 镜像站快照备份（基于已偷偷关闭的公开站点抓取的镜像，不涉及源码和反编译，因为即使反编译了底层代码也全都是我们的）
             </span>
             <span class="report-link-arrow">打开快照 →</span>
           </span>
