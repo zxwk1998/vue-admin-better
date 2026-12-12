@@ -807,7 +807,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
         const seo = {
           title: 'wit-ui 抄袭维权取证｜湖南三某雅信息技术有限公司 140 万中标中山大学附属第一医院智慧药学服务平台项目',
           description:
-            'wit-ui（运营方：湖南三某雅信息技术有限公司）被指将我司付费软件 Vue Shop Vite 破解、把 vab 前缀换成 wit 后冒充自研，并以 140 万元中标中山大学附属第一医院智慧药学服务平台-抗肿瘤药物专项智能管理系统项目。本页汇总 40 组取证截图、平台处置结果与法律依据。',
+            'wit-ui（运营方：湖南三某雅信息技术有限公司）被指将我司付费软件 Vue Shop Vite 破解、把 vab 前缀换成 wit 后冒充自研，并以 140 万元中标中山大学附属第一医院智慧药学服务平台-抗肿瘤药物专项智能管理系统项目。本页汇总 41 组取证截图、平台处置结果与法律依据。',
           keywords:
             'wit-ui,湖南三某雅信息技术有限公司,中山大学附属第一医院智慧药学服务平台-抗肿瘤药物专项智能管理系统项目,wit-ui 抄袭,wit-ui 盗版,vue shop vite 破解,软件著作权侵权',
         }
@@ -888,7 +888,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
           )}`,
           `${highlight(
             '删库也不是从今天才开始。'
-          )}Gitee 组织 wit-ui 的动态页显示：2025-04-14 一天之内，wit-pharm-app、qukansha、dhtml、ld、imgleduozy、hc-vue-element-plus-admin、docs 等仓库被成批删除；2026-12-07 再删 wit-ui/docs，同一天该组织动态出现「离开了（已删除仓库）」——连他自己的项目合作者也退出了。所谓「自研框架」的仓库一个接一个消失，人也在一个接一个地走；删库、关站、注销账号都改变不了已经发生的事，每一次删除的时间点我们都留了截图与时间戳（见图 40）。`,
+          )}Gitee 组织 wit-ui 的动态页显示：2025-04-14 一天之内，wit-pharm-app、qukansha、dhtml、ld、imgleduozy、hc-vue-element-plus-admin、docs 等仓库被成批删除；2026-12-07 再删 wit-ui/docs，同一天该组织动态出现「离开了（已删除仓库）」——连他自己的项目合作者也退出了。所谓「自研框架」的仓库一个接一个消失，人也在一个接一个地走；删库、关站、注销账号都改变不了已经发生的事，每一次删除的时间点我们都留了截图与时间戳（见图 40）。被揭穿后我们回访此前的仓库与文档地址，多个标签页统一变成「你所访问的页面不存在 (404)」（见图 41）——他删得很快，但我们截得更早。`,
           `${highlight(
             '他还连夜删掉了「本框架所集成的全部插件与依赖，均已获得正版授权／或来源于开源项目，许可合规、来源可溯，可放心用于商业项目」这类话术——他自己恐怕都不知道自己要写什么了。更离谱的是，他气急败坏地在自己 GitHub 上公开了破解、关闭付费软件授权接口的全过程，等于亲手自爆自己确实破解过别人的产品。'
           )}`,
@@ -1231,6 +1231,13 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
             desc: 'Gitee 组织 wit-ui 的动态页：2025-04-14 一天之内批量删除 wit-pharm-app、qukansha、dhtml、ld、imgleduozy、hc-vue-element-plus-admin、docs 等仓库（同日还新建了 wit-pharm-app 并推送 master，建完即删）；2026-06-21 新建 wit-app-flutter；2026-12-07 再次删除 wit-ui/docs，同页出现「离开了（已删除仓库）」——组织成员退出。删一个仓库只要点一次按钮，把我方代码从他自己的历史里删掉却做不到：每一次删除的时间点、操作记录与合作者退出的痕迹，我方均已存证（点击查看原图）',
             src: require('@/assets/evidence/thumb/40.jpg'),
             full: require('@/assets/evidence/40.png'),
+          },
+          {
+            id: 41,
+            title: '图 41 · 被揭穿后连仓库带文档一起删：多个 Gitee 地址统一变成 404',
+            desc: '同一时间逐一打开此前可正常访问的多个 Gitee 仓库与文档地址：标签页标题全部变成「你所访问的页面不存在 (404)」，页面正文统一显示「你所访问的页面不存在！资源不存在或者没有访问权限，点击这里返回首页」，另一个标签页直接报「隐私错误」。宣传文章可以下架、仓库可以删除、站点可以关停，但「删除」这个动作本身发生在被揭穿之后——连同前面图 34、图 40，构成「连夜覆盖提交 → 批量删库 → 关站删号」的完整链条：他删得很快，我们截得更早（点击查看原图）',
+            src: require('@/assets/evidence/thumb/41.jpg'),
+            full: require('@/assets/evidence/41.png'),
           },
         ],
         legalList: [
