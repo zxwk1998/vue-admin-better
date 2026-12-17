@@ -33,6 +33,14 @@ export const constantRoutes = [
     component: () => import('@/views/404'),
     hidden: true,
   },
+  // 对外公开路由：无需登录即可访问（不带后台布局，独立页面）
+  {
+    path: '/piracy-evidence',
+    name: 'PiracyEvidencePublic',
+    component: () => import('@/views/rights/piracyEvidence/index'),
+    // publicAccess：免登录直达，路由守卫优先放行，不依赖 token
+    meta: { title: '盗版取证', publicAccess: true },
+  },
 ]
 
 export const asyncRoutes = [
@@ -300,21 +308,6 @@ export const asyncRoutes = [
         name: 'MenuManagement',
         component: () => import('@/views/personnelManagement/menuManagement/index'),
         meta: { title: '菜单管理', badge: 'New' },
-      },
-    ],
-  },
-  {
-    path: '/rights',
-    component: Layout,
-    redirect: 'noRedirect',
-    name: 'Rights',
-    meta: { title: '维权', icon: 'shield-alt', permissions: ['admin'] },
-    children: [
-      {
-        path: 'piracyEvidence',
-        name: 'PiracyEvidence',
-        component: () => import('@/views/rights/piracyEvidence/index'),
-        meta: { title: '盗版取证', badge: 'New' },
       },
     ],
   },

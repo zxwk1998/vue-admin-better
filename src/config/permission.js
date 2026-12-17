@@ -17,6 +17,15 @@ VabProgress.configure({
 })
 router.beforeResolve(async (to, from, next) => {
   if (progressBar) VabProgress.start()
+
+  // 标记 publicAccess 的页面（对外公开、免登录）优先放行：
+  // 不读取 token、不拉取用户信息，避免外部访客带过期 token 时被卡在空白页
+  if (to.meta && to.meta.publicAccess) {
+    document.title = getPageTitle(to.meta.title)
+    if (progressBar) VabProgress.done()
+    return next()
+  }
+
   let hasToken = store.getters['user/accessToken']
 
   if (!loginInterception) hasToken = true

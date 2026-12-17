@@ -1,2 +1,6 @@
 User-agent: *
 Allow: /
+
+# 维权取证静态页（可直接被搜索引擎抓取）
+# /vue-admin-better/piracy-evidence/  ·  /vue-admin-better/wit-ui/
+Sitemap: https://vuejs-core.cn/vue-admin-better/sitemap.xml
