@@ -52,22 +52,22 @@
         </p>
         <div class="hero-meta">
           <span>涉事产品：Vue Shop Vite / Vue Admin Plus</span>
-          <span>涉事产品：wit-ui（某某公司在售产品）</span>
+          <span>涉事产品：wit-ui</span>
           <span>责任主体：杨某（原某某公司员工）</span>
           <span>最近更新：2026-12-17</span>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="hero-fact">
-          <b>xxx 万元</b>
-          <span>某某部门项目中标金额</span>
+        <!-- <div class="hero-fact">
+          <b>xx元</b>
+          <span>某某部门项目采购金额</span>
         </div>
         <div class="hero-fact">
           <b>XX家</b>
           <span>对方官网自称服务机构数</span>
-        </div>
+        </div> -->
         <div class="hero-fact">
-          <b>{{ unitTotal }} 家</b>
+          <b>xx 家</b>
           <span>我方逐条核实到出处的</span>
         </div>
         <div class="hero-fact">
@@ -132,7 +132,7 @@
         <el-descriptions-item label="产品所属企业">某某公司（已与我方达成和解）</el-descriptions-item>
         <el-descriptions-item label="涉事产品">wit-ui（我方产品经 AI 改造后更名）</el-descriptions-item>
         <el-descriptions-item label="演示地址">wit-ui.com（举报时截图留证，现已删除）</el-descriptions-item>
-        <el-descriptions-item label="中标金额">xxx 万元</el-descriptions-item>
+        <el-descriptions-item label="采购金额">xx元</el-descriptions-item>
         <el-descriptions-item label="公告日期">2025-12-23（中国政府采购网）</el-descriptions-item>
         <el-descriptions-item label="涉事项目">某项目</el-descriptions-item>
         <el-descriptions-item label="软件著作权">杨某以公司名义使用我方代码申请并获通过</el-descriptions-item>
@@ -405,8 +405,8 @@
           <code>themeConfig</code>
           未被压缩改写（对象字面量无法压缩键名）：
         </p>
-        <pre class="report-pre"><code>settingConfig={title:"智慧药学平台",titleSeparator:" - ",titleReverse:!1,
-abbreviation:"智慧药学平台",copyright:"智慧药学平台",keepAliveMaxNum:99,
+        <pre class="report-pre"><code>settingConfig={title:"XX平台",titleSeparator:" - ",titleReverse:!1,
+abbreviation:"XX平台",copyright:"XX平台",keepAliveMaxNum:99,
 isHashRouterMode:!0,routesWhiteList:["/login","/register","/404","/403","/redirect","/portal","/product","/test-page1"],
 loadingText:"正在加载中...",tokenName:"access_token",tokenTableName:"某公司_token",
 storage:"sessionStorage",recordRoute:!0,logo:"vite",i18n:"zh",messageDuration:3e3,
@@ -464,7 +464,7 @@ debounce:["doEdit"],openFirstMenu:!0,persistenceTab:!0}</code></pre>
                   <code>zh</code>
                 </td>
                 <td>
-                  一致（药学平台留
+                  一致（XX平台留
                   <code>vite</code>
                   logo 属残留）
                 </td>
@@ -686,7 +686,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
           <code>git show a6540ea7:library/components/vabTheme/components/VabThemeDrawer.vue</code>
           中为
           <code>&lt;el-form-item class="vab-shop-item1"&gt;</code>
-          。一个临床药学平台的主题配置抽屉里保留
+          。一个XX平台的主题配置抽屉里保留
           <code>shop</code>
           字样，只能来自商城模板；且该字样在上游已于
           <code>13b65c5b (2024-02-03)</code>
@@ -721,7 +721,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
           <code>#app</code>
           内 5 点
           <code>figure</code>
-          结构全部一致；差异仅为资源前缀、标题描述改为「智慧药学平台」、入口脚本换成
+          结构全部一致；差异仅为资源前缀、标题描述改为「XX平台」、入口脚本换成
           <code>type="module" crossorigin</code>
           + 微前端
           <code>__POWERED_BY_WUJIE__</code>
@@ -1246,7 +1246,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
         const seo = {
           title: 'wit-ui 抄袭维权取证｜某某公司 xxx 万中标某项目',
           description:
-            'wit-ui（运营方：某某公司）被指将我司付费软件 Vue Shop Vite 破解、把 vab 前缀换成 wit 后冒充自研，并以 xxx 万元中标某项目。本页汇总 41 组取证截图、平台处置结果与法律依据。',
+            'wit-ui（运营方：某某公司）被指将我司付费软件 Vue Shop Vite 破解、把 vab 前缀换成 wit 后冒充自研，并以 xx元中标某项目。本页汇总 41 组取证截图、平台处置结果与法律依据。',
           keywords: 'wit-ui,某某公司,某项目,wit-ui 抄袭,wit-ui 盗版,vue shop vite 破解,软件著作权侵权',
         }
         const upsert = (selector, create) => {
@@ -1353,7 +1353,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
         ],
         unitTotal: 12,
         unitList: [
-          { name: '某某部门（共 11 家）', source: '某某采购网中标公告（xxx 万元）／wit-ui 官网客户墙' },
+          { name: '某某部门（共 11 家）', source: '某某采购网中标公告（xx元）／wit-ui 官网客户墙' },
           { name: '某眼科公司', source: '沟通回复（唯一作出回复的机构）' },
         ],
         evidenceList: [
@@ -1688,7 +1688,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
           {
             timestamp: '2025-12-23',
             title: '某某部门项目中标',
-            desc: '中国政府采购网公示：某某公司以 xxx 万元中标某项目。',
+            desc: '中国政府采购网公示：某某公司以 xx元中标某项目。',
           },
           {
             timestamp: '2026-10-05',
