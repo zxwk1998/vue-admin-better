@@ -839,6 +839,8 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
           ：产物虽经 terser 压缩，但字符串常量、模板结构、正则、枚举值仍保留，可做 N-gram 指纹比对给出量化相似度；。
         </p>
 
+        <p>后续双方公司已达成和解，为了给杨某一个改过自新的机会，我们决定下架以下镜像地址。</p>
+
         <a class="report-link mirror-link" href="https://wit-ui-fanzuizhengjuliucun.vuejs-core.cn/">
           <span class="report-link-head">
             <i class="el-icon-link" />
