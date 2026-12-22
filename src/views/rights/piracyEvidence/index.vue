@@ -6,7 +6,9 @@
         :key="item.id"
         :class="['nav-link', { 'is-active': activeSection === item.id }]"
         @click.prevent="goSection(item.id)"
-      >{{ item.label }}</a>
+      >
+        {{ item.label }}
+      </a>
       <span class="nav-label">直达</span>
     </nav>
 
@@ -15,27 +17,26 @@
         <span class="card-title">澄清说明</span>
       </div>
       <div class="article-body">
-        <p class="article-paragraph clarification-lead">
-          就“付费前端底层框架”相关争议，我司与某公司已达成和解，现就相关情况澄清如下：
+        <p class="article-paragraph clarification-lead">就“付费前端底层框架”相关争议，我司与某公司已达成和解，现就相关情况澄清如下：</p>
+        <p class="article-paragraph">
+          经核查，相关破解、传播、销售、AI 洗稿文档、AI
+          洗稿代码、冒充自研、冒用公司名义等行为系某公司员工杨某个人未经授权所为，且部分相关行为发生在杨某未入职及在职期间，横跨多家公司。某公司事先不知情、未予授权，亦未参与。该行为系杨某个人行为，双方均系受害者。
         </p>
         <p class="article-paragraph">
-          经核查，相关破解、传播、销售、AI 洗稿文档、AI 洗稿代码、冒充自研、冒用公司名义等行为系某公司员工杨某个人未经授权所为，且部分相关行为发生在杨某未入职及在职期间，横跨多家公司。某公司事先不知情、未予授权，亦未参与。该行为系杨某个人行为，双方均系受害者。
-        </p>
-        <p class="article-paragraph">
-          某公司已承诺依法解除与杨某的劳动关系，并已就历史使用及销售情况向我司完成正版授权采购及一次性赔偿安排，亦同意如此后继续使用我方产品销售至第三方公司时同步进行授权采购。某公司处理态度积极、措施务实，尊重和支持我司知识产权，我司对此表示认可。
+          <!-- 某公司已承诺依法解除与杨某的劳动关系，并已就历史使用及销售情况向我司完成正版授权采购及一次性赔偿安排，亦同意如此后继续使用我方产品销售至第三方公司时同步进行授权采购。某公司处理态度积极、措施务实，尊重和支持我司知识产权，我司对此表示认可。
         </p>
         <p class="article-paragraph">
           我司尊重某公司在其业务领域独立完成的成果。双方确认：此前部分项目虽基于我司底层框架开发，但相关业务逻辑、行业能力积累均由某公司团队耗费大量精力和时间独立完成，我司尊重某公司对其业务代码依法享有的权益。
+        </p> -->
         </p>
-        <p class="article-paragraph">
-          应某公司请求，我方作出以上澄清。
-        </p>
-        <p class="article-paragraph">
+
+        <p class="article-paragraph">应某公司请求，我方作出以上澄清。</p>
+        <!-- <p class="article-paragraph">
           双方均保留依法向杨某追究全部法律责任的权利，包括但不限于赔偿损失、追偿，以及视情况向司法机关举报、报案。
         </p>
         <p class="article-paragraph">
           请任何个人或第三方立即停止获取、使用、传播未经授权的涉案代码。
-        </p>
+        </p> -->
       </div>
     </el-card>
 
@@ -46,7 +47,9 @@
           维权取证 · 公开档案
         </div>
         <h1 class="hero-title">盗版取证</h1>
-        <p class="hero-desc">付费版本被破解、改名、冒充自研，再随项目卖给某某部门。这里是我们公开的全部证据——包括对方官网自己写下的那句话。</p>
+        <p class="hero-desc">
+          付费版本被破解、改名、冒充自研，再随项目卖给某某部门。这里是我们公开的全部证据——包括对方官网自己写下的那句话。
+        </p>
         <div class="hero-meta">
           <span>涉事产品：Vue Shop Vite / Vue Admin Plus</span>
           <span>涉事产品：wit-ui（某某公司在售产品）</span>
@@ -60,7 +63,7 @@
           <span>某某部门项目中标金额</span>
         </div>
         <div class="hero-fact">
-          <b>上千家</b>
+          <b>XX家</b>
           <span>对方官网自称服务机构数</span>
         </div>
         <div class="hero-fact">
@@ -156,7 +159,7 @@
       </el-table>
       <p class="unit-note">
         wit-ui 官网对外声称，这套系统
-        <b>「已被上千个某某部门选择」</b>
+        <b>「已被XX个某某部门选择」</b>
         。我方能逐条核实到出处、可对外举证的，是目前上表中的 {{ unitTotal }} 家——两者的差距有多大，交给看到这页的人自己判断。
       </p>
     </el-card>
@@ -214,12 +217,17 @@
       </div>
       <div class="article-body report-body">
         <p class="report-meta">
-          比对对象：交付某某部门的 <code>wit-admin</code> 构建产物（无源码、无 package.json、无 sourcemap）　·　比对基准：我方付费版
-          <code>shop-vite</code> 私有库（含完整 git 历史）　·　产物编译常量显示构建于 <b>2024-06-04 20:32:17</b>
+          比对对象：交付某某部门的
+          <code>wit-admin</code>
+          构建产物（无源码、无 package.json、无 sourcemap）　·　比对基准：我方付费版
+          <code>shop-vite</code>
+          私有库（含完整 git 历史）　·　产物编译常量显示构建于
+          <b>2024-06-04 20:32:17</b>
         </p>
         <div class="report-notice">
-          本页给出的是<b>代码同源性的技术判断</b>；「改写版权头」（见
-          E1）属于主动移除上游权利人标识的行为，与是否持有授权无关。所有命令均可复现，比对过程未修改任何原始文件。
+          本页给出的是
+          <b>代码同源性的技术判断</b>
+          ；「改写版权头」（见 E1）属于主动移除上游权利人标识的行为，与是否持有授权无关。所有命令均可复现，比对过程未修改任何原始文件。
         </div>
 
         <h3 class="report-h3">一、结论摘要</h3>
@@ -234,37 +242,63 @@
             </thead>
             <tbody>
               <tr>
-                <td>加载动画样式 <code>loading.css</code></td>
+                <td>
+                  加载动画样式
+                  <code>loading.css</code>
+                </td>
                 <td class="verdict">逐字节同源</td>
                 <td>116 行中仅前 2 行版权头被替换，其余规则、keyframes、4 个品牌色完全相同</td>
               </tr>
               <tr>
                 <td>全局配置三件套</td>
                 <td class="verdict">同源（字段顺序一致）</td>
-                <td><code>setting</code> 27 字段、<code>theme</code> 26 字段顺序 100% 对齐</td>
+                <td>
+                  <code>setting</code>
+                  27 字段、
+                  <code>theme</code>
+                  26 字段顺序 100% 对齐
+                </td>
               </tr>
               <tr>
                 <td>框架插件层</td>
                 <td class="verdict">同源（改名）</td>
-                <td><code>plugins/Vab*</code> → <code>plugins/wit*</code>，7 个目录仅前缀不同</td>
+                <td>
+                  <code>plugins/Vab*</code>
+                  →
+                  <code>plugins/wit*</code>
+                  ，7 个目录仅前缀不同
+                </td>
               </tr>
               <tr>
                 <td>样式命名空间</td>
                 <td class="verdict">同源（改名）</td>
-                <td><code>.vab-*</code> → <code>.wit-*</code>，664 处；35 个类名仅前缀不同即完全对上</td>
+                <td>
+                  <code>.vab-*</code>
+                  →
+                  <code>.wit-*</code>
+                  ，664 处；35 个类名仅前缀不同即完全对上
+                </td>
               </tr>
               <tr>
                 <td>shop 业务残留</td>
                 <td class="verdict">铁证</td>
                 <td>
-                  产物中仍存在 <code>.wit-shop-item1</code> / <code>.wit-shop-layout</code>，上游出处为
+                  产物中仍存在
+                  <code>.wit-shop-item1</code>
+                  /
+                  <code>.wit-shop-layout</code>
+                  ，上游出处为
                   <code>VabThemeDrawer.vue</code>
                 </td>
               </tr>
               <tr>
                 <td>入口 HTML</td>
                 <td class="verdict">结构同构</td>
-                <td>meta 顺序、viewport 串、<code>&lt;noscript&gt;</code> 位置、5 点 loading figure 一致</td>
+                <td>
+                  meta 顺序、viewport 串、
+                  <code>&lt;noscript&gt;</code>
+                  位置、5 点 loading figure 一致
+                </td>
               </tr>
               <tr>
                 <td>PWA manifest</td>
@@ -284,21 +318,34 @@
         <p class="report-p">产物内写死的后端地址是第三方 mock 服务：</p>
         <pre class="report-pre"><code>baseURL: "https://mock.apipark.cn/m1/4593503-4242983-default"</code></pre>
         <p class="report-p">
-          浏览器直连被 CORS 拦截；且该 mock 服务本身存在间歇性 503（<code>/system/menu/getRouters</code>
+          浏览器直连被 CORS 拦截；且该 mock 服务本身存在间歇性 503（
+          <code>/system/menu/getRouters</code>
           会不定时返回 503），日志实测：
         </p>
         <pre class="report-pre"><code>[proxy] GET /auth/login              -&gt; 200 430B
 [proxy] GET /system/user/getInfo     -&gt; 200 4457B
 [proxy] GET /system/menu/getRouters  -&gt; 503 606B   <span class="pre-cmt">← 登录后取路由失败，页面报「服务不可用」</span></code></pre>
         <p class="report-p">
-          复现用的本地服务做了三件事，<b>磁盘上的产物文件保持原样，不破坏证据</b>：①静态托管到
-          <code>/demo/wit-admin/</code> 前缀（产物内资源路径是绝对路径，必须挂在同前缀下）；②响应时把
-          <code>https://mock.apipark.cn/...</code> 字符串在内存中替换为同源 <code>/demo/wit-admin/mockapi</code>
+          复现用的本地服务做了三件事，
+          <b>磁盘上的产物文件保持原样，不破坏证据</b>
+          ：①静态托管到
+          <code>/demo/wit-admin/</code>
+          前缀（产物内资源路径是绝对路径，必须挂在同前缀下）；②响应时把
+          <code>https://mock.apipark.cn/...</code>
+          字符串在内存中替换为同源
+          <code>/demo/wit-admin/mockapi</code>
           再转发到原后端，绕开浏览器 CORS；③上游 5xx 自动重试 3 次，成功响应落盘缓存，上游持续失败时回落到缓存。
         </p>
         <p class="report-p">
-          登录结果（已实测）：<code>admin</code> / 页面预填密码，<code>POST /auth/login</code> 返回 200，进入
-          <code>#/index</code>；<code>#/businessConf/matchingTool/DDD</code>（药品 DDD 设置）表格正常出数，共 6 条。
+          登录结果（已实测）：
+          <code>admin</code>
+          / 页面预填密码，
+          <code>POST /auth/login</code>
+          返回 200，进入
+          <code>#/index</code>
+          ；
+          <code>#/businessConf/matchingTool/DDD</code>
+          （药品 DDD 设置）表格正常出数，共 6 条。
         </p>
 
         <h3 class="report-h3">三、证据清单</h3>
@@ -311,12 +358,23 @@
 <span class="pre-add">+ /*!  build: 某公司
 +      copyright: https://www.gitee.com/***/***</span></code></pre>
         <p class="report-p">
-          其余差异只有 6 处空行与文件末尾换行。即：<b
-            >除前 2 行版权头以外，116 行样式规则（含 <code>@keyframes rotate/dotsY/dotsX/flash</code> 与
-            <code>#f56c6c</code> / <code>#e6a23c</code> / <code>#67c23a</code> / <code>#4e88f3</code>
-            四个品牌色）完全一致</b
-          >。这不是「通用代码」，而是带版权声明的定制资产；把上游版权行替换成自己的（
-          <code>gitee.com/***/***</code>）属于主动移除权利人标识。
+          其余差异只有 6 处空行与文件末尾换行。即：
+          <b>
+            除前 2 行版权头以外，116 行样式规则（含
+            <code>@keyframes rotate/dotsY/dotsX/flash</code>
+            与
+            <code>#f56c6c</code>
+            /
+            <code>#e6a23c</code>
+            /
+            <code>#67c23a</code>
+            /
+            <code>#4e88f3</code>
+            四个品牌色）完全一致
+          </b>
+          。这不是「通用代码」，而是带版权声明的定制资产；把上游版权行替换成自己的（
+          <code>gitee.com/***/***</code>
+          ）属于主动移除权利人标识。
         </p>
 
         <h4 class="report-h4">E2 编译产物泄漏了未混淆的原始模块图（197 条）</h4>
@@ -324,14 +382,29 @@
   wit-admin/static/js/index-CmC8Jr0A.js | sort -u | wc -l
 <span class="pre-cmt"># 197</span></code></pre>
         <p class="report-p">
-          分布：<code>views</code> 172 条、<code>plugins</code> 20 条、<code>components</code> 4 条、<code>App</code> 1
-          条。其中一条是
+          分布：
+          <code>views</code>
+          172 条、
+          <code>plugins</code>
+          20 条、
+          <code>components</code>
+          4 条、
+          <code>App</code>
+          1 条。其中一条是
           <code>../views/matchingTools/ruleEditor/components/Attribute/vabAutoComponents/logisticsAttributes.vue</code>
-          ——业务目录里直接残留框架缩写 <code>vab</code>（Vue Admin Better）。
+          ——业务目录里直接残留框架缩写
+          <code>vab</code>
+          （Vue Admin Better）。
         </p>
 
         <h4 class="report-h4">E3 配置对象：字段名、顺序、取值三重对齐</h4>
-        <p class="report-p">产物中 <code>settingConfig</code> / <code>themeConfig</code> 未被压缩改写（对象字面量无法压缩键名）：</p>
+        <p class="report-p">
+          产物中
+          <code>settingConfig</code>
+          /
+          <code>themeConfig</code>
+          未被压缩改写（对象字面量无法压缩键名）：
+        </p>
         <pre class="report-pre"><code>settingConfig={title:"智慧药学平台",titleSeparator:" - ",titleReverse:!1,
 abbreviation:"智慧药学平台",copyright:"智慧药学平台",keepAliveMaxNum:99,
 isHashRouterMode:!0,routesWhiteList:["/login","/register","/404","/403","/redirect","/portal","/product","/test-page1"],
@@ -355,7 +428,11 @@ debounce:["doEdit"],openFirstMenu:!0,persistenceTab:!0}</code></pre>
               <tr>
                 <td>字段总数</td>
                 <td>27</td>
-                <td>28（多 <code>errorFilter</code>）</td>
+                <td>
+                  28（多
+                  <code>errorFilter</code>
+                  ）
+                </td>
                 <td>少 1 项</td>
               </tr>
               <tr>
@@ -371,94 +448,307 @@ debounce:["doEdit"],openFirstMenu:!0,persistenceTab:!0}</code></pre>
                 <td>一致</td>
               </tr>
               <tr>
-                <td><code>logo</code> / <code>i18n</code></td>
-                <td><code>vite</code> / <code>zh</code></td>
-                <td><code>vite</code> / <code>zh</code></td>
-                <td>一致（药学平台留 <code>vite</code> logo 属残留）</td>
+                <td>
+                  <code>logo</code>
+                  /
+                  <code>i18n</code>
+                </td>
+                <td>
+                  <code>vite</code>
+                  /
+                  <code>zh</code>
+                </td>
+                <td>
+                  <code>vite</code>
+                  /
+                  <code>zh</code>
+                </td>
+                <td>
+                  一致（药学平台留
+                  <code>vite</code>
+                  logo 属残留）
+                </td>
               </tr>
               <tr>
-                <td><code>keepAliveMaxNum</code> / <code>messageDuration</code> / <code>debounce</code></td>
-                <td>99 / 3000 / <code>['doEdit']</code></td>
-                <td>99 / 3000 / <code>['doEdit']</code></td>
+                <td>
+                  <code>keepAliveMaxNum</code>
+                  /
+                  <code>messageDuration</code>
+                  /
+                  <code>debounce</code>
+                </td>
+                <td>
+                  99 / 3000 /
+                  <code>['doEdit']</code>
+                </td>
+                <td>
+                  99 / 3000 /
+                  <code>['doEdit']</code>
+                </td>
                 <td>一致</td>
               </tr>
               <tr>
                 <td><code>defaultOpeneds</code></td>
-                <td><code>/wit/icon</code>、<code>/wit/table</code>、<code>/wit/editor</code>、<code>/wit/form</code> …</td>
-                <td><code>/vab/icon</code>、<code>/vab/table</code>、<code>/vab/editor</code>、<code>/vab/form</code> …</td>
-                <td class="verdict"><code>vab</code> → <code>wit</code> 改名</td>
+                <td>
+                  <code>/wit/icon</code>
+                  、
+                  <code>/wit/table</code>
+                  、
+                  <code>/wit/editor</code>
+                  、
+                  <code>/wit/form</code>
+                  …
+                </td>
+                <td>
+                  <code>/vab/icon</code>
+                  、
+                  <code>/vab/table</code>
+                  、
+                  <code>/vab/editor</code>
+                  、
+                  <code>/vab/form</code>
+                  …
+                </td>
+                <td class="verdict">
+                  <code>vab</code>
+                  →
+                  <code>wit</code>
+                  改名
+                </td>
               </tr>
               <tr>
                 <td><code>routesWhiteList</code></td>
-                <td>含 <code>/portal</code>、<code>/product</code></td>
-                <td>含 <code>/portal</code>、<code>/product</code></td>
+                <td>
+                  含
+                  <code>/portal</code>
+                  、
+                  <code>/product</code>
+                </td>
+                <td>
+                  含
+                  <code>/portal</code>
+                  、
+                  <code>/product</code>
+                </td>
                 <td class="verdict">商城路由残留</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p class="report-p">
-          <code>themeConfig</code> 26 字段顺序同样完全对齐，其中 <code>menuWidth:"266px"</code>、<code>columnStyle:"card"</code>
-          保持原值；被改动的只有 <code>color</code>（#2D60DD）、<code>radius</code>（4）、<code>tabsBarStyle</code>（smooth）三项：
+          <code>themeConfig</code>
+          26 字段顺序同样完全对齐，其中
+          <code>menuWidth:"266px"</code>
+          、
+          <code>columnStyle:"card"</code>
+          保持原值；被改动的只有
+          <code>color</code>
+          （#2D60DD）、
+          <code>radius</code>
+          （4）、
+          <code>tabsBarStyle</code>
+          （smooth）三项：
         </p>
         <pre class="report-pre"><code>layout, themeName, menuWidth, columnStyle, color, isFollow, fixedHeader, showProgressBar,
 showFooter, showTabs, tabsBarStyle, showTabsIcon, showLanguage, showRefresh, showSearch,
 showTheme, showNotice, showFullScreen, showThemeSetting, showDark, foldSidebar,
 pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
-        <p class="report-p">
-          28 个自定义字段名、26 个主题字段名，顺序不约而同完全一致的概率可以忽略——这是复制后编辑，不是独立实现。
-        </p>
+        <p class="report-p">28 个自定义字段名、26 个主题字段名，顺序不约而同完全一致的概率可以忽略——这是复制后编辑，不是独立实现。</p>
 
         <h4 class="report-h4">E4 框架插件层：目录命名 1:1</h4>
         <p class="report-p">
-          <code>witChart</code> / <code>witCity</code> / <code>witCount</code> / <code>witIconSelector</code> /
-          <code>witMagnifier</code> / <code>witPaneSplit</code> / <code>witUpdate</code>
-          共 7 个目录，与上游 <code>VabChart</code> / <code>VabCity</code> / <code>VabCount</code> /
-          <code>VabIconSelector</code> / <code>VabMagnifier</code> / <code>VabPaneSplit</code> / <code>VabUpdate</code>
-          仅前缀不同；其余 <code>witConfirm</code>、<code>witDataSelector</code>、<code>witResultNotify</code>、
-          <code>witSearch</code>、<code>witSplit</code>、<code>witSteps</code>、<code>witTable</code>、<code>witTooltip</code>、<code>witTree</code>
-          沿用同一套 <code>plugins/XxxXxx/index</code> 目录规范与注册范式。
+          <code>witChart</code>
+          /
+          <code>witCity</code>
+          /
+          <code>witCount</code>
+          /
+          <code>witIconSelector</code>
+          /
+          <code>witMagnifier</code>
+          /
+          <code>witPaneSplit</code>
+          /
+          <code>witUpdate</code>
+          共 7 个目录，与上游
+          <code>VabChart</code>
+          /
+          <code>VabCity</code>
+          /
+          <code>VabCount</code>
+          /
+          <code>VabIconSelector</code>
+          /
+          <code>VabMagnifier</code>
+          /
+          <code>VabPaneSplit</code>
+          /
+          <code>VabUpdate</code>
+          仅前缀不同；其余
+          <code>witConfirm</code>
+          、
+          <code>witDataSelector</code>
+          、
+          <code>witResultNotify</code>
+          、
+          <code>witSearch</code>
+          、
+          <code>witSplit</code>
+          、
+          <code>witSteps</code>
+          、
+          <code>witTable</code>
+          、
+          <code>witTooltip</code>
+          、
+          <code>witTree</code>
+          沿用同一套
+          <code>plugins/XxxXxx/index</code>
+          目录规范与注册范式。
         </p>
 
-        <h4 class="report-h4">E5 样式命名空间：<code>.vab-*</code> → <code>.wit-*</code> 批量改名</h4>
+        <h4 class="report-h4">
+          E5 样式命名空间：
+          <code>.vab-*</code>
+          →
+          <code>.wit-*</code>
+          批量改名
+        </h4>
         <p class="report-p">
-          产物 <code>style-HNlw9bW8.css</code> 中 <code>wit-</code> 出现 <b>664 处</b>，共 59 个不同的
-          <code>.wit-*</code> 类名，其中 <b>35 个把前缀换回 <code>vab-</code> 即与上游完全一致</b>（59.3%）：<code>wit-auto-box</code>、<code>wit-column-grid</code>、<code>wit-dark</code>、<code>wit-data-empty</code>、<code>wit-data-fullscreen</code>、<code>wit-dot</code>、<code>wit-drawer</code>、<code>wit-fieldset</code>、<code>wit-hey-message-*</code>、<code>wit-icon</code>、<code>wit-layout-column</code>、<code>wit-layout-header</code>、<code>wit-main</code>、<code>wit-main-semicircle</code>、<code>wit-query-form</code>、<code>wit-screen-lock*</code>
-          等；剩余 24 个多为 SCSS <code>&amp;</code> 拼接产物（源码中不存在字面量），实际同源率高于 59.3%。上游对照量级：<code>vab-</code>
+          产物
+          <code>style-HNlw9bW8.css</code>
+          中
+          <code>wit-</code>
+          出现
+          <b>664 处</b>
+          ，共 59 个不同的
+          <code>.wit-*</code>
+          类名，其中
+          <b>
+            35 个把前缀换回
+            <code>vab-</code>
+            即与上游完全一致
+          </b>
+          （59.3%）：
+          <code>wit-auto-box</code>
+          、
+          <code>wit-column-grid</code>
+          、
+          <code>wit-dark</code>
+          、
+          <code>wit-data-empty</code>
+          、
+          <code>wit-data-fullscreen</code>
+          、
+          <code>wit-dot</code>
+          、
+          <code>wit-drawer</code>
+          、
+          <code>wit-fieldset</code>
+          、
+          <code>wit-hey-message-*</code>
+          、
+          <code>wit-icon</code>
+          、
+          <code>wit-layout-column</code>
+          、
+          <code>wit-layout-header</code>
+          、
+          <code>wit-main</code>
+          、
+          <code>wit-main-semicircle</code>
+          、
+          <code>wit-query-form</code>
+          、
+          <code>wit-screen-lock*</code>
+          等；剩余 24 个多为 SCSS
+          <code>&amp;</code>
+          拼接产物（源码中不存在字面量），实际同源率高于 59.3%。上游对照量级：
+          <code>vab-</code>
           出现 1742 处、235 个不同类名。
         </p>
 
-        <h4 class="report-h4">E6（铁证）商城类名没改干净：<code>.wit-shop-item1</code> / <code>.wit-shop-layout</code></h4>
+        <h4 class="report-h4">
+          E6（铁证）商城类名没改干净：
+          <code>.wit-shop-item1</code>
+          /
+          <code>.wit-shop-layout</code>
+        </h4>
         <pre class="report-pre"><code>.wit-drawer .el-drawer__body .el-scrollbar__wrap .el-form-item.wit-shop-item1{display:block!important}
 ... .wit-shop-item1 .el-form-item__content .wit-shop-layout .el-radio-button{
   position:relative;display:block;float:left;width:50px;height:50px;...}</code></pre>
         <p class="report-p">
-          出现次数：<code>.wit-shop-item1</code> 9 次、<code>.wit-shop-layout</code> 8 次。上游出处
-          <code>git show a6540ea7:library/components/vabTheme/components/VabThemeDrawer.vue</code> 中为
-          <code>&lt;el-form-item class="vab-shop-item1"&gt;</code>。一个临床药学平台的主题配置抽屉里保留
-          <code>shop</code> 字样，只能来自商城模板；且该字样在上游已于 <code>13b65c5b (2024-02-03)</code> 删除——对方拿到的是该时间点之前的快照。
+          出现次数：
+          <code>.wit-shop-item1</code>
+          9 次、
+          <code>.wit-shop-layout</code>
+          8 次。上游出处
+          <code>git show a6540ea7:library/components/vabTheme/components/VabThemeDrawer.vue</code>
+          中为
+          <code>&lt;el-form-item class="vab-shop-item1"&gt;</code>
+          。一个临床药学平台的主题配置抽屉里保留
+          <code>shop</code>
+          字样，只能来自商城模板；且该字样在上游已于
+          <code>13b65c5b (2024-02-03)</code>
+          删除——对方拿到的是该时间点之前的快照。
         </p>
 
         <h4 class="report-h4">E7 路由白名单与 logo 残留</h4>
         <p class="report-p">
-          <code>routesWhiteList</code> 保留 <code>/portal</code>、<code>/product</code>（商城门户／商品页），而该产物内并不存在这两个页面；<code>logo: "vite"</code>、<code>tokenTableName: "某公司_token"</code>、<code>storage: "sessionStorage"</code>
+          <code>routesWhiteList</code>
+          保留
+          <code>/portal</code>
+          、
+          <code>/product</code>
+          （商城门户／商品页），而该产物内并不存在这两个页面；
+          <code>logo: "vite"</code>
+          、
+          <code>tokenTableName: "某公司_token"</code>
+          、
+          <code>storage: "sessionStorage"</code>
           ——模板默认值只做了字符串替换，未做语义清理。
         </p>
 
         <h4 class="report-h4">E8 入口 HTML 结构同构</h4>
         <p class="report-p">
           meta 顺序（charset → X-UA-Compatible → renderer → viewport → Cache-Control）、viewport 串
-          <code>width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no</code>、favicon／apple-touch-icon 三连、<code>loading.css</code>
-          位置、<code>&lt;noscript&gt;</code> 位置、<code>#app</code> 内 5 点 <code>figure</code>
+          <code>width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no</code>
+          、favicon／apple-touch-icon 三连、
+          <code>loading.css</code>
+          位置、
+          <code>&lt;noscript&gt;</code>
+          位置、
+          <code>#app</code>
+          内 5 点
+          <code>figure</code>
           结构全部一致；差异仅为资源前缀、标题描述改为「智慧药学平台」、入口脚本换成
-          <code>type="module" crossorigin</code> + 微前端 <code>__POWERED_BY_WUJIE__</code> 判断。
+          <code>type="module" crossorigin</code>
+          + 微前端
+          <code>__POWERED_BY_WUJIE__</code>
+          判断。
         </p>
 
         <h4 class="report-h4">E9 PWA manifest 文案模板同源</h4>
         <p class="report-p">
-          <code>name</code>/<code>short_name</code> 为 <code>某公司</code>，<code>description</code> 为
-          <code>某公司官网、文档、演示地址</code>——与上游 <code>Vue Shop Vite官网、文档、演示地址</code>
-          同一句式；icons 四项顺序一致，<code>start_url:"./"</code>、<code>display:"standalone"</code>、<code>lang:"zh"</code>、<code>#ffffff</code>
+          <code>name</code>
+          /
+          <code>short_name</code>
+          为
+          <code>某公司</code>
+          ，
+          <code>description</code>
+          为
+          <code>某公司官网、文档、演示地址</code>
+          ——与上游
+          <code>Vue Shop Vite官网、文档、演示地址</code>
+          同一句式；icons 四项顺序一致，
+          <code>start_url:"./"</code>
+          、
+          <code>display:"standalone"</code>
+          、
+          <code>lang:"zh"</code>
+          、
+          <code>#ffffff</code>
           全部相同，仅图标内容被换成自家 logo。
         </p>
 
@@ -474,27 +764,54 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
             </thead>
             <tbody>
               <tr>
-                <td>产物含 <code>persistenceTab</code></td>
-                <td><code>de80c02a 2023-12-02</code> 引入</td>
+                <td>
+                  产物含
+                  <code>persistenceTab</code>
+                </td>
+                <td>
+                  <code>de80c02a 2023-12-02</code>
+                  引入
+                </td>
                 <td>快照晚于 2023-12-02</td>
               </tr>
               <tr>
-                <td>产物仍含 <code>wit-shop-item1</code> / <code>wit-shop-layout</code></td>
-                <td><code>13b65c5b 2024-02-03</code> 删除</td>
+                <td>
+                  产物仍含
+                  <code>wit-shop-item1</code>
+                  /
+                  <code>wit-shop-layout</code>
+                </td>
+                <td>
+                  <code>13b65c5b 2024-02-03</code>
+                  删除
+                </td>
                 <td>快照早于 2024-02-03</td>
               </tr>
               <tr>
-                <td>主题配置止于 <code>colorWeakness</code></td>
-                <td><code>4539e5a4 2024-07-24</code> 才加 <code>showFontSize</code></td>
+                <td>
+                  主题配置止于
+                  <code>colorWeakness</code>
+                </td>
+                <td>
+                  <code>4539e5a4 2024-07-24</code>
+                  才加
+                  <code>showFontSize</code>
+                </td>
                 <td>与窗口一致</td>
               </tr>
               <tr>
                 <td><code>cliConfig.noDebugger</code></td>
-                <td>后续改名 <code>disableDebugger</code></td>
+                <td>
+                  后续改名
+                  <code>disableDebugger</code>
+                </td>
                 <td>与窗口一致</td>
               </tr>
               <tr>
-                <td>产物 <code>VITE_APP_UPDATE_TIME</code></td>
+                <td>
+                  产物
+                  <code>VITE_APP_UPDATE_TIME</code>
+                </td>
                 <td>—</td>
                 <td>构建于 2024-06-04 20:32</td>
               </tr>
@@ -505,9 +822,21 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
 
         <h3 class="report-h3">五、可以补强的方向</h3>
         <p class="report-p">
-          ①<b>源码级比对</b>：现有对象只有构建产物，若能取得对方源码仓或服务器上的 <code>src/</code>、<code>vite.config.ts</code>、<code>pnpm-lock.yaml</code>，可做编译前逐文件
-          diff，证据强度最高；②<b>编译指纹</b>：<code>pnpm-lock.yaml</code> 与上游依赖版本树对比，可进一步锁定快照时点；③<b>函数体级比对</b>：产物虽经 terser
-          压缩，但字符串常量、模板结构、正则、枚举值仍保留，可做 N-gram 指纹比对给出量化相似度；。
+          ①
+          <b>源码级比对</b>
+          ：现有对象只有构建产物，若能取得对方源码仓或服务器上的
+          <code>src/</code>
+          、
+          <code>vite.config.ts</code>
+          、
+          <code>pnpm-lock.yaml</code>
+          ，可做编译前逐文件 diff，证据强度最高；②
+          <b>编译指纹</b>
+          ：
+          <code>pnpm-lock.yaml</code>
+          与上游依赖版本树对比，可进一步锁定快照时点；③
+          <b>函数体级比对</b>
+          ：产物虽经 terser 压缩，但字符串常量、模板结构、正则、枚举值仍保留，可做 N-gram 指纹比对给出量化相似度；。
         </p>
 
         <a class="report-link mirror-link" href="https://wit-ui-fanzuizhengjuliucun.vuejs-core.cn/">
@@ -519,7 +848,8 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
             <span class="report-link-arrow">打开快照 →</span>
           </span>
           <span class="report-link-meta">
-            登录页机构下拉默认「某某部门」· 页脚「某某公司」· 当前版本 1.0.0，由于杨某销毁证据的速度太快，我们只能提供他众多犯罪证据的一小部分，欢迎查阅，不行了，页面做的太烂了，一想到这是个xxx万的项目我就想笑。
+            登录页机构下拉默认「某某部门」· 页脚「某某公司」· 当前版本
+            1.0.0，由于杨某销毁证据的速度太快，我们只能提供他众多犯罪证据的一小部分，欢迎查阅，不行了，页面做的太烂了，一想到这是个xxx万的项目我就想笑。
           </span>
         </a>
 
@@ -527,12 +857,14 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
           <span class="report-link-head">
             <i class="el-icon-document" />
             <span class="report-link-title">
-              wit-ui 所谓「官方文档」照抄 shop-vite 官方文档的证据留存（117 篇组件文档逐篇改名，作者却宣称微前端架构「由作者 Wit 独自完成」）
+              wit-ui 所谓「官方文档」照抄 shop-vite 官方文档的证据留存（117 篇组件文档逐篇改名，作者却宣称微前端架构「由作者 Wit
+              独自完成」）
             </span>
             <span class="report-link-arrow">打开快照 →</span>
           </span>
           <span class="report-link-meta">
-            由于他已经偷偷关站，我们贴心的通过 baidu 快照为您呈现：介绍、快速开始、core-concepts 下 117 篇组件文档全部在列，组件名一律由 vab 换成 wit，目录结构、章节顺序与示例代码原样保留。
+            由于他已经偷偷关站，我们贴心的通过 baidu 快照为您呈现：介绍、快速开始、core-concepts 下 117 篇组件文档全部在列，组件名一律由 vab
+            换成 wit，目录结构、章节顺序与示例代码原样保留。
           </span>
         </a>
         <!-- <a class="report-link" href="wit-admin-report/">
@@ -611,7 +943,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
         </div>
         <p class="article-paragraph">
           这些店卖的不止我们一家的东西：JNPF 低代码平台、Java 版
-          ERP、挂号系统、工程项目管理系统，同行的产品被一起打包叫卖。有的店累计销量到几千份、评价上千条。我们为此付出的代价是：逐店截图、逐件商品比对本方代码特征、逐单向平台提交侵权投诉、逐条跟进处理回执，必要时再发律师函——全部做完，往往要好几个月。
+          ERP、挂号系统、工程项目管理系统，同行的产品被一起打包叫卖。有的店累计销量到几千份、评价XX条。我们为此付出的代价是：逐店截图、逐件商品比对本方代码特征、逐单向平台提交侵权投诉、逐条跟进处理回执，必要时再发律师函——全部做完，往往要好几个月。
         </p>
         <p class="article-paragraph xianyu-quote">
           而最后的结果高度一致：宝贝清空、商品下架、账号注销。今天再点开，页面干干净净，像什么事情都没有发生过一样——就和这位杨某一模一样。
@@ -629,11 +961,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
       </div>
       <!-- 用 CSS Grid 代替 el-row/el-col：卡片高度不一致时也不会出现留白或错位 -->
       <div class="evidence-grid">
-        <div
-          v-for="item in evidenceList"
-          :key="item.id"
-          :class="['evidence-item', { 'is-wide': item.wide, 'is-text': item.text }]"
-        >
+        <div v-for="item in evidenceList" :key="item.id" :class="['evidence-item', { 'is-wide': item.wide, 'is-text': item.text }]">
           <div class="evidence-title">{{ item.title }}</div>
           <div :class="['evidence-thumb', { 'is-tall': item.tall, 'is-error': imageErrors[item.id] }]">
             <el-image
@@ -651,7 +979,20 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
               <div
                 slot="placeholder"
                 class="evidence-image-placeholder"
-                style="position:absolute;top:0;right:0;bottom:0;left:0;display:flex;align-items:center;justify-content:center;color:#c0c4cc;font-size:12px;letter-spacing:1px;background-color:#f5f7fa;"
+                style="
+                  position: absolute;
+                  top: 0;
+                  right: 0;
+                  bottom: 0;
+                  left: 0;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: #c0c4cc;
+                  font-size: 12px;
+                  letter-spacing: 1px;
+                  background-color: #f5f7fa;
+                "
               >
                 加载中…
               </div>
@@ -906,8 +1247,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
           title: 'wit-ui 抄袭维权取证｜某某公司 xxx 万中标某项目',
           description:
             'wit-ui（运营方：某某公司）被指将我司付费软件 Vue Shop Vite 破解、把 vab 前缀换成 wit 后冒充自研，并以 xxx 万元中标某项目。本页汇总 41 组取证截图、平台处置结果与法律依据。',
-          keywords:
-            'wit-ui,某某公司,某项目,wit-ui 抄袭,wit-ui 盗版,vue shop vite 破解,软件著作权侵权',
+          keywords: 'wit-ui,某某公司,某项目,wit-ui 抄袭,wit-ui 盗版,vue shop vite 破解,软件著作权侵权',
         }
         const upsert = (selector, create) => {
           let el = document.head.querySelector(selector)
@@ -1006,9 +1346,7 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
           )}当然也可能无所谓，装都不装，反正钱已经到手了。我真觉得杨某的工资赚得太容易了——假装用别人的底层框架忽悠公司说是自研，然后可以拿出更多的工作时间干与工作无关的事情；后来又有了 AI，破解别人的项目也不需要亲自研究了。好事儿都让他占上了。`,
           `由于杨某加班熬夜销毁了证据，打死不认，我们为他贴心准备了镜像站快照备份，以及代码检测比对报告。${highlight(
             '杨某真是太节省了，卖个盗版都不舍得买个实名服务器'
-          )}。${highlight(
-            '希望杨某今晚再加加班，全都用 AI 改完，继续销毁证据'
-          )}。改完以后，我再给你提供点新证据。`,
+          )}。${highlight('希望杨某今晚再加加班，全都用 AI 改完，继续销毁证据')}。改完以后，我再给你提供点新证据。`,
           '哈哈哈，走之前，有些话不吐不快，江湖路远，各位开源用户和付费用户珍重。',
           '都离职了，还要回来为杨某写这么个网站，真的挺累的。奉劝杨某：尽快坦白实情，不要嘴硬——破解了就说破解了，改了变量名拿给公司用了就用了，做个男人，不要连累公司，不要连累公司的客户；把这些年所有的违法所得，全部捐给红十字会。',
           '如果你继续死鸭子嘴硬、打击报复、开盒他人，以你的技术水平，很难知道我们手上还掌握了你多少犯罪证据。最后的最后，希望你提升一下技术水平——你改的盗版给人家某某部门写的那些项目，兼容性实在是太差，真的没眼看；以后真要抄，就抄得好一点，太丑了，我都替你臊得慌。',
@@ -2143,7 +2481,6 @@ pageTransition, radius, showLock, showColorPicker, colorWeakness</code></pre>
           object-position: top center;
         }
       }
-
     }
 
     /* 懒加载占位绝对定位铺满缩略图区域；加载失败占位走文档流，
